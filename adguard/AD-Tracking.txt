@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261202.1715
-! Last modified: 2026-12-02T17:15:44Z
+! Version: 20261202.1853
+! Last modified: 2026-12-02T18:53:01Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 503471
+! Total count: 503472
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -374401,6 +374401,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||alluringbucket.com^
 ||allvfz.chapellerie-traclet.com^
 ||allvideometrika.com^
+||allycode.com^
 ||allycoop.com^
 ||almeidanascimento.anunciojuridico.com.br^
 ||almhhn.pet-friends.co.kr^

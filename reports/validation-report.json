@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T18:16:33Z",
+  "checkedAt": "2026-12-02T18:53:24Z",
   "products": {
     "Anti-AdBlock-Filter.txt": {
       "file": "adguard/Anti-AdBlock-Filter.txt",
@@ -206,35 +206,35 @@
         {
           "name": "total count header",
           "ok": true,
-          "detail": "header=503471, actual=503471"
+          "detail": "header=503472, actual=503472"
         },
         {
           "name": "deterministic order (exception → network → cosmetic, lexicographic)",
           "ok": true,
-          "detail": "503471 rules in canonical order"
+          "detail": "503472 rules in canonical order"
         },
         {
           "name": "stats equation (candidates - duplicates - invalid = final)",
           "ok": true,
-          "detail": "503652 - 176 - 5 = 503471 / stats.total=503471 / equation.final=503471"
+          "detail": "503653 - 176 - 5 = 503472 / stats.total=503472 / equation.final=503472"
         },
         {
           "name": "stats total == actual rules in file",
           "ok": true,
-          "detail": "build=503471, file=503471"
+          "detail": "build=503472, file=503472"
         }
       ],
       "warnings": [],
       "header": {
         "Title": "AD Tracking Filter (AdGuard Spyware filter, converted)",
         "Description": "由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器",
-        "Version": "20261202.1715",
-        "Last modified": "2026-12-02T17:15:44Z",
+        "Version": "20261202.1853",
+        "Last modified": "2026-12-02T18:53:01Z",
         "Expires": "6 hours",
         "Homepage": "https://github.com/karllagerfeld-cn/Ad-Tracking-Filters",
-        "Total count": "503471"
+        "Total count": "503472"
       },
-      "rules": 503471,
+      "rules": 503472,
       "syntaxErrors": [],
       "duplicates": 0,
       "lint": {
@@ -439,6 +439,78 @@
         "whitespace": 0,
         "malformed": 0,
         "homeOnly": 0
+      },
+      "ok": true
+    },
+    "Anti-AdTracking-Filter.txt": {
+      "file": "adguard/Anti-AdTracking-Filter.txt",
+      "kind": "general",
+      "editor": "过滤器编辑器",
+      "errors": [],
+      "checks": [
+        {
+          "name": "header fields",
+          "ok": true,
+          "detail": "Title=ok, Description=ok, Version=ok, Last modified=ok, Expires=ok, Homepage=ok, Total count=ok"
+        },
+        {
+          "name": "agtree per-line syntax errors",
+          "ok": true,
+          "detail": "0 errors"
+        },
+        {
+          "name": "aglint (AdGuard syntax)",
+          "ok": true,
+          "detail": "errors=0, fatal=0, warnings=1, allowed-false-positives=10"
+        },
+        {
+          "name": "duplicates",
+          "ok": true,
+          "detail": "0 duplicated rules"
+        },
+        {
+          "name": "encoding",
+          "ok": true,
+          "detail": "LF only"
+        },
+        {
+          "name": "total count header",
+          "ok": true,
+          "detail": "header=681648, actual=681648"
+        },
+        {
+          "name": "deterministic order (exception → network → cosmetic, lexicographic)",
+          "ok": true,
+          "detail": "681648 rules in canonical order"
+        },
+        {
+          "name": "stats equation (candidates - duplicates - invalid = final)",
+          "ok": true,
+          "detail": "709888 - 28240 - 0 = 681648 / stats.total=681648 / equation.final=681648"
+        },
+        {
+          "name": "stats total == actual rules in file",
+          "ok": true,
+          "detail": "build=681648, file=681648"
+        }
+      ],
+      "warnings": [],
+      "header": {
+        "Title": "Anti-AdTracking Filter (Anti-AdBlock-Filter + AD-Tracking, merged)",
+        "Description": "合并 Anti-AdBlock-Filter 与 AD-Tracking 两份常规过滤器，跨源去重并再次 lint，适配 AdGuard for Windows 过滤器编辑器",
+        "Version": "20261202.1853",
+        "Last modified": "2026-12-02T18:53:23Z",
+        "Expires": "6 hours",
+        "Homepage": "https://github.com/karllagerfeld-cn/Ad-Tracking-Filters",
+        "Total count": "681648"
+      },
+      "rules": 681648,
+      "syntaxErrors": [],
+      "duplicates": 0,
+      "lint": {
+        "errorCount": 0,
+        "fatalErrorCount": 0,
+        "warningCount": 1
       },
       "ok": true
     }
