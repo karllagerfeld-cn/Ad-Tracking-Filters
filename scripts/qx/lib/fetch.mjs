@@ -37,7 +37,7 @@ export const SOURCES = {
   },
 };
 
-const UA = 'adguard-rules-qx-builder/1.0 (+https://github.com/karllagerfeld-cn/adguard-rules)';
+const UA = 'ad-tracking-filters-qx-builder/1.0 (+https://github.com/karllagerfeld-cn/Ad-Tracking-Filters)';
 
 async function download(url) {
   const response = await fetch(url, { headers: { 'User-Agent': UA, Accept: '*/*' }, redirect: 'follow' });
