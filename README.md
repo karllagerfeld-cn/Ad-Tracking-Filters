@@ -13,7 +13,7 @@
 5. 产物内规则顺序固定（`@@` 例外 → 普通网络规则 → 元素隐藏规则，组内按字符串升序），同样输入永远得到同样输出，把每次更新的 diff 压到最小；规则正文无变化时不重写文件、不产生提交。
 
 ## 订阅链接
-1. AdGuard：建议订阅规则1+规则2，过滤器编辑器订阅 `Anti-AdBlock-Filter.txt`，DNS 过滤器编辑器订阅 `Anti-AdTracking-Dns.txt`。
+1. AdGuard：建议同时订阅规则1+规则2，过滤器编辑器订阅 `规则1`，DNS过滤器编辑器订阅 `规则2`。
 2. Quantumult X：订阅 `Anti-AdTracking-QX.list`，走 `[filter_remote]`，策略统一 `reject`。
 3. 所有上游规则：Anti-AD、Adguard Tracking Protection filter、AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts、ShadowWhisperer Tracking
 
