@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T17:15:53Z",
+  "checkedAt": "2026-12-02T18:16:33Z",
   "products": {
     "Anti-AdBlock-Filter.txt": {
       "file": "adguard/Anti-AdBlock-Filter.txt",
@@ -325,6 +325,105 @@
         "Total count": "132260"
       },
       "rules": 132260,
+      "duplicates": 0,
+      "samples": {
+        "cosmetic": [],
+        "httpModifiers": [],
+        "pathRules": [],
+        "malformed": [],
+        "homeOnly": []
+      },
+      "breakdown": {
+        "cosmetic": 0,
+        "httpModifiers": 0,
+        "pathRules": 0,
+        "whitespace": 0,
+        "malformed": 0,
+        "homeOnly": 0
+      },
+      "ok": true
+    },
+    "Anti-AdTracking-Dns.txt": {
+      "file": "adguard/Anti-AdTracking-Dns.txt",
+      "kind": "dns",
+      "editor": "DNS 过滤器编辑器",
+      "errors": [],
+      "checks": [
+        {
+          "name": "non-empty",
+          "ok": true,
+          "detail": "334680 rules (min 100000)"
+        },
+        {
+          "name": "no element-hiding rules",
+          "ok": true,
+          "detail": "0 found"
+        },
+        {
+          "name": "no HTTP modifiers",
+          "ok": true,
+          "detail": "0 found"
+        },
+        {
+          "name": "no AdGuard Home-only modifiers ($client/$ctag/$respgeo)",
+          "ok": true,
+          "detail": "0 found"
+        },
+        {
+          "name": "no path / URL rules",
+          "ok": true,
+          "detail": "0 found"
+        },
+        {
+          "name": "no illegal whitespace / control chars",
+          "ok": true,
+          "detail": "0 found"
+        },
+        {
+          "name": "DNS engine syntax",
+          "ok": true,
+          "detail": "0 rules rejected by inspectDnsRule"
+        },
+        {
+          "name": "duplicates",
+          "ok": true,
+          "detail": "0 duplicated rules"
+        },
+        {
+          "name": "encoding",
+          "ok": true,
+          "detail": "LF only"
+        },
+        {
+          "name": "total count header",
+          "ok": true,
+          "detail": "header=334680, actual=334680"
+        },
+        {
+          "name": "deterministic order (exception → network → cosmetic, lexicographic)",
+          "ok": true,
+          "detail": "334680 rules in canonical order"
+        },
+        {
+          "name": "stats equation (candidates - duplicates - invalid = final)",
+          "ok": true,
+          "detail": "487313 - 140272 - 12361 = 334680 / stats.total=334680 / equation.final=334680"
+        },
+        {
+          "name": "stats total == actual rules in file",
+          "ok": true,
+          "detail": "build=334680, file=334680"
+        }
+      ],
+      "warnings": [],
+      "header": {
+        "Title": "Anti-AdTracking DNS Filter (Anti-Adblock-Dns + SW-Tracking, merged)",
+        "Description": "合并 Anti-Adblock-Dns 与 SW-Tracking 两份 DNS 过滤器，跨源去重并做父域压缩，适配 AdGuard for Windows DNS 过滤器编辑器",
+        "Last modified": "2026-12-02T18:16:32Z",
+        "Expires": "6 hours",
+        "Total count": "334680"
+      },
+      "rules": 334680,
       "duplicates": 0,
       "samples": {
         "cosmetic": [],
