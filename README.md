@@ -15,7 +15,7 @@
 ## 订阅链接
 1. AdGuard：建议订阅规则1+规则2，过滤器编辑器订阅 `Anti-AdBlock-Filter.txt`，DNS 过滤器编辑器订阅 `Anti-AdTracking-Dns.txt`。
 2. Quantumult X：订阅 `Anti-AdTracking-QX.list`，走 `[filter_remote]`，策略统一 `reject`。
-3.所有上游规则：Anti-AD、Adguard Tracking Protection filter、AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts、ShadowWhisperer Tracking
+3. 所有上游规则：Anti-AD、Adguard Tracking Protection filter、AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts、ShadowWhisperer Tracking
 
 | 文件 | 内容 | 条数 | 原始链接 | 加速链接1 | 加速链接2 | 加速链接3 | 适配说明 |
 |:-|:-|:-|:-|:-|:-|:-|:-|
