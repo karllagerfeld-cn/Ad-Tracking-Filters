@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T15:57:40Z",
-  "homepage": "https://github.com/karllagerfeld-cn/adguard-rules",
+  "generatedAt": "2026-12-02T17:15:10Z",
+  "homepage": "https://github.com/karllagerfeld-cn/Ad-Tracking-Filters",
   "sortOrder": "exception → network → cosmetic, then lexicographic",
   "headerComparison": "仅比对规则正文，忽略 ! Last modified / ! Version 等全部注释头字段",
   "products": {
     "generalFilter": {
       "file": "adguard/Anti-AdBlock-Filter.txt",
-      "subscriptionUrl": "https://raw.githubusercontent.com/karllagerfeld-cn/adguard-rules/refs/heads/main/adguard/Anti-AdBlock-Filter.txt",
+      "subscriptionUrl": "https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-AdBlock-Filter.txt",
       "editor": "AdGuard for Windows - 过滤器编辑器",
       "sources": [
         {
@@ -169,16 +169,16 @@
         "passes": 1
       },
       "bytes": 8343608,
-      "changed": true
+      "changed": false
     },
     "adTracking": {
       "file": "adguard/AD-Tracking.txt",
-      "subscriptionUrl": "https://raw.githubusercontent.com/karllagerfeld-cn/adguard-rules/refs/heads/main/adguard/AD-Tracking.txt",
+      "subscriptionUrl": "https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/AD-Tracking.txt",
       "editor": "AdGuard for Windows - 过滤器编辑器",
       "source": {
         "id": "src3-spyware",
         "label": "AdGuard Spyware filter",
-        "inputLines": 508197,
+        "inputLines": 508199,
         "comments": 3966,
         "directives": 162,
         "excludedByCondition": 124,
@@ -186,8 +186,8 @@
         "empty": 15,
         "invalid": 0,
         "duplicate": 176,
-        "kept": 503474,
-        "candidates": 503650,
+        "kept": 503476,
+        "candidates": 503652,
         "reasons": [],
         "unknownFlags": [
           "ext_ublock",
@@ -198,15 +198,15 @@
         "includes": 0,
         "unbalancedDirectives": 0
       },
-      "candidates": 503650,
+      "candidates": 503652,
       "duplicates": 176,
       "invalidRules": 5,
-      "total": 503469,
+      "total": 503471,
       "equation": {
-        "candidates": 503650,
+        "candidates": 503652,
         "duplicates": 176,
         "invalid": 5,
-        "final": 503469,
+        "final": 503471,
         "ok": true
       },
       "invalid": [],
@@ -270,12 +270,12 @@
         "warningCount": 0,
         "passes": 1
       },
-      "bytes": 16831284,
-      "changed": false
+      "bytes": 16831332,
+      "changed": true
     },
     "dnsFilter": {
       "file": "adguard/Anti-Adblock-Dns.txt",
-      "subscriptionUrl": "https://raw.githubusercontent.com/karllagerfeld-cn/adguard-rules/refs/heads/main/adguard/Anti-Adblock-Dns.txt",
+      "subscriptionUrl": "https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-Adblock-Dns.txt",
       "editor": "AdGuard for Windows - DNS 过滤器编辑器",
       "sources": [
         {
@@ -320,11 +320,11 @@
         }
       ],
       "bytes": 6706497,
-      "changed": true
+      "changed": false
     },
     "swTracking": {
       "file": "adguard/SW-Tracking.txt",
-      "subscriptionUrl": "https://raw.githubusercontent.com/karllagerfeld-cn/adguard-rules/refs/heads/main/adguard/SW-Tracking.txt",
+      "subscriptionUrl": "https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/SW-Tracking.txt",
       "editor": "AdGuard for Windows - DNS 过滤器编辑器",
       "source": {
         "inputLines": 134462,
@@ -387,8 +387,8 @@
       "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/refs/heads/master/filters/filter_3_Spyware/filter.txt",
       "usedUrl": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/refs/heads/master/filters/filter_3_Spyware/filter.txt",
       "fromCache": false,
-      "lines": 508197,
-      "bytes": 17571279
+      "lines": 508199,
+      "bytes": 17571323
     },
     "src4": {
       "label": "AdBlock DNS (217heidai)",
@@ -423,8 +423,8 @@
       "invalidRules": 47,
       "total": 206416,
       "bytes": 8343608,
-      "changed": true,
-      "subscriptionUrl": "https://raw.githubusercontent.com/karllagerfeld-cn/adguard-rules/refs/heads/main/adguard/Anti-AdBlock-Filter.txt"
+      "changed": false,
+      "subscriptionUrl": "https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-AdBlock-Filter.txt"
     },
     {
       "name": "Anti-Adblock-Dns.txt",
@@ -433,18 +433,18 @@
       "invalidRules": 2396,
       "total": 280552,
       "bytes": 6706497,
-      "changed": true,
-      "subscriptionUrl": "https://raw.githubusercontent.com/karllagerfeld-cn/adguard-rules/refs/heads/main/adguard/Anti-Adblock-Dns.txt"
+      "changed": false,
+      "subscriptionUrl": "https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-Adblock-Dns.txt"
     },
     {
       "name": "AD-Tracking.txt",
-      "candidates": 503650,
+      "candidates": 503652,
       "duplicates": 176,
       "invalidRules": 5,
-      "total": 503469,
-      "bytes": 16831284,
-      "changed": false,
-      "subscriptionUrl": "https://raw.githubusercontent.com/karllagerfeld-cn/adguard-rules/refs/heads/main/adguard/AD-Tracking.txt"
+      "total": 503471,
+      "bytes": 16831332,
+      "changed": true,
+      "subscriptionUrl": "https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/AD-Tracking.txt"
     },
     {
       "name": "SW-Tracking.txt",
@@ -454,7 +454,7 @@
       "total": 132260,
       "bytes": 3234791,
       "changed": false,
-      "subscriptionUrl": "https://raw.githubusercontent.com/karllagerfeld-cn/adguard-rules/refs/heads/main/adguard/SW-Tracking.txt"
+      "subscriptionUrl": "https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/SW-Tracking.txt"
     }
   ]
 }

@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261202.1549
-! Last modified: 2026-12-02T15:49:27Z
+! Version: 20261202.1715
+! Last modified: 2026-12-02T17:15:44Z
 ! Expires: 6 hours
-! Homepage: https://github.com/karllagerfeld-cn/adguard-rules
-! Total count: 503469
+! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
+! Total count: 503471
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -381813,6 +381813,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bookitnow.lt/gtm/
 ||bookoff.co.jp/assets/js/ac/tag-analyze.js
 ||bookoffonline.co.jp/files/tracking/
+||bookroadtest.com^
 ||books-analytics-events.apple.com^
 ||books-analytics-events.news.apple-dns.net^
 ||books.wonderwraps.com^
@@ -385426,6 +385427,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||co.vaicore.xyz^
 ||co8386c3.eulerian.io^
 ||co932.coloradopolitics.com^
+||coachingalerts.com^
 ||coachweb.com/vite/assets/JwPlayer/Shared/Analytics.*.js
 ||coachweb.com/vite/assets/JwPlayer/Shared/TrackingEvents.*.js
 ||coalkitchen.com^
