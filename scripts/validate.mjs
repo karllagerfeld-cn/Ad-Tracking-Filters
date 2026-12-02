@@ -39,6 +39,14 @@ const PRODUCTS = [
     minRules: 500,
     requiredHeader: ['Title', 'Description', 'Last modified', 'Expires', 'Total count'],
   },
+  {
+    file: 'Anti-AdTracking-Dns.txt',
+    key: 'antiAdTrackingDns',
+    kind: 'dns',
+    editor: 'DNS 过滤器编辑器',
+    minRules: 100000,
+    requiredHeader: ['Title', 'Description', 'Last modified', 'Expires', 'Total count'],
+  },
 ];
 
 const PARSE_OPTIONS = { tolerant: true, parseAbpSpecificRules: true, parseUboSpecificRules: false, parseHostRules: true };

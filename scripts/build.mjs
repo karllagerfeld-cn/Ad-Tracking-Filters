@@ -136,7 +136,7 @@ async function main() {
   ensureDir(WORK_DIR);
 
   const startedAt = new Date();
-  log('== 1/4 拉取上游 ==');
+  log('== 1/5 拉取上游 ==');
   const inputs = {};
   for (const key of ['src1', 'src2', 'src3', 'src4', 'src5', 'src6']) {
     const source = SOURCES[key];
@@ -157,7 +157,7 @@ async function main() {
   };
 
   // ---------------------------------------------------------------- product 1
-  log('== 2/4 常规过滤器 Anti-AdBlock-Filter.txt (源 1 + 源 2) ==');
+  log('== 2/5 常规过滤器 Anti-AdBlock-Filter.txt (源 1 + 源 2) ==');
   const generalTotals = { directives: 0 };
   const source1 = collectGeneralSource({ id: SOURCES.src1.id, text: inputs.src1.text }, SOURCES.src1.label, generalTotals);
   const source2 = collectGeneralSource({ id: SOURCES.src2.id, text: inputs.src2.text }, SOURCES.src2.label, generalTotals);
@@ -212,7 +212,7 @@ async function main() {
   log(`  候选 ${eq1.candidates} - 去重 ${eq1.duplicates} - 剔除 ${eq1.invalid} = ${eq1.final} 条，写入 ${formatBytes(write1.bytes)}`);
 
   // ---------------------------------------------------------------- product 3
-  log('== 3/4 常规过滤器 AD-Tracking.txt (源 3) ==');
+  log('== 3/5 常规过滤器 AD-Tracking.txt (源 3) ==');
   const spyTotals = { directives: 0 };
   const source3 = collectGeneralSource({ id: SOURCES.src3.id, text: inputs.src3.text }, SOURCES.src3.label, spyTotals);
   const lint3 = lintAndDrop(source3.rules);
@@ -266,7 +266,7 @@ async function main() {
   log(`  候选 ${eq3.candidates} - 去重 ${eq3.duplicates} - 剔除 ${eq3.invalid} = ${eq3.final} 条，写入 ${formatBytes(write3.bytes)}`);
 
   // ---------------------------------------------------------------- product 2
-  log('== 4/4 DNS 过滤器 ==');
+  log('== 4/5 DNS 过滤器 ==');
   const workSrc4 = path.join(WORK_DIR, 'dns-src4-adblockdns.txt');
   const workSrc5 = path.join(WORK_DIR, 'dns-src5-antidad-easylist.txt');
   fs.writeFileSync(workSrc4, inputs.src4.text, 'utf8');
@@ -371,9 +371,61 @@ async function main() {
   };
   log(`  候选 ${eq4.candidates} - 去重 ${eq4.duplicates} - 剔除 ${eq4.invalid} = ${eq4.final} 条`);
 
+  // ---------------------------------------------------------------- product 5
+  log('== 5/5 DNS 合并产物 Anti-AdTracking-Dns.txt (DNS 过滤器 2 + 4) ==');
+  const preMerged = [...preAll, ...convertedSw.rules];
+  const compiledMerged = await compileDnsList({
+    name: 'Anti-AdTracking DNS Filter',
+    files: [workSrc4, workSrc5, workSw],
+  });
+  const refinedMerged = refineDnsRules(compiledMerged);
+  const rules5 = sortRules(refinedMerged.rules);
+
+  const mergedReasons = classifyRemovals(preMerged, rules5);
+  const eq5 = equation('Anti-AdTracking-Dns.txt', {
+    candidates: preMerged.length,
+    duplicates: preMerged.length - uniqueCount(preMerged),
+    invalid: mergedReasons.reduce((n, item) => n + item.count, 0),
+    final: rules5.length,
+  });
+
+  const file5 = path.join(ADGUARD_DIR, 'Anti-AdTracking-Dns.txt');
+  const write5 = writeRulesFile(
+    file5,
+    headerDns(
+      'Anti-AdTracking DNS Filter (Anti-Adblock-Dns + SW-Tracking, merged)',
+      '合并 Anti-Adblock-Dns 与 SW-Tracking 两份 DNS 过滤器，跨源去重并做父域压缩，适配 AdGuard for Windows DNS 过滤器编辑器',
+      rules5.length,
+    ),
+    rules5,
+  );
+
+  report.products.antiAdTrackingDns = {
+    file: path.relative(ROOT, file5).replace(/\\/g, '/'),
+    subscriptionUrl: PRODUCT_URLS.antiAdTrackingDns,
+    editor: 'AdGuard for Windows - DNS 过滤器编辑器',
+    mergedFrom: [
+      { id: SOURCES.src4.id, label: SOURCES.src4.label, ruleLines: preRules4.length },
+      { id: SOURCES.src5.id, label: SOURCES.src5.label, ruleLines: preRules5.length },
+      { id: SOURCES.src6.id, label: SOURCES.src6.label, ruleLines: convertedSw.rules.length },
+    ],
+    compiledRules: compiledMerged.length,
+    rejectedByRefine: refinedMerged.rejected.length,
+    candidates: eq5.candidates,
+    duplicates: eq5.duplicates,
+    invalidRules: eq5.invalid,
+    total: eq5.final,
+    equation: eq5,
+    invalid: mergedReasons,
+    bytes: write5.bytes,
+    changed: write5.changed,
+  };
+  log(`  候选 ${eq5.candidates} - 去重 ${eq5.duplicates} - 剔除 ${eq5.invalid} = ${eq5.final} 条，写入 ${formatBytes(write5.bytes)}`);
+
   report.summary = [
     ['Anti-AdBlock-Filter.txt', report.products.generalFilter],
     ['Anti-Adblock-Dns.txt', report.products.dnsFilter],
+    ['Anti-AdTracking-Dns.txt', report.products.antiAdTrackingDns],
     ['AD-Tracking.txt', report.products.adTracking],
     ['SW-Tracking.txt', report.products.swTracking],
   ].map(([name, product]) => ({

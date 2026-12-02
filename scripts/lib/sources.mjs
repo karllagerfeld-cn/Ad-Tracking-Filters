@@ -14,6 +14,7 @@ export const PRODUCT_URLS = {
   dnsFilter: `${RAW_BASE}/adguard/Anti-Adblock-Dns.txt`,
   adTracking: `${RAW_BASE}/adguard/AD-Tracking.txt`,
   swTracking: `${RAW_BASE}/adguard/SW-Tracking.txt`,
+  antiAdTrackingDns: `${RAW_BASE}/adguard/Anti-AdTracking-Dns.txt`,
 };
 
 /**

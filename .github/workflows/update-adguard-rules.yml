@@ -34,13 +34,13 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Build the 4 filter lists from upstream
+      - name: Build the 5 filter lists from upstream
         # --fresh 强制重新下载 6 个上游，避免 CI 命中本地缓存
         run: node scripts/build.mjs --fresh
         env:
           CONSOLA_LEVEL: '1'
 
-      - name: Validate the 4 filter lists
+      - name: Validate the 5 filter lists
         # 任一产物校验失败 => 任务失败，后面的提交步骤不会执行
         run: node scripts/validate.mjs
 
