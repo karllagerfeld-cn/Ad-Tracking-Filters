@@ -1,7 +1,6 @@
 # Ad-Tracking-Filters
 去广告、反追踪规则合并库，每 6 小时更新一次。  
 平时要给自己和几台设备维护 AdGuard 与 Quantumult X 的拦截清单，一个个源手动加太麻烦，于是写了这套构建脚本，定时从上游拉取、清洗、去重、校验后自动发布。
-
 ## 重要公告
 1. 20261203：仓库已由 `adguard-rules` 更名为 `Ad-Tracking-Filters`，GitHub 对旧地址和旧订阅链接做 301 跳转，已有订阅可以继续用，想换成新地址见下方表格。
 2. 20261203：Quantumult X 清单已并入本仓库 `Quantumult-X/` 目录，原先的独立仓库已删除。
@@ -14,8 +13,9 @@
 5. 产物内规则顺序固定（`@@` 例外 → 普通网络规则 → 元素隐藏规则，组内按字符串升序），同样输入永远得到同样输出，把每次更新的 diff 压到最小；规则正文无变化时不重写文件、不产生提交。
 
 ## 订阅链接
-1. AdGuard for Windows：过滤器编辑器订阅 `Anti-AdBlock-Filter.txt`，DNS 过滤器编辑器订阅 `Anti-AdTracking-Dns.txt`。
+1. AdGuard：建议订阅规则1+规则2，过滤器编辑器订阅 `Anti-AdBlock-Filter.txt`，DNS 过滤器编辑器订阅 `Anti-AdTracking-Dns.txt`。
 2. Quantumult X：订阅 `Anti-AdTracking-QX.list`，走 `[filter_remote]`，策略统一 `reject`。
+3.所有上游规则：Anti-AD、Adguard Tracking Protection filter、AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts、ShadowWhisperer Tracking
 
 | 文件 | 内容 | 条数 | 原始链接 | 加速链接1 | 加速链接2 | 加速链接3 | 适配说明 |
 |:-|:-|:-|:-|:-|:-|:-|:-|
