@@ -24,6 +24,25 @@ const PARSE_OPTIONS = {
   parseHostRules: true,
 };
 
+/**
+ * Modifiers that are officially supported by AdGuard for Windows (CoreLibs) but
+ * are still missing from the AGLint/AGTree compatibility table, which makes the
+ * linter report them as "Non-existent modifier". They must not be dropped.
+ *
+ * - `$urltransform` — CoreLibs v1.15+
+ * - `$xmlprune`     — documented for CoreLibs apps
+ */
+export const AGLINT_EXTRA_ALLOWED_MODIFIERS = ['urltransform', 'xmlprune'];
+
+const AGLINT_FALSE_POSITIVE = new RegExp(
+  `Non-existent modifier: '(?:${AGLINT_EXTRA_ALLOWED_MODIFIERS.join('|')})'`,
+);
+
+/** True for AGLint problems caused only by the lagging modifier table. */
+export function isAgLintFalsePositive(problem) {
+  return AGLINT_FALSE_POSITIVE.test(problem.message);
+}
+
 const COSMETIC_START = /^#[#@?$%]/;
 const CONTROL_CHARS = /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/;
 const PURE_DOMAIN_RULE = /^(@@)?\|\|([A-Za-z0-9.*_-]+)\^(\$[A-Za-z0-9,=_.|~*-]+)?$/;
@@ -79,6 +98,7 @@ export function collectGeneralSource(source, label, totals) {
     invalid: 0,
     duplicate: 0,
     kept: 0,
+    candidates: 0,
     reasons: {},
     reasonSamples: {},
     unknownFlags: new Set(),
@@ -145,6 +165,7 @@ export function collectGeneralSource(source, label, totals) {
     }
 
     const ast = parseRule(text);
+    stats.candidates += 1;
     if (ast.category === 'Invalid' || ast.type === 'InvalidRule') {
       stats.invalid += 1;
       bucket(stats, 'syntax error', reasonOf(ast.error), text);
@@ -190,13 +211,22 @@ function severityIsError(problem) {
 export function lintAndDrop(rules, maxPasses = 6) {
   const linter = new Linter(true, AGLINT_CONFIG);
   const dropped = [];
+  const falsePositives = [];
   let current = rules;
 
   for (let pass = 1; pass <= maxPasses; pass += 1) {
     const result = linter.lint(current.join('\n'));
-    const bad = result.problems.filter(severityIsError);
+    const errors = result.problems.filter(severityIsError);
+    const bad = [];
+    for (const problem of errors) {
+      if (isAgLintFalsePositive(problem)) {
+        if (pass === 1) falsePositives.push({ line: problem.position.startLine, message: problem.message, rule: current[problem.position.startLine - 1] });
+        continue;
+      }
+      bad.push(problem);
+    }
     if (bad.length === 0) {
-      return { rules: current, dropped, errorCount: 0, fatalErrorCount: 0, warningCount: result.warningCount, passes: pass };
+      return { rules: current, dropped, falsePositives, errorCount: 0, fatalErrorCount: 0, warningCount: result.warningCount, passes: pass };
     }
     const badLines = new Map();
     for (const problem of bad) {
@@ -213,7 +243,7 @@ export function lintAndDrop(rules, maxPasses = 6) {
       }
     });
     if (next.length === current.length) {
-      return { rules: current, dropped, errorCount: result.errorCount, fatalErrorCount: result.fatalErrorCount, warningCount: result.warningCount, passes: pass };
+      return { rules: current, dropped, falsePositives, errorCount: result.errorCount, fatalErrorCount: result.fatalErrorCount, warningCount: result.warningCount, passes: pass };
     }
     current = next;
   }
@@ -222,6 +252,7 @@ export function lintAndDrop(rules, maxPasses = 6) {
   return {
     rules: current,
     dropped,
+    falsePositives,
     errorCount: final.errorCount,
     fatalErrorCount: final.fatalErrorCount,
     warningCount: final.warningCount,

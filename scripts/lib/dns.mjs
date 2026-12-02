@@ -4,17 +4,21 @@ import { domainToASCII } from 'node:url';
 import compile from '@adguard/hostlist-compiler';
 import { splitLines, ensureDir, WORK_DIR } from './util.mjs';
 
-/** Modifiers the AdGuard DNS engine understands. */
+/**
+ * Modifiers accepted by the AdGuard for Windows local DNS engine.
+ * Server-only modifiers (`$client`, `$ctag`, `$respgeo`) are intentionally NOT
+ * allowed here — they exist only in AdGuard Home / Private AdGuard DNS.
+ */
 export const DNS_MODIFIERS = new Set([
   'important',
   'badfilter',
   'denyallow',
   'dnstype',
   'dnsrewrite',
-  'client',
-  'ctag',
-  'respgeo',
 ]);
+
+/** Modifiers that only AdGuard Home / Private AdGuard DNS understand. */
+export const HOME_ONLY_MODIFIERS = new Set(['client', 'ctag', 'respgeo']);
 
 /** HTTP-only / cosmetic modifiers that must never appear in a DNS filter. */
 const HTTP_MODIFIERS = new Set([
@@ -102,6 +106,7 @@ function checkModifiers(modifierText) {
     if (trimmed === '') return { ok: false, reason: 'empty modifier' };
     const name = trimmed.split('=')[0].trim();
     if (HTTP_MODIFIERS.has(name)) return { ok: false, reason: `HTTP modifier $${name} not supported by DNS engine` };
+    if (HOME_ONLY_MODIFIERS.has(name)) return { ok: false, reason: `modifier $${name} is AdGuard Home only` };
     if (!DNS_MODIFIERS.has(name)) return { ok: false, reason: `unknown modifier $${name}` };
     modifiers.push(trimmed);
   }

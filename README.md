@@ -36,9 +36,12 @@ node scripts/validate.mjs        # 语法校验，失败时退出码非 0
 构建要点：
 
 1. **常规过滤器**：展开 `!#if` / `!#else` / `!#endif`（按 AdGuard for Windows 平台求值）、读取 `!+ PLATFORM()` 提示、剔除注释与空行、用 agtree 逐行解析、用 aglint 剔除未知修饰符与非法 CSS，再做完全去重；统一生成 `Title / Description / Version / Last modified / Expires / Homepage / Total count` 头部。
-2. **DNS 过滤器**：走 `@adguard/hostlist-compiler` 的 `RemoveComments → TrimLines → RemoveEmptyLines → Validate → Deduplicate → Compress`，再按 DNS 引擎语法白名单复核（只保留 `||domain^`、`@@||domain^`、`/regex/` 及 `$important/$badfilter/$denyallow/$dnstype/$dnsrewrite/$client/$ctag/$respgeo`）。
+2. **DNS 过滤器**：走 `@adguard/hostlist-compiler` 的 `RemoveComments → TrimLines → RemoveEmptyLines → Validate → Deduplicate → Compress`，再按 DNS 引擎语法白名单复核（只保留 `||domain^`、`@@||domain^`、`/regex/` 及 `$important/$badfilter/$denyallow/$dnstype/$dnsrewrite`）。仅 AdGuard Home / Private DNS 支持的 `$client/$ctag/$respgeo` 会被判为非法并剔除。
 3. **裸域名清单**：逐条清洗（去注释、去 IP、去 localhost、IDN 转 Punycode、域名合法性校验）后统一转成 `||domain^`，再交给 hostlist-compiler 复核压缩。
-4. 规则体没有变化时不重写文件，也不刷新 `Last modified`，避免每次定时任务都产生空提交。
+4. **确定性排序**：所有产物按「`@@` 例外 → 普通网络规则 → 元素隐藏规则」分组，组内按字符串逐码位升序，保证同样输入永远得到同样顺序，把每次更新的 diff 压到最小。
+5. **只比对规则正文**：`writeRulesFile()` 忽略整个 `!` 注释头（`Last modified`、`Version`、`Total count` 等），正文完全一致就原样保留文件、不刷新时间戳，CI 判定无变更后直接跳过提交。
+6. **AGLint 兼容性放行**：`$urltransform`、`$xmlprune` 是 AdGuard for Windows（CoreLibs）正式支持、但 AGLint/AGTree 修饰符表尚未收录的修饰符，构建与校验都会显式放行，不再误删（计入 `ignoredFalsePositives`）。
+7. **统计口径**：`reports/build-stats.json` 中每个产物都满足 `candidates - duplicates - invalidRules = total`，`validate.mjs` 会重新计算并交叉校验该等式，同时核对 `total` 与文件实际规则数一致。
 
 ## 定时更新
 

@@ -53,9 +53,36 @@ export function stripLeadingComments(text) {
 }
 
 /**
+ * Deterministic ordering: exception rules first, then network rules, then
+ * cosmetic rules, lexicographic inside every group. A stable order keeps the Git
+ * diff of a 6-hourly rebuild as small as possible.
+ */
+export function sortRules(rules) {
+  const decorated = rules.map((rule) => ({ rule, rank: ruleRank(rule) }));
+  decorated.sort((a, b) => {
+    if (a.rank !== b.rank) return a.rank - b.rank;
+    if (a.rule < b.rule) return -1;
+    if (a.rule > b.rule) return 1;
+    return 0;
+  });
+  return decorated.map((item) => item.rule);
+}
+
+function ruleRank(rule) {
+  if (rule.startsWith('@@')) return 0;
+  if (rule.startsWith('#')) return 2;
+  if (/##|#@#|#\?#|#\$#|#%#|\$\$/.test(rule)) return 2;
+  return 1;
+}
+
+/**
  * Write the filter file only when its rule body actually changed, so a run with
  * identical upstream content does not bump `Last modified` and does not create an
  * empty commit in CI.
+ *
+ * The comparison deliberately ignores the whole metadata block (`! Title:`,
+ * `! Version:`, `! Last modified:`, `! Total count:` ...) and only looks at the
+ * rule body, so regenerating with a new timestamp never touches the file.
  */
 export function writeRulesFile(file, headerLines, rules) {
   const body = rules.join('\n');

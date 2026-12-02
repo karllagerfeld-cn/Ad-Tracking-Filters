@@ -8,6 +8,7 @@ import {
   ensureDir,
   writeText,
   writeRulesFile,
+  sortRules,
   isoStamp,
   versionStamp,
   formatBytes,
@@ -24,6 +25,7 @@ import {
 } from './lib/dns.mjs';
 
 const fresh = process.argv.includes('--fresh') || process.env.FRESH === '1';
+const SORT_ORDER = 'exception → network → cosmetic, then lexicographic';
 
 function log(message) {
   process.stdout.write(`${message}\n`);
@@ -53,6 +55,18 @@ function headerDns(title, description, total) {
     `! Total count: ${total}`,
     '!',
   ];
+}
+
+/** 原始有效规则数 - 去重数 - 剔除非法数 = 最终规则数 */
+function equation(label, { candidates, duplicates, invalid, final }) {
+  const ok = candidates - duplicates - invalid === final;
+  const balance = { candidates, duplicates, invalid, final, ok };
+  if (!ok) {
+    throw new Error(
+      `${label}: 统计口径不平衡 ${candidates} - ${duplicates} - ${invalid} = ${candidates - duplicates - invalid}，但最终为 ${final}`,
+    );
+  }
+  return balance;
 }
 
 function reasonList(stats) {
@@ -112,6 +126,10 @@ function classifyRemovals(preRules, finalRules) {
   return [...reasons.values()].sort((a, b) => b.count - a.count);
 }
 
+function uniqueCount(rules) {
+  return new Set(rules.map((rule) => rule.trim())).size;
+}
+
 async function main() {
   ensureDir(ADGUARD_DIR);
   ensureDir(REPORTS_DIR);
@@ -130,6 +148,8 @@ async function main() {
   const report = {
     generatedAt: isoStamp(startedAt),
     homepage: HOMEPAGE,
+    sortOrder: SORT_ORDER,
+    headerComparison: '仅比对规则正文，忽略 ! Last modified / ! Version 等全部注释头字段',
     products: {},
     inputs: Object.fromEntries(
       Object.entries(inputs).map(([key, value]) => [key, { label: SOURCES[key].label, url: SOURCES[key].url, usedUrl: value.usedUrl, fromCache: value.fromCache, lines: value.lines, bytes: value.bytes }]),
@@ -145,6 +165,11 @@ async function main() {
   const lint2 = lintAndDrop(source2.rules);
   const merged12 = mergeGeneralLists([lint1.rules, lint2.rules]);
   const finalCheck12 = lintAndDrop(merged12.rules, 2);
+  const rules1 = sortRules(finalCheck12.rules);
+
+  const candidates1 = source1.stats.candidates + source2.stats.candidates;
+  const invalid1 = source1.stats.invalid + source2.stats.invalid + lint1.dropped.length + lint2.dropped.length;
+  const eq1 = equation('Anti-AdBlock-Filter.txt', { candidates: candidates1, duplicates: merged12.duplicates, invalid: invalid1, final: rules1.length });
 
   const file1 = path.join(ADGUARD_DIR, 'Anti-AdBlock-Filter.txt');
   const write1 = writeRulesFile(
@@ -152,9 +177,9 @@ async function main() {
     headerGeneral(
       'Anti-AdBlock Filter (217heidai + anti-AD, merged)',
       '合并 217heidai AdBlock Filter 与 anti-AD for AdGuard，去重并剔除非法规则后适配 AdGuard for Windows 过滤器编辑器',
-      finalCheck12.rules.length,
+      rules1.length,
     ),
-    finalCheck12.rules,
+    rules1,
   );
 
   report.products.generalFilter = {
@@ -163,25 +188,28 @@ async function main() {
     editor: 'AdGuard for Windows - 过滤器编辑器',
     sources: [source1.stats, source2.stats].map((stats) => ({
       ...stats,
-      unknownFlags: stats.unknownFlags,
       reasons: reasonList(stats),
       reasonSamples: undefined,
+      unknownFlags: stats.unknownFlags,
     })),
-    inputRuleLines: source1.stats.kept + source1.stats.invalid + source1.stats.duplicate + source2.stats.kept + source2.stats.invalid + source2.stats.duplicate,
-    invalid: reasonList({ ...source1.stats, reasons: { ...source1.stats.reasons, ...source2.stats.reasons } }),
+    candidates: eq1.candidates,
+    duplicates: eq1.duplicates,
+    invalidRules: eq1.invalid,
+    total: eq1.final,
+    equation: eq1,
+    invalid: [...reasonList(source1.stats), ...reasonList(source2.stats)],
     lintDropped: { source1: lintDroppedToReasons(lint1.dropped), source2: lintDroppedToReasons(lint2.dropped) },
-    mergedDuplicates: merged12.duplicates,
+    falsePositivesAllowed: [...lint1.falsePositives, ...lint2.falsePositives],
     lint: {
       errorCount: finalCheck12.errorCount,
       fatalErrorCount: finalCheck12.fatalErrorCount,
       warningCount: finalCheck12.warningCount,
       passes: finalCheck12.passes,
     },
-    total: finalCheck12.rules.length,
     bytes: write1.bytes,
     changed: write1.changed,
   };
-  log(`  有效规则 ${finalCheck12.rules.length} 条，去重 ${merged12.duplicates} 条，写入 ${formatBytes(write1.bytes)}`);
+  log(`  候选 ${eq1.candidates} - 去重 ${eq1.duplicates} - 剔除 ${eq1.invalid} = ${eq1.final} 条，写入 ${formatBytes(write1.bytes)}`);
 
   // ---------------------------------------------------------------- product 3
   log('== 3/4 常规过滤器 AD-Tracking.txt (源 3) ==');
@@ -189,6 +217,13 @@ async function main() {
   const source3 = collectGeneralSource({ id: SOURCES.src3.id, text: inputs.src3.text }, SOURCES.src3.label, spyTotals);
   const lint3 = lintAndDrop(source3.rules);
   const finalCheck3 = lintAndDrop(lint3.rules, 2);
+  const rules3 = sortRules(finalCheck3.rules);
+  const eq3 = equation('AD-Tracking.txt', {
+    candidates: source3.stats.candidates,
+    duplicates: source3.stats.duplicate,
+    invalid: source3.stats.invalid + lint3.dropped.length,
+    final: rules3.length,
+  });
 
   const file3 = path.join(ADGUARD_DIR, 'AD-Tracking.txt');
   const write3 = writeRulesFile(
@@ -196,9 +231,9 @@ async function main() {
     headerGeneral(
       'AD Tracking Filter (AdGuard Spyware filter, converted)',
       '由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器',
-      finalCheck3.rules.length,
+      rules3.length,
     ),
-    finalCheck3.rules,
+    rules3,
   );
 
   report.products.adTracking = {
@@ -211,25 +246,27 @@ async function main() {
       reasonSamples: undefined,
       unknownFlags: source3.stats.unknownFlags,
     },
-    inputRuleLines: source3.stats.kept + source3.stats.invalid + source3.stats.duplicate,
+    candidates: eq3.candidates,
+    duplicates: eq3.duplicates,
+    invalidRules: eq3.invalid,
+    total: eq3.final,
+    equation: eq3,
     invalid: reasonList(source3.stats),
     lintDropped: lintDroppedToReasons(lint3.dropped),
+    falsePositivesAllowed: lint3.falsePositives,
     lint: {
       errorCount: finalCheck3.errorCount,
       fatalErrorCount: finalCheck3.fatalErrorCount,
       warningCount: finalCheck3.warningCount,
       passes: finalCheck3.passes,
     },
-    total: finalCheck3.rules.length,
     bytes: write3.bytes,
     changed: write3.changed,
   };
-  log(`  有效规则 ${finalCheck3.rules.length} 条，写入 ${formatBytes(write3.bytes)}`);
+  log(`  候选 ${eq3.candidates} - 去重 ${eq3.duplicates} - 剔除 ${eq3.invalid} = ${eq3.final} 条，写入 ${formatBytes(write3.bytes)}`);
 
   // ---------------------------------------------------------------- product 2
   log('== 4/4 DNS 过滤器 ==');
-  const dnsReasons = [];
-
   const workSrc4 = path.join(WORK_DIR, 'dns-src4-adblockdns.txt');
   const workSrc5 = path.join(WORK_DIR, 'dns-src5-antidad-easylist.txt');
   fs.writeFileSync(workSrc4, inputs.src4.text, 'utf8');
@@ -237,8 +274,18 @@ async function main() {
 
   const preRules4 = readDnsSourceRules(workSrc4);
   const preRules5 = readDnsSourceRules(workSrc5);
+  const preAll = [...preRules4, ...preRules5];
   const compiledDns = await compileDnsList({ name: 'Anti-AD DNS Filter', files: [workSrc4, workSrc5] });
   const refinedDns = refineDnsRules(compiledDns);
+  const rules2 = sortRules(refinedDns.rules);
+
+  const dnsReasons = classifyRemovals(preAll, rules2);
+  const eq2 = equation('Anti-Adblock-Dns.txt', {
+    candidates: preAll.length,
+    duplicates: preAll.length - uniqueCount(preAll),
+    invalid: dnsReasons.reduce((n, item) => n + item.count, 0),
+    final: rules2.length,
+  });
 
   const file2 = path.join(ADGUARD_DIR, 'Anti-Adblock-Dns.txt');
   const write2 = writeRulesFile(
@@ -246,9 +293,9 @@ async function main() {
     headerDns(
       'Anti-AD DNS Filter (217heidai + anti-AD, merged)',
       '合并 217heidai AdBlock DNS 与 anti-AD easylist，经 hostlist-compiler 清洗压缩，适配 AdGuard for Windows DNS 过滤器编辑器',
-      refinedDns.rules.length,
+      rules2.length,
     ),
-    refinedDns.rules,
+    rules2,
   );
 
   report.products.dnsFilter = {
@@ -259,15 +306,18 @@ async function main() {
       { id: SOURCES.src4.id, label: SOURCES.src4.label, ruleLines: preRules4.length },
       { id: SOURCES.src5.id, label: SOURCES.src5.label, ruleLines: preRules5.length },
     ],
-    inputRuleLines: preRules4.length + preRules5.length,
     compiledRules: compiledDns.length,
-    invalid: classifyRemovals([...preRules4, ...preRules5], refinedDns.rules),
     rejectedByRefine: refinedDns.rejected.length,
-    total: refinedDns.rules.length,
+    candidates: eq2.candidates,
+    duplicates: eq2.duplicates,
+    invalidRules: eq2.invalid,
+    total: eq2.final,
+    equation: eq2,
+    invalid: dnsReasons,
     bytes: write2.bytes,
     changed: write2.changed,
   };
-  log(`  合并前 ${preRules4.length + preRules5.length} 条 → 编译 ${compiledDns.length} 条 → 清理后 ${refinedDns.rules.length} 条`);
+  log(`  候选 ${eq2.candidates} - 去重 ${eq2.duplicates} - 剔除 ${eq2.invalid} = ${eq2.final} 条`);
 
   // ---------------------------------------------------------------- product 4
   const workSw = path.join(WORK_DIR, 'dns-src6-sw-tracking.txt');
@@ -276,6 +326,15 @@ async function main() {
 
   const compiledSw = await compileDnsList({ name: 'ShadowWhisperer Tracking DNS Filter', files: [workSw] });
   const refinedSw = refineDnsRules(compiledSw);
+  const rules4 = sortRules(refinedSw.rules);
+
+  const swReasons = classifyRemovals(convertedSw.rules, rules4);
+  const eq4 = equation('SW-Tracking.txt', {
+    candidates: convertedSw.rules.length,
+    duplicates: convertedSw.stats.duplicates || 0,
+    invalid: swReasons.reduce((n, item) => n + item.count, 0),
+    final: rules4.length,
+  });
 
   const file4 = path.join(ADGUARD_DIR, 'SW-Tracking.txt');
   const write4 = writeRulesFile(
@@ -283,9 +342,9 @@ async function main() {
     headerDns(
       'ShadowWhisperer Tracking DNS Filter',
       '由 ShadowWhisperer BlockLists RAW/Tracking 裸域名清单转换，经 hostlist-compiler 校验压缩，适配 AdGuard for Windows DNS 过滤器编辑器',
-      refinedSw.rules.length,
+      rules4.length,
     ),
-    refinedSw.rules,
+    rules4,
   );
 
   report.products.swTracking = {
@@ -299,15 +358,18 @@ async function main() {
         .sort((a, b) => b.count - a.count),
       reasonSamples: undefined,
     },
-    inputRuleLines: convertedSw.rules.length,
     compiledRules: compiledSw.length,
-    invalid: classifyRemovals(convertedSw.rules, refinedSw.rules),
     rejectedByRefine: refinedSw.rejected.length,
-    total: refinedSw.rules.length,
+    candidates: eq4.candidates,
+    duplicates: eq4.duplicates,
+    invalidRules: eq4.invalid,
+    total: eq4.final,
+    equation: eq4,
+    invalid: swReasons,
     bytes: write4.bytes,
     changed: write4.changed,
   };
-  log(`  裸域名 ${convertedSw.stats.kept} 个 → 编译 ${compiledSw.length} 条 → 清理后 ${refinedSw.rules.length} 条`);
+  log(`  候选 ${eq4.candidates} - 去重 ${eq4.duplicates} - 剔除 ${eq4.invalid} = ${eq4.final} 条`);
 
   report.summary = [
     ['Anti-AdBlock-Filter.txt', report.products.generalFilter],
@@ -316,6 +378,9 @@ async function main() {
     ['SW-Tracking.txt', report.products.swTracking],
   ].map(([name, product]) => ({
     name,
+    candidates: product.candidates,
+    duplicates: product.duplicates,
+    invalidRules: product.invalidRules,
     total: product.total,
     bytes: product.bytes,
     changed: product.changed,
@@ -326,7 +391,7 @@ async function main() {
 
   log('\n== 构建结果 ==');
   for (const row of report.summary) {
-    log(`  ${row.name.padEnd(26)} ${String(row.total).padStart(7)} 条  ${formatBytes(row.bytes)}  ${row.changed ? 'updated' : 'unchanged'}`);
+    log(`  ${row.name.padEnd(26)} ${String(row.candidates).padStart(7)} - ${String(row.duplicates).padStart(6)} - ${String(row.invalidRules).padStart(5)} = ${String(row.total).padStart(7)}  ${formatBytes(row.bytes)}  ${row.changed ? 'updated' : 'unchanged'}`);
   }
 
   const empty = report.summary.filter((row) => row.total === 0);

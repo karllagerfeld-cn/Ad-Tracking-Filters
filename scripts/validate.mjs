@@ -2,13 +2,14 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { RuleParser } from '@adguard/agtree';
 import { Linter } from '@adguard/aglint';
-import { ROOT, ADGUARD_DIR, REPORTS_DIR, readLines, writeText, splitLines, isoStamp } from './lib/util.mjs';
-import { AGLINT_CONFIG } from './lib/general.mjs';
-import { inspectDnsRule } from './lib/dns.mjs';
+import { ROOT, ADGUARD_DIR, REPORTS_DIR, readLines, writeText, splitLines, sortRules, isoStamp } from './lib/util.mjs';
+import { AGLINT_CONFIG, isAgLintFalsePositive } from './lib/general.mjs';
+import { inspectDnsRule, HOME_ONLY_MODIFIERS } from './lib/dns.mjs';
 
 const PRODUCTS = [
   {
     file: 'Anti-AdBlock-Filter.txt',
+    key: 'generalFilter',
     kind: 'general',
     editor: '过滤器编辑器',
     minRules: 8000,
@@ -16,6 +17,7 @@ const PRODUCTS = [
   },
   {
     file: 'Anti-Adblock-Dns.txt',
+    key: 'dnsFilter',
     kind: 'dns',
     editor: 'DNS 过滤器编辑器',
     minRules: 5000,
@@ -23,6 +25,7 @@ const PRODUCTS = [
   },
   {
     file: 'AD-Tracking.txt',
+    key: 'adTracking',
     kind: 'general',
     editor: '过滤器编辑器',
     minRules: 800,
@@ -30,6 +33,7 @@ const PRODUCTS = [
   },
   {
     file: 'SW-Tracking.txt',
+    key: 'swTracking',
     kind: 'dns',
     editor: 'DNS 过滤器编辑器',
     minRules: 500,
@@ -94,11 +98,20 @@ function validateGeneral(product, lines, raw, result) {
   });
 
   const linter = new Linter(true, AGLINT_CONFIG);
-  const lint = linter.lint(body.join('\n'));
+  const lintRaw = linter.lint(body.join('\n'));
+  const lintFalsePositives = lintRaw.problems.filter(isAgLintFalsePositive);
+  const lintErrors = lintRaw.problems.filter(
+    (problem) => (problem.severity === 'error' || problem.severity === 'fatal' || problem.severity === 2 || problem.severity === 3) && !isAgLintFalsePositive(problem),
+  );
+  const lint = {
+    errorCount: lintErrors.filter((problem) => problem.severity === 'error' || problem.severity === 2).length,
+    fatalErrorCount: lintErrors.filter((problem) => problem.severity === 'fatal' || problem.severity === 3).length,
+    warningCount: lintRaw.warningCount,
+  };
 
   result.checks.push({ name: 'header fields', ok: product.requiredHeader.every((key) => Boolean(header[key])), detail: product.requiredHeader.map((key) => `${key}=${header[key] ? 'ok' : 'missing'}`).join(', ') });
   result.checks.push({ name: 'agtree per-line syntax errors', ok: problems.filter((item) => item.message.startsWith('syntax error') || item.message.startsWith('parse exception')).length === 0, detail: `${problems.filter((item) => item.message.startsWith('syntax error') || item.message.startsWith('parse exception')).length} errors` });
-  result.checks.push({ name: 'aglint (AdGuard syntax)', ok: lint.errorCount === 0 && lint.fatalErrorCount === 0, detail: `errors=${lint.errorCount}, fatal=${lint.fatalErrorCount}, warnings=${lint.warningCount}` });
+  result.checks.push({ name: 'aglint (AdGuard syntax)', ok: lint.errorCount === 0 && lint.fatalErrorCount === 0, detail: `errors=${lint.errorCount}, fatal=${lint.fatalErrorCount}, warnings=${lint.warningCount}, allowed-false-positives=${lintFalsePositives.length}` });
   result.checks.push({ name: 'duplicates', ok: duplicates === 0, detail: `${duplicates} duplicated rules` });
   result.checks.push({ name: 'encoding', ok: !raw.includes('\r'), detail: raw.includes('\r') ? 'CRLF found' : 'LF only' });
   result.checks.push({ name: 'total count header', ok: Number(header['Total count']) === body.length, detail: `header=${header['Total count']}, actual=${body.length}` });
@@ -126,7 +139,8 @@ function validateDns(product, lines, raw, result) {
   let pathRules = 0;
   let whitespace = 0;
   let malformed = 0;
-  const samples = { cosmetic: [], httpModifiers: [], pathRules: [], malformed: [] };
+  let homeOnly = 0;
+  const samples = { cosmetic: [], httpModifiers: [], pathRules: [], malformed: [], homeOnly: [] };
 
   body.forEach((rule, index) => {
     if (seen.has(rule)) duplicates += 1;
@@ -147,6 +161,12 @@ function validateDns(product, lines, raw, result) {
       if (samples.httpModifiers.length < 3) samples.httpModifiers.push(rule);
       return;
     }
+    const homeMatch = rule.match(/\$([a-z]+)(?=[,=]|$)/g);
+    if (homeMatch && homeMatch.some((item) => HOME_ONLY_MODIFIERS.has(item.slice(1)))) {
+      homeOnly += 1;
+      if (samples.homeOnly.length < 3) samples.homeOnly.push(rule);
+      return;
+    }
     const verdict = inspectDnsRule(rule);
     if (!verdict.ok) {
       if (verdict.reason.includes('path')) {
@@ -162,6 +182,7 @@ function validateDns(product, lines, raw, result) {
   result.checks.push({ name: 'non-empty', ok: body.length >= product.minRules, detail: `${body.length} rules (min ${product.minRules})` });
   result.checks.push({ name: 'no element-hiding rules', ok: cosmetic === 0, detail: `${cosmetic} found` });
   result.checks.push({ name: 'no HTTP modifiers', ok: httpModifiers === 0, detail: `${httpModifiers} found` });
+  result.checks.push({ name: 'no AdGuard Home-only modifiers ($client/$ctag/$respgeo)', ok: homeOnly === 0, detail: `${homeOnly} found` });
   result.checks.push({ name: 'no path / URL rules', ok: pathRules === 0, detail: `${pathRules} found` });
   result.checks.push({ name: 'no illegal whitespace / control chars', ok: whitespace === 0, detail: `${whitespace} found` });
   result.checks.push({ name: 'DNS engine syntax', ok: malformed === 0, detail: `${malformed} rules rejected by inspectDnsRule` });
@@ -173,10 +194,11 @@ function validateDns(product, lines, raw, result) {
   result.rules = body.length;
   result.duplicates = duplicates;
   result.samples = samples;
-  result.breakdown = { cosmetic, httpModifiers, pathRules, whitespace, malformed };
+  result.breakdown = { cosmetic, httpModifiers, pathRules, whitespace, malformed, homeOnly };
 
   if (cosmetic > 0) result.errors.push(`${cosmetic} 条元素隐藏规则残留，如: ${samples.cosmetic.join(' , ')}`);
   if (httpModifiers > 0) result.errors.push(`${httpModifiers} 条 HTTP 修饰符规则残留，如: ${samples.httpModifiers.join(' , ')}`);
+  if (homeOnly > 0) result.errors.push(`${homeOnly} 条 AdGuard Home 专属修饰符规则残留，如: ${samples.homeOnly.join(' , ')}`);
   if (pathRules > 0) result.errors.push(`${pathRules} 条含路径规则残留，如: ${samples.pathRules.join(' , ')}`);
   if (whitespace > 0) result.errors.push(`${whitespace} 条含空白/控制字符规则，如: ${samples.malformed.join(' , ')}`);
   if (malformed > 0) result.errors.push(`${malformed} 条无法被 DNS 引擎解析的规则，如: ${samples.malformed.join(' , ')}`);
@@ -193,10 +215,24 @@ function loadPrevious() {
   }
 }
 
+function loadBuildStats() {
+  const file = path.join(REPORTS_DIR, 'build-stats.json');
+  if (!fs.existsSync(file)) return null;
+  try {
+    return JSON.parse(fs.readFileSync(file, 'utf8'));
+  } catch {
+    return null;
+  }
+}
+
 function main() {
   const previous = loadPrevious();
+  const buildStats = loadBuildStats();
   const report = { checkedAt: isoStamp(), products: {}, passed: true };
   let failed = false;
+  if (!buildStats) {
+    console.log('! reports/build-stats.json 缺失，跳过统计口径交叉校验（请先运行 build）');
+  }
 
   for (const product of PRODUCTS) {
     const file = path.join(ADGUARD_DIR, product.file);
@@ -226,6 +262,37 @@ function main() {
       result.errors.push(`规则数相对上次 ${before} 骤降超过 30%`);
     }
     if (result.rules === 0) result.errors.push('产物为空');
+
+    const bodyLines = lines.filter(
+      (line) => line !== '' && !line.startsWith('!') && (product.kind !== 'dns' || !line.startsWith('#')),
+    );
+    const sortedBody = sortRules(bodyLines);
+    const orderOk = sortedBody.length === bodyLines.length && sortedBody.every((rule, index) => rule === bodyLines[index]);
+    result.checks.push({
+      name: 'deterministic order (exception → network → cosmetic, lexicographic)',
+      ok: orderOk,
+      detail: orderOk ? `${bodyLines.length} rules in canonical order` : 'output order is not canonical; run build to normalise',
+    });
+
+    if (buildStats) {
+      const stats = buildStats.products?.[product.key];
+      if (!stats) {
+        result.checks.push({ name: 'build stats present', ok: false, detail: `reports/build-stats.json 缺少 ${product.key}` });
+      } else {
+        const eq = stats.equation || {};
+        const balanced = Number(eq.candidates) - Number(eq.duplicates) - Number(eq.invalid) === Number(eq.final);
+        result.checks.push({
+          name: 'stats equation (candidates - duplicates - invalid = final)',
+          ok: balanced && eq.final === stats.total,
+          detail: `${eq.candidates} - ${eq.duplicates} - ${eq.invalid} = ${Number(eq.candidates) - Number(eq.duplicates) - Number(eq.invalid)} / stats.total=${stats.total} / equation.final=${eq.final}`,
+        });
+        result.checks.push({
+          name: 'stats total == actual rules in file',
+          ok: stats.total === result.rules,
+          detail: `build=${stats.total}, file=${result.rules}`,
+        });
+      }
+    }
 
     result.ok = result.errors.length === 0 && result.checks.every((check) => check.ok);
     if (!result.ok) failed = true;
