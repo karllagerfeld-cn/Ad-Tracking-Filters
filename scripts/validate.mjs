@@ -47,6 +47,14 @@ const PRODUCTS = [
     minRules: 100000,
     requiredHeader: ['Title', 'Description', 'Last modified', 'Expires', 'Total count'],
   },
+  {
+    file: 'Anti-AdTracking-Filter.txt',
+    key: 'antiAdTrackingFilter',
+    kind: 'general',
+    editor: '过滤器编辑器',
+    minRules: 400000,
+    requiredHeader: ['Title', 'Description', 'Version', 'Last modified', 'Expires', 'Homepage', 'Total count'],
+  },
 ];
 
 const PARSE_OPTIONS = { tolerant: true, parseAbpSpecificRules: true, parseUboSpecificRules: false, parseHostRules: true };
