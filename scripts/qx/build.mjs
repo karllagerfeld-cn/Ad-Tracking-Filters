@@ -186,7 +186,7 @@ async function main() {
     generatedAt: isoStamp(startedAt),
     output: {
       file: path.relative(ROOT, outputPath).replace(/\\/g, '/'),
-      raw: `https://raw.githubusercontent.com/karllagerfeld-cn/adguard-rules/refs/heads/main/Quantumult-X/${OUTPUT_FILE}`,
+      raw: `https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/Quantumult-X/${OUTPUT_FILE}`,
       total: lines.length,
       bytes: written.bytes,
       changed: written.changed,

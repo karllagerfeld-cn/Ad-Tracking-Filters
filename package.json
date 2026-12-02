@@ -1,5 +1,5 @@
 {
-  "name": "adguard-rules",
+  "name": "ad-tracking-filters",
   "version": "1.0.0",
   "private": true,
   "description": "Build merged + converted AdGuard filter lists (general filters and DNS filters) for AdGuard for Windows, plus a Quantumult X anti-ad/tracking list",

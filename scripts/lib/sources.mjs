@@ -1,6 +1,6 @@
 export const REPO = {
   owner: 'karllagerfeld-cn',
-  name: 'adguard-rules',
+  name: 'Ad-Tracking-Filters',
   branch: 'main',
 };
 

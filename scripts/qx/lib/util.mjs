@@ -10,7 +10,7 @@ export const REPORTS_DIR = path.join(ROOT, 'reports', 'qx');
 
 export const OUTPUT_FILE = 'Anti-AdTracking-QX.list';
 export const TITLE = 'Anti-AdTracking-QX';
-export const HOMEPAGE = 'https://github.com/karllagerfeld-cn/adguard-rules';
+export const HOMEPAGE = 'https://github.com/karllagerfeld-cn/Ad-Tracking-Filters';
 
 export function ensureDir(dir) {
   fs.mkdirSync(dir, { recursive: true });
