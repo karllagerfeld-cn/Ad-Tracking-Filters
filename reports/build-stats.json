@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:52:51Z",
+  "generatedAt": "2026-12-02T15:57:40Z",
   "homepage": "https://github.com/karllagerfeld-cn/adguard-rules",
   "sortOrder": "exception → network → cosmetic, then lexicographic",
   "headerComparison": "仅比对规则正文，忽略 ! Last modified / ! Version 等全部注释头字段",
@@ -36,7 +36,7 @@
         {
           "id": "src2-antiedadguard",
           "label": "anti-AD for AdGuard",
-          "inputLines": 100019,
+          "inputLines": 100041,
           "comments": 8,
           "directives": 0,
           "excludedByCondition": 0,
@@ -44,23 +44,23 @@
           "empty": 1,
           "invalid": 0,
           "duplicate": 0,
-          "kept": 100010,
-          "candidates": 100010,
+          "kept": 100032,
+          "candidates": 100032,
           "reasons": [],
           "unknownFlags": [],
           "includes": 0,
           "unbalancedDirectives": 0
         }
       ],
-      "candidates": 206450,
+      "candidates": 206472,
       "duplicates": 9,
       "invalidRules": 47,
-      "total": 206394,
+      "total": 206416,
       "equation": {
-        "candidates": 206450,
+        "candidates": 206472,
         "duplicates": 9,
         "invalid": 47,
-        "final": 206394,
+        "final": 206416,
         "ok": true
       },
       "invalid": [
@@ -168,8 +168,8 @@
         "warningCount": 1,
         "passes": 1
       },
-      "bytes": 8344203,
-      "changed": false
+      "bytes": 8343608,
+      "changed": true
     },
     "adTracking": {
       "file": "adguard/AD-Tracking.txt",
@@ -286,26 +286,26 @@
         {
           "id": "src5-easylist",
           "label": "anti-AD easylist",
-          "ruleLines": 94427
+          "ruleLines": 94449
         }
       ],
-      "compiledRules": 281148,
+      "compiledRules": 280609,
       "rejectedByRefine": 57,
-      "candidates": 352839,
-      "duplicates": 69353,
-      "invalidRules": 2395,
-      "total": 281091,
+      "candidates": 352861,
+      "duplicates": 69913,
+      "invalidRules": 2396,
+      "total": 280552,
       "equation": {
-        "candidates": 352839,
-        "duplicates": 69353,
-        "invalid": 2395,
-        "final": 281091,
+        "candidates": 352861,
+        "duplicates": 69913,
+        "invalid": 2396,
+        "final": 280552,
         "ok": true
       },
       "invalid": [
         {
           "reason": "covered by parent domain rule (Compress)",
-          "count": 2282,
+          "count": 2283,
           "sample": "||kwflvcdn.000dn.com^"
         },
         {
@@ -319,8 +319,8 @@
           "sample": "@@||ad.jp^"
         }
       ],
-      "bytes": 6719718,
-      "changed": false
+      "bytes": 6706497,
+      "changed": true
     },
     "swTracking": {
       "file": "adguard/SW-Tracking.txt",
@@ -369,48 +369,48 @@
     "src1": {
       "label": "AdBlock Filter (217heidai)",
       "url": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockfilters.txt",
-      "usedUrl": "cache",
-      "fromCache": true,
+      "usedUrl": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockfilters.txt",
+      "fromCache": false,
       "lines": 106450,
       "bytes": 6130758
     },
     "src2": {
       "label": "anti-AD for AdGuard",
       "url": "https://anti-ad.net/adguard.txt",
-      "usedUrl": "cache",
-      "fromCache": true,
-      "lines": 100019,
-      "bytes": 2218627
+      "usedUrl": "https://anti-ad.net/adguard.txt",
+      "fromCache": false,
+      "lines": 100041,
+      "bytes": 2218032
     },
     "src3": {
       "label": "AdGuard Spyware filter",
       "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/refs/heads/master/filters/filter_3_Spyware/filter.txt",
-      "usedUrl": "cache",
-      "fromCache": true,
+      "usedUrl": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/refs/heads/master/filters/filter_3_Spyware/filter.txt",
+      "fromCache": false,
       "lines": 508197,
       "bytes": 17571279
     },
     "src4": {
       "label": "AdBlock DNS (217heidai)",
       "url": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockdns.txt",
-      "usedUrl": "cache",
-      "fromCache": true,
+      "usedUrl": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockdns.txt",
+      "fromCache": false,
       "lines": 258423,
       "bytes": 6272862
     },
     "src5": {
       "label": "anti-AD easylist",
       "url": "https://anti-ad.net/easylist.txt",
-      "usedUrl": "cache",
-      "fromCache": true,
-      "lines": 94434,
-      "bytes": 2074493
+      "usedUrl": "https://anti-ad.net/easylist.txt",
+      "fromCache": false,
+      "lines": 94456,
+      "bytes": 2073898
     },
     "src6": {
       "label": "ShadowWhisperer Tracking (raw domain list)",
       "url": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/RAW/Tracking",
-      "usedUrl": "cache",
-      "fromCache": true,
+      "usedUrl": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/RAW/Tracking",
+      "fromCache": false,
       "lines": 134462,
       "bytes": 2894413
     }
@@ -418,22 +418,22 @@
   "summary": [
     {
       "name": "Anti-AdBlock-Filter.txt",
-      "candidates": 206450,
+      "candidates": 206472,
       "duplicates": 9,
       "invalidRules": 47,
-      "total": 206394,
-      "bytes": 8344203,
-      "changed": false,
+      "total": 206416,
+      "bytes": 8343608,
+      "changed": true,
       "subscriptionUrl": "https://raw.githubusercontent.com/karllagerfeld-cn/adguard-rules/refs/heads/main/adguard/Anti-AdBlock-Filter.txt"
     },
     {
       "name": "Anti-Adblock-Dns.txt",
-      "candidates": 352839,
-      "duplicates": 69353,
-      "invalidRules": 2395,
-      "total": 281091,
-      "bytes": 6719718,
-      "changed": false,
+      "candidates": 352861,
+      "duplicates": 69913,
+      "invalidRules": 2396,
+      "total": 280552,
+      "bytes": 6706497,
+      "changed": true,
       "subscriptionUrl": "https://raw.githubusercontent.com/karllagerfeld-cn/adguard-rules/refs/heads/main/adguard/Anti-Adblock-Dns.txt"
     },
     {
