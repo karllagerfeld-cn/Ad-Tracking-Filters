@@ -14,19 +14,18 @@
 5. 产物内规则顺序固定（`@@` 例外 → 普通网络规则 → 元素隐藏规则，组内按字符串升序），同样输入永远得到同样输出，把每次更新的 diff 压到最小；规则正文无变化时不重写文件、不产生提交。
 
 ## 订阅链接
-1. AdGuard for Windows：过滤器编辑器用「规则1 + 规则2」，DNS 过滤器编辑器用「规则3 + 规则4」（两者合并去重后的版本是规则5，只用一条也能覆盖同样的域名）。
-2. 规则6 为 Quantumult X 专用清单，走 `[filter_remote]`，策略统一 `reject`。
+1. AdGuard for Windows：过滤器编辑器订阅 `Anti-AdBlock-Filter.txt`，DNS 过滤器编辑器订阅 `Anti-AdTracking-Dns.txt`。
+2. Quantumult X：订阅 `Anti-AdTracking-QX.list`，走 `[filter_remote]`，策略统一 `reject`。
 
-| 规则 | 内容 | 条数 | 原始链接 | 加速链接1 | 加速链接2 | 加速链接3 | 适配说明 |
+| 文件 | 内容 | 条数 | 原始链接 | 加速链接1 | 加速链接2 | 加速链接3 | 适配说明 |
 |:-|:-|:-|:-|:-|:-|:-|:-|
-| 规则1 | 网页 / App 广告与拦截对抗 | 206,416 | [原始链接](https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-AdBlock-Filter.txt) | [加速链接1](https://gh-proxy.com/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-AdBlock-Filter.txt) | [加速链接2](https://ghfast.top/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-AdBlock-Filter.txt) | [加速链接3](https://github.boki.moe/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-AdBlock-Filter.txt) | AdGuard for Windows 过滤器编辑器 |
-| 规则2 | 间谍软件与追踪器 | 503,471 | [原始链接](https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/AD-Tracking.txt) | [加速链接1](https://gh-proxy.com/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/AD-Tracking.txt) | [加速链接2](https://ghfast.top/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/AD-Tracking.txt) | [加速链接3](https://github.boki.moe/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/AD-Tracking.txt) | AdGuard for Windows 过滤器编辑器 |
-| 规则3 | DNS 层广告域名（国内源合并） | 280,552 | [原始链接](https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-Adblock-Dns.txt) | [加速链接1](https://gh-proxy.com/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-Adblock-Dns.txt) | [加速链接2](https://ghfast.top/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-Adblock-Dns.txt) | [加速链接3](https://github.boki.moe/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-Adblock-Dns.txt) | AdGuard for Windows DNS 过滤器编辑器 |
-| 规则4 | 追踪域名（ShadowWhisperer） | 132,260 | [原始链接](https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/SW-Tracking.txt) | [加速链接1](https://gh-proxy.com/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/SW-Tracking.txt) | [加速链接2](https://ghfast.top/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/SW-Tracking.txt) | [加速链接3](https://github.boki.moe/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/SW-Tracking.txt) | AdGuard for Windows DNS 过滤器编辑器 |
-| 规则5 | DNS 层广告 + 追踪域名（合并去重） | 334,680 | [原始链接](https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-AdTracking-Dns.txt) | [加速链接1](https://gh-proxy.com/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-AdTracking-Dns.txt) | [加速链接2](https://ghfast.top/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-AdTracking-Dns.txt) | [加速链接3](https://github.boki.moe/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-AdTracking-Dns.txt) | AdGuard for Windows DNS 过滤器编辑器（规则3 + 规则4 合并版） |
-| 规则6 | 去广告 / 反追踪合集 | 336,989 | [原始链接](https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/Quantumult-X/Anti-AdTracking-QX.list) | [加速链接1](https://gh-proxy.com/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/Quantumult-X/Anti-AdTracking-QX.list) | [加速链接2](https://ghfast.top/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/Quantumult-X/Anti-AdTracking-QX.list) | [加速链接3](https://github.boki.moe/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/Quantumult-X/Anti-AdTracking-QX.list) | Quantumult X `[filter_remote]` |
+| Anti-AdBlock-Filter.txt | 网页 / App 广告与拦截对抗 | 206,416 | [原始链接](https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-AdBlock-Filter.txt) | [加速链接1](https://gh-proxy.com/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-AdBlock-Filter.txt) | [加速链接2](https://ghfast.top/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-AdBlock-Filter.txt) | [加速链接3](https://github.boki.moe/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-AdBlock-Filter.txt) | AdGuard for Windows 过滤器编辑器 |
+| Anti-AdTracking-Dns.txt | DNS 层广告 + 追踪域名（合并去重） | 334,680 | [原始链接](https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-AdTracking-Dns.txt) | [加速链接1](https://gh-proxy.com/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-AdTracking-Dns.txt) | [加速链接2](https://ghfast.top/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-AdTracking-Dns.txt) | [加速链接3](https://github.boki.moe/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-AdTracking-Dns.txt) | AdGuard for Windows DNS 过滤器编辑器 |
+| Anti-AdTracking-QX.list | 去广告 / 反追踪合集 | 336,989 | [原始链接](https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/Quantumult-X/Anti-AdTracking-QX.list) | [加速链接1](https://gh-proxy.com/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/Quantumult-X/Anti-AdTracking-QX.list) | [加速链接2](https://ghfast.top/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/Quantumult-X/Anti-AdTracking-QX.list) | [加速链接3](https://github.boki.moe/https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/Quantumult-X/Anti-AdTracking-QX.list) | Quantumult X `[filter_remote]` |
 
 条数随上游变动，以产物头部 `! Total count` / 实际行数为准。
+
+仓库里还保留 `Anti-Adblock-Dns.txt`、`SW-Tracking.txt`、`AD-Tracking.txt` 三个拆分版，同样按上面的节奏自动更新，只想订阅单类规则时可以直接用。
 
 ## Quantumult X 配置
 
@@ -42,16 +41,16 @@ https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/head
 1. 感谢各位广告过滤规则维护者的辛苦付出。
 2. 所有上游均通过 jsDelivr 或加速镜像做备用拉取，单源失败会自动重试，不会中断整次构建。
 
-| 规则 | 类型 | 原始链接 | 用于 |
+| 规则源 | 类型 | 原始链接 | 用于 |
 |:-|:-|:-|:-|
-| AdBlock Filters (217heidai) | filter | [原始链接](https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockfilters.txt) | 规则1 |
-| anti-AD for AdGuard | filter | [原始链接](https://anti-ad.net/adguard.txt) | 规则1 |
-| AdBlock DNS (217heidai) | dns | [原始链接](https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockdns.txt) | 规则3、规则5 |
-| anti-AD easylist | dns | [原始链接](https://anti-ad.net/easylist.txt) | 规则3、规则5 |
-| AdGuard Spyware filter | filter | [原始链接](https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/refs/heads/master/filters/filter_3_Spyware/filter.txt) | 规则2、规则6 |
-| ShadowWhisperer BlockLists (Tracking) | host | [原始链接](https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/RAW/Tracking) | 规则4、规则5、规则6 |
-| anti-AD Quantumult X | qx | [原始链接](https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-quanx.txt) | 规则6 |
-| AdBlock QX (217heidai) | qx | [原始链接](https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockqx.conf) | 规则6 |
+| AdBlock Filters (217heidai) | filter | [原始链接](https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockfilters.txt) | Anti-AdBlock-Filter.txt |
+| anti-AD for AdGuard | filter | [原始链接](https://anti-ad.net/adguard.txt) | Anti-AdBlock-Filter.txt |
+| AdBlock DNS (217heidai) | dns | [原始链接](https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockdns.txt) | Anti-AdTracking-Dns.txt |
+| anti-AD easylist | dns | [原始链接](https://anti-ad.net/easylist.txt) | Anti-AdTracking-Dns.txt |
+| AdGuard Spyware filter | filter | [原始链接](https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/refs/heads/master/filters/filter_3_Spyware/filter.txt) | AD-Tracking.txt、Anti-AdTracking-QX.list |
+| ShadowWhisperer BlockLists (Tracking) | host | [原始链接](https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/RAW/Tracking) | Anti-AdTracking-Dns.txt、Anti-AdTracking-QX.list |
+| anti-AD Quantumult X | qx | [原始链接](https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-quanx.txt) | Anti-AdTracking-QX.list |
+| AdBlock QX (217heidai) | qx | [原始链接](https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockqx.conf) | Anti-AdTracking-QX.list |
 
 ## 构建与校验
 
