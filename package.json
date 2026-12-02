@@ -1,0 +1,20 @@
+{
+  "name": "adguard-rules",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build merged + converted AdGuard filter lists (general filters and DNS filters) for AdGuard for Windows",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate.mjs",
+    "all": "node scripts/build.mjs && node scripts/validate.mjs"
+  },
+  "dependencies": {
+    "@adguard/aglint": "^2.0.0",
+    "@adguard/agtree": "^3.0.0",
+    "@adguard/hostlist-compiler": "^1.0.30"
+  }
+}

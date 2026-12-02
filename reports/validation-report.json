@@ -1,0 +1,274 @@
+{
+  "checkedAt": "2026-12-02T14:45:24Z",
+  "products": {
+    "Anti-AdBlock-Filter.txt": {
+      "file": "adguard/Anti-AdBlock-Filter.txt",
+      "kind": "general",
+      "editor": "过滤器编辑器",
+      "errors": [],
+      "checks": [
+        {
+          "name": "header fields",
+          "ok": true,
+          "detail": "Title=ok, Description=ok, Version=ok, Last modified=ok, Expires=ok, Homepage=ok, Total count=ok"
+        },
+        {
+          "name": "agtree per-line syntax errors",
+          "ok": true,
+          "detail": "0 errors"
+        },
+        {
+          "name": "aglint (AdGuard syntax)",
+          "ok": true,
+          "detail": "errors=0, fatal=0, warnings=1"
+        },
+        {
+          "name": "duplicates",
+          "ok": true,
+          "detail": "0 duplicated rules"
+        },
+        {
+          "name": "encoding",
+          "ok": true,
+          "detail": "LF only"
+        },
+        {
+          "name": "total count header",
+          "ok": true,
+          "detail": "header=206390, actual=206390"
+        }
+      ],
+      "warnings": [],
+      "header": {
+        "Title": "Anti-AdBlock Filter (217heidai + anti-AD, merged)",
+        "Description": "合并 217heidai AdBlock Filter 与 anti-AD for AdGuard，去重并剔除非法规则后适配 AdGuard for Windows 过滤器编辑器",
+        "Version": "20261202.1427",
+        "Last modified": "2026-12-02T14:27:11Z",
+        "Expires": "6 hours",
+        "Homepage": "https://github.com/karllagerfeld-cn/adguard-rules",
+        "Total count": "206390"
+      },
+      "rules": 206390,
+      "syntaxErrors": [],
+      "duplicates": 0,
+      "lint": {
+        "errorCount": 0,
+        "fatalErrorCount": 0,
+        "warningCount": 1
+      },
+      "ok": true
+    },
+    "Anti-Adblock-Dns.txt": {
+      "file": "adguard/Anti-Adblock-Dns.txt",
+      "kind": "dns",
+      "editor": "DNS 过滤器编辑器",
+      "errors": [],
+      "checks": [
+        {
+          "name": "non-empty",
+          "ok": true,
+          "detail": "281091 rules (min 5000)"
+        },
+        {
+          "name": "no element-hiding rules",
+          "ok": true,
+          "detail": "0 found"
+        },
+        {
+          "name": "no HTTP modifiers",
+          "ok": true,
+          "detail": "0 found"
+        },
+        {
+          "name": "no path / URL rules",
+          "ok": true,
+          "detail": "0 found"
+        },
+        {
+          "name": "no illegal whitespace / control chars",
+          "ok": true,
+          "detail": "0 found"
+        },
+        {
+          "name": "DNS engine syntax",
+          "ok": true,
+          "detail": "0 rules rejected by inspectDnsRule"
+        },
+        {
+          "name": "duplicates",
+          "ok": true,
+          "detail": "0 duplicated rules"
+        },
+        {
+          "name": "encoding",
+          "ok": true,
+          "detail": "LF only"
+        },
+        {
+          "name": "total count header",
+          "ok": true,
+          "detail": "header=281091, actual=281091"
+        }
+      ],
+      "warnings": [],
+      "header": {
+        "Title": "Anti-AD DNS Filter (217heidai + anti-AD, merged)",
+        "Description": "合并 217heidai AdBlock DNS 与 anti-AD easylist，经 hostlist-compiler 清洗压缩，适配 AdGuard for Windows DNS 过滤器编辑器",
+        "Last modified": "2026-12-02T14:27:59Z",
+        "Expires": "6 hours",
+        "Total count": "281091"
+      },
+      "rules": 281091,
+      "duplicates": 0,
+      "samples": {
+        "cosmetic": [],
+        "httpModifiers": [],
+        "pathRules": [],
+        "malformed": []
+      },
+      "breakdown": {
+        "cosmetic": 0,
+        "httpModifiers": 0,
+        "pathRules": 0,
+        "whitespace": 0,
+        "malformed": 0
+      },
+      "ok": true
+    },
+    "AD-Tracking.txt": {
+      "file": "adguard/AD-Tracking.txt",
+      "kind": "general",
+      "editor": "过滤器编辑器",
+      "errors": [],
+      "checks": [
+        {
+          "name": "header fields",
+          "ok": true,
+          "detail": "Title=ok, Description=ok, Version=ok, Last modified=ok, Expires=ok, Homepage=ok, Total count=ok"
+        },
+        {
+          "name": "agtree per-line syntax errors",
+          "ok": true,
+          "detail": "0 errors"
+        },
+        {
+          "name": "aglint (AdGuard syntax)",
+          "ok": true,
+          "detail": "errors=0, fatal=0, warnings=0"
+        },
+        {
+          "name": "duplicates",
+          "ok": true,
+          "detail": "0 duplicated rules"
+        },
+        {
+          "name": "encoding",
+          "ok": true,
+          "detail": "LF only"
+        },
+        {
+          "name": "total count header",
+          "ok": true,
+          "detail": "header=503463, actual=503463"
+        }
+      ],
+      "warnings": [],
+      "header": {
+        "Title": "AD Tracking Filter (AdGuard Spyware filter, converted)",
+        "Description": "由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器",
+        "Version": "20261202.1425",
+        "Last modified": "2026-12-02T14:25:22Z",
+        "Expires": "6 hours",
+        "Homepage": "https://github.com/karllagerfeld-cn/adguard-rules",
+        "Total count": "503463"
+      },
+      "rules": 503463,
+      "syntaxErrors": [],
+      "duplicates": 0,
+      "lint": {
+        "errorCount": 0,
+        "fatalErrorCount": 0,
+        "warningCount": 0
+      },
+      "ok": true
+    },
+    "SW-Tracking.txt": {
+      "file": "adguard/SW-Tracking.txt",
+      "kind": "dns",
+      "editor": "DNS 过滤器编辑器",
+      "errors": [],
+      "checks": [
+        {
+          "name": "non-empty",
+          "ok": true,
+          "detail": "132260 rules (min 500)"
+        },
+        {
+          "name": "no element-hiding rules",
+          "ok": true,
+          "detail": "0 found"
+        },
+        {
+          "name": "no HTTP modifiers",
+          "ok": true,
+          "detail": "0 found"
+        },
+        {
+          "name": "no path / URL rules",
+          "ok": true,
+          "detail": "0 found"
+        },
+        {
+          "name": "no illegal whitespace / control chars",
+          "ok": true,
+          "detail": "0 found"
+        },
+        {
+          "name": "DNS engine syntax",
+          "ok": true,
+          "detail": "0 rules rejected by inspectDnsRule"
+        },
+        {
+          "name": "duplicates",
+          "ok": true,
+          "detail": "0 duplicated rules"
+        },
+        {
+          "name": "encoding",
+          "ok": true,
+          "detail": "LF only"
+        },
+        {
+          "name": "total count header",
+          "ok": true,
+          "detail": "header=132260, actual=132260"
+        }
+      ],
+      "warnings": [],
+      "header": {
+        "Title": "ShadowWhisperer Tracking DNS Filter",
+        "Description": "由 ShadowWhisperer BlockLists RAW/Tracking 裸域名清单转换，经 hostlist-compiler 校验压缩，适配 AdGuard for Windows DNS 过滤器编辑器",
+        "Last modified": "2026-12-02T14:25:46Z",
+        "Expires": "6 hours",
+        "Total count": "132260"
+      },
+      "rules": 132260,
+      "duplicates": 0,
+      "samples": {
+        "cosmetic": [],
+        "httpModifiers": [],
+        "pathRules": [],
+        "malformed": []
+      },
+      "breakdown": {
+        "cosmetic": 0,
+        "httpModifiers": 0,
+        "pathRules": 0,
+        "whitespace": 0,
+        "malformed": 0
+      },
+      "ok": true
+    }
+  },
+  "passed": true
+}

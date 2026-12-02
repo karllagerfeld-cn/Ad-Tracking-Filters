@@ -1,0 +1,58 @@
+name: Update AdGuard Rules
+
+on:
+  # 手动触发
+  workflow_dispatch:
+  schedule:
+    # 北京时间 00:00 / 06:00 / 12:00 / 18:00（UTC+8）
+    # GitHub Actions 使用 UTC：00:00-8=16:00(前一天)、06:00-8=22:00、12:00-8=04:00、18:00-8=10:00
+    - cron: '0 4,10,16,22 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-adguard-rules
+  cancel-in-progress: false
+
+jobs:
+  update-rules:
+    name: Build, validate and publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build the 4 filter lists from upstream
+        # --fresh 强制重新下载 6 个上游，避免 CI 命中本地缓存
+        run: node scripts/build.mjs --fresh
+        env:
+          CONSOLA_LEVEL: '1'
+
+      - name: Validate the 4 filter lists
+        # 任一产物校验失败 => 任务失败，后面的提交步骤不会执行
+        run: node scripts/validate.mjs
+
+      - name: Commit and push changes
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- adguard/; then
+            echo "No rule changes detected in adguard/, nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add adguard/ reports/
+          git commit -m "chore: update adguard rules $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git push
