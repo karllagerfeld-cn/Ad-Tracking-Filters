@@ -1,7 +1,7 @@
 # adguard-rules
 
-面向 **AdGuard for Windows** 的两类规则产物：常规过滤器（过滤器编辑器）与 DNS 过滤器（DNS 过滤器编辑器）。
-所有文件由 `scripts/build.mjs` 从 6 个上游源自动构建、清洗、去重，并通过 `scripts/validate.mjs`（`@adguard/agtree` + `@adguard/aglint` + `@adguard/hostlist-compiler`）校验后发布。
+面向 **AdGuard for Windows** 的两类规则产物：常规过滤器（过滤器编辑器）与 DNS 过滤器（DNS 过滤器编辑器）；另附一份供 **Quantumult X** `[filter_remote]` 使用的拦截清单。
+所有文件由 `scripts/build.mjs` / `scripts/qx/build.mjs` 从上游源自动构建、清洗、去重，并通过各自的 `validate.mjs`（`@adguard/agtree` + `@adguard/aglint` + `@adguard/hostlist-compiler` + `tldts`）校验后发布。
 
 ## 订阅地址
 
@@ -13,6 +13,20 @@
 | `adguard/SW-Tracking.txt` | DNS 过滤器编辑器 | `https://raw.githubusercontent.com/karllagerfeld-cn/adguard-rules/refs/heads/main/adguard/SW-Tracking.txt` |
 
 国内网络可用 jsDelivr 镜像，把 `https://raw.githubusercontent.com/karllagerfeld-cn/adguard-rules/refs/heads/main/` 换成 `https://cdn.jsdelivr.net/gh/karllagerfeld-cn/adguard-rules@main/` 即可。
+
+## Quantumult X 清单
+
+| 文件 | 适用 | Raw 订阅直链 |
+| --- | --- | --- |
+| `Quantumult-X/Anti-AdTracking-QX.list` | Quantumult X `[filter_remote]` | `https://raw.githubusercontent.com/karllagerfeld-cn/adguard-rules/refs/heads/main/Quantumult-X/Anti-AdTracking-QX.list` |
+
+`[filter_remote]` 配置行（策略统一 `reject`，6 小时更新一次）：
+
+```
+https://raw.githubusercontent.com/karllagerfeld-cn/adguard-rules/refs/heads/main/Quantumult-X/Anti-AdTracking-QX.list, tag=Anti-AdTracking-QX, force-policy=reject, update-interval=21600, opt-parser=false, enabled=true
+```
+
+该清单合并 4 个上游（anti-AD QX、AdBlock QX 217heidai、ShadowWhisperer Tracking、AdGuard Spyware filter），只输出 QX 原生类型且策略固定 `reject`；不残留 `!` 注释、`||`、`^`、`@@`、`##`、`$` 修饰符与 URL 路径；`@@||domain^` 例外进白名单并从拦截列表剔除；经 `tldts` 拦截公共后缀整段规则，再做精确去重与父域压缩。当前约 33.7 万条、13 MB，老机型在 QX 中首次同步会偏慢。
 
 ## 上游源
 
@@ -27,11 +41,13 @@
 
 ```bash
 npm ci
-node scripts/build.mjs --fresh   # 重新拉取上游并生成 adguard/ 下 4 个文件
-node scripts/validate.mjs        # 语法校验，失败时退出码非 0
+node scripts/build.mjs --fresh      # 重新拉取上游并生成 adguard/ 下 4 个文件
+node scripts/validate.mjs           # 语法校验，失败时退出码非 0
+node scripts/qx/build.mjs --fresh   # 重新拉取 4 个上游并生成 Quantumult-X/Anti-AdTracking-QX.list
+node scripts/qx/validate.mjs        # QX 语法 + 零残留 + 统计口径校验，失败退出码非 0
 ```
 
-统计与校验结果分别写入 `reports/build-stats.json`、`reports/validation-report.json`。
+统计与校验结果分别写入 `reports/build-stats.json`、`reports/validation-report.json`（AdGuard 侧）与 `reports/qx/build-stats.json`、`reports/qx/validation-report.json`（Quantumult X 侧）。
 
 构建要点：
 
@@ -45,10 +61,13 @@ node scripts/validate.mjs        # 语法校验，失败时退出码非 0
 
 ## 定时更新
 
-`.github/workflows/update-adguard-rules.yml`：
+两个独立工作流，互不影响：
+
+- `.github/workflows/update-adguard-rules.yml`：AdGuard 4 个产物。
+- `.github/workflows/update-qx-rules.yml`：`Quantumult-X/Anti-AdTracking-QX.list`。
 
 - 触发：`workflow_dispatch`（手动）+ `schedule: 0 4,10,16,22 * * *`（对应北京时间 00:00 / 06:00 / 12:00 / 18:00）。
-- 流程：检出代码 → 安装依赖 → 重新拉取上游并构建 → 校验（不通过直接失败，不提交）→ 检测 `adguard/` 变更 → 自动 commit & push。
+- 流程：检出代码 → 安装依赖 → 重新拉取上游并构建 → 校验（不通过直接失败，不提交）→ 检测对应目录变更 → 自动 commit & push。
 - 权限：`permissions: contents: write`。
 
 ## 许可证与免责
