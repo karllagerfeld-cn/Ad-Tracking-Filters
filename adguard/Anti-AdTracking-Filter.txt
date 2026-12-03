@@ -1,11 +1,11 @@
 !
 ! Title: Anti-AdTracking Filter (Anti-AdBlock-Filter + AD-Tracking, merged)
 ! Description: 合并 Anti-AdBlock-Filter 与 AD-Tracking 两份常规过滤器，跨源去重并再次 lint，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261202.1853
-! Last modified: 2026-12-02T18:53:23Z
+! Version: 20261203.1745
+! Last modified: 2026-12-03T17:45:19Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 681648
+! Total count: 681537
 !
 @@#.banner%20ad.$image,domain=dokuo666.blog98.fc2.com
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
@@ -397962,6 +397962,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ads.win555capi.com^
 ||ads.wteam.xyz^
 ||ads.x5.ru^
+||ads.x5media.ru/api/v*/pixel/
 ||ads.x5media.ru^
 ||ads.xglobalmarkets.com^
 ||ads.xxxad.net^
@@ -411129,6 +411130,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bass2poll.com^
 ||bassemeraldlizzie.com^
 ||basspro.com/*/track?
+||basspro.com/api/*/analytics/
 ||bastardnonethelessuseless.com^
 ||bastingart.com^
 ||bastsscotty.com^
@@ -413234,6 +413236,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||birdsend.email/pixel
 ||birdsend.net/pixel
 ||birdseyewings.co^
+||birdskeeper.com^
 ||birkuqpprfemv.site^
 ||birnbaum.net.anwalt.de^
 ||birotacours.click^
@@ -437453,6 +437456,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dental.nightanddayemergencydentist-acton.co.uk^
 ||dentileazurite.com^
 ||dentop.xyz^
+||dentrib.com^
 ||denunciationparted.com^
 ||denver.thexlife.co^
 ||denvygrulrqga.space^
@@ -439544,8 +439548,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dmndfrcstng.com^
 ||dmnews.lt/euroleague/output.php
 ||dmozazelsojos.website^
-||dmp-ai.ru^$third-party
-||dmp-one.ru^$third-party
 ||dmp.citiservi.es^
 ||dmp.citynews.ovh^
 ||dmp.eland-tech.com^
@@ -439827,6 +439829,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dodrryvg.octopusenergy.co.jp^
 ||dodsepaxial.com^
 ||doebirddrowner.com^
+||doeeyeddear.com^
 ||dof9zd9l290mz.cloudfront.net^
 ||dofap.com/banners/
 ||dofca.thebeardstruggle.com^
@@ -445114,7 +445117,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||elepc.notedaromas.co.uk^
 ||elephant-ads.com^$popup
 ||elephant.superdense.com^
-||elephantdata.net^
 ||elerscxhgclau.site^
 ||elerxbfwrkwnb.site^
 ||eletrogate.com/_events/
@@ -446710,7 +446712,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||epehs.darmha.com^
 ||epeltinjzkqfy.space^
 ||eperfectdata.com^
-||eperfectdata.com^$third-party
 ||epernn.cn^
 ||epezqy.plaisio.gr^
 ||epfbzwz7ni.com^
@@ -447933,7 +447934,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||event.playground.ru^
 ||event.prod.asgard.hullabalook.com^
 ||event.raise3d.cn^
-||event.scimo.io^
 ||event.seatradecruiseevents.com^
 ||event.seatradecruiseglobal.com^
 ||event.secretsofaichallenge.com^
@@ -448846,7 +448846,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||exploitsubdivide.com^
 ||explorads.com^
 ||explore-123.com^
-||explore-123.com^$third-party
 ||explore-dev.agilent.com^
 ||explore-ft.agilent.com^
 ||explore-uat.agilent.com^
@@ -448971,7 +448970,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||extroverted-election.com^
 ||extsoft.info^
 ||extstat.com^
-||extstat.info^$third-party
 ||extsuantdiallomon.com^
 ||exuberantedge.com^
 ||exucn.com^
@@ -449250,7 +449248,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||f3o683f9.eulerian.io^
 ||f418509b38.com^
 ||f435ee855c.com^
-||f4cebacks.com^
 ||f4d4072869.com^
 ||f4d927ca35.com^
 ||f4h.feeling4home.de^
@@ -451396,7 +451393,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fixpsemfjmejn.online^
 ||fixtures.onet.pl/desktop/superbetWidget/$domain=fakt.pl
 ||fixtures.onet.pl^$badfilter
-||fixwap.net^$third-party
 ||fiydnu.dcgstores.com^
 ||fiylo.de/typo3conf/ext/of_design/Resources/Public/JavaScript/Libs/smarttag_LIVE.js
 ||fiyyutxomrsic.site^
@@ -453178,7 +453174,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||free-rc.com^
 ||free-surfers.com^
 ||free-webhosts.com/images/a/
-||free-website-hit-counters.com^$third-party
 ||free-website-statistics.com^
 ||free-website-statistics.com^$third-party
 ||free.aol.com^
@@ -453926,7 +453921,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||futureproof.rb-media.nl^
 ||futureproof.themembercompany.com^
 ||futuresite.register.com/us?
-||futureup.ru^
 ||futureus.com^
 ||futuristicfifth.com^
 ||futuristicframe.com^
@@ -454652,7 +454646,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gacaihhbzgwlk.space^
 ||gacapig.biennale.org.sa^
 ||gaccwr.dutramaquinas.com.br^
-||gacela.eu^$third-party
 ||gaclzv.hijabchic.co.id^
 ||gaconnector.com^
 ||gaconnector.com^$third-party
@@ -454980,7 +454973,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gapmeezmpklpd.website^
 ||gapn.quoinrock.co.za^
 ||gapn.status.stape.global^
-||gapp1.com^
 ||gapwadfcmeilz.space^
 ||gaqmda.docspartan.com^
 ||gaqxkizfpyhpc.site^
@@ -458893,7 +458885,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gossipycompetitive.com^
 ||gossipyperennial.com^
 ||gosst.expert-wc.fr^
-||gostat.com^
 ||gostats.*^
 ||gostats.com^$third-party
 ||gostats.de^$third-party
@@ -467238,7 +467229,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||headquartersfallclassify.com^
 ||heads-ak.spotify.com.edgesuite.net^
 ||heads-fa.spotify.com^
-||headshot.monster^$all
 ||headydegree.com^
 ||heafquinze.click^
 ||healf.com^$cookie=/^ig-/
@@ -469381,7 +469371,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||howtodeleteonline.com/assets/images/ads/
 ||howtogeek.com/emv2/
 ||howwtmrkhjzfb.website^
-||hoxha.nieuwspaal.network^
 ||hoxsin-ad.hoxsin.co.jp^
 ||hoyaga.xyz^
 ||hoyonx.com^
@@ -475512,7 +475501,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||inswellbathes.com^
 ||int-shares.ri.la^
 ||int.akisinn.info^
-||int.akisinn.me^
 ||int.akisinn.site^
 ||int.deltafaucet.com^
 ||int.dewrain.life^
@@ -475523,13 +475511,11 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||int.vaicore.store^
 ||int.vaicore.xyz^
 ||int.vlancaa.fun^
-||int.vlancaa.site^
 ||int.withreach.com^
 ||intab.fun^$popup
 ||intake-analytics.wikimedia.org^
 ||intake-logging.wikimedia.org^
 ||intake-lr.com^
-||intarget.ru^$third-party
 ||inte.net^
 ||inte.sogou.com^
 ||inte.sogoucdn.com^
@@ -476761,7 +476747,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||itrjf.heydude.com^
 ||itrtxppdamlez.space^
 ||itruni.com^
-||itrustzone.site^$third-party
 ||itrxx.com^
 ||its-dori.tumblr.com^
 ||its.porn/ai/s/*/im.
@@ -476994,7 +476979,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||iwpuegtgwmxon.space^
 ||iwrttt.xlmoto.at^
 ||iwstat.tudou.com^
-||iwstats.com^$third-party
 ||iwsvytqwfxljp.site^
 ||iwtawq.priscaj.com^
 ||iwugeoaxjcvuv.online^
@@ -477217,7 +477201,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||j05ot.online^
 ||j07773.com^
 ||j0saeheja5.com^
-||j0v36abmdj.execute-api.us-east-1.amazonaws.com^
 ||j1.ax.xrea.com^
 ||j1.piaobing.com^
 ||j1503.com^
@@ -479457,7 +479440,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||jscode.jbzj.com^
 ||jscoinminer.com^
 ||jscount.com^
-||jscounter.com^$third-party
 ||jscrambler.com/api/statistics
 ||jscrambler.com/bc.js
 ||jscrambler.com^$script,domain=airfrance.fr
@@ -482541,7 +482523,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ktotagfb.shoko-shop.com^
 ||ktpzzvnffdttj.site^
 ||ktqihtrrmslbx.site^
-||ktrackdata.com^
 ||ktracker.kumparan.com^
 ||ktrbyvzcahpih.space^
 ||ktrcoublzmdhh.space^
@@ -486488,7 +486469,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||lkqagavhhaqrp.space^
 ||lkqce.dermaflash.com^
 ||lkqd.net^
-||lkqivtsnfvriw.website^
 ||lkr-trk.reply.com^
 ||lkr.reply.eu^
 ||lkremqcsocetq.online^
@@ -493741,7 +493721,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||localytics.com^
 ||locatedcontemn.com^
 ||locateskill.com^
-||location.cyou^$all
 ||location.dynabic.com^$third-party
 ||location.imsmetals.com^
 ||location.nikkibeachresidencesantigua.com^
@@ -493970,13 +493949,11 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||log.bedhosting.com.br^
 ||log.bitauto.com^
 ||log.bloodppressure.info^
-||log.bloodsugars.live^
 ||log.bunjang.co.kr^
 ||log.byteoversea.com^
 ||log.calomeal.com^
 ||log.china.cn^
 ||log.classting.com^
-||log.cleandesigner.live^
 ||log.cleanertoolboxonline.live^
 ||log.cleanerwish.live^
 ||log.cleansweepplu.com^
@@ -494129,7 +494106,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||log.stickflow.xyz^
 ||log.strawpoll.com^
 ||log.strm.yandex.ru^
-||log.suddenclean.com^
 ||log.sweepycleanplus.com^
 ||log.t-chat.vip^
 ||log.tagtic.cn^
@@ -494143,7 +494119,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||log.tosspayments.com^
 ||log.tpns.gz2.tencent.com^
 ||log.tpns.tencent.com^
-||log.trackingio.com^
 ||log.trend.rankify.best^
 ||log.ttbc-hcm.gov.vn^
 ||log.tv.moliv.cn^
@@ -494368,7 +494343,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||logs.getfiddler.com^
 ||logs.gshopper.com^
 ||logs.hotstar.com^
-||logs.insight.rapid7.com^
 ||logs.ironsrc.mobi^
 ||logs.jobs.com/impression_trackingv*.min.js
 ||logs.juspay.in
@@ -494521,7 +494495,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||lookery.com^$third-party
 ||lookfantastic.ie/track
 ||lookit.cz^
-||lookit.cz^$third-party
 ||lookmovie*/images/ads/
 ||lookmovie.ag/sw_*.js
 ||lookmy.info^
@@ -494584,7 +494557,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||lorftyrrshdxj.online^
 ||lorgtbzlfxixd.online^
 ||lorryurban.com^
-||los.2hisnd.com^$third-party
 ||losecounter.de^
 ||losecounter.de^$third-party
 ||loseimposeherself.com^
@@ -497875,7 +497847,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||maomaotang.com^
 ||maonhrxyewyjr.com^
 ||maopu.tv/d/file/p/2019/07/6ac50c702cf9e6a9a7910a510c40cb73.jpg
-||map-s.online^$all
 ||map.baidu.com/newmap_test/static/common/images/transparent.gif
 ||map.baidu.com^$domain=laosiji.com
 ||map.blendex.dk^
@@ -506411,7 +506382,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||metricsadobe.hollandandbarrett.ie^
 ||metricsadobe.hollandandbarrett.nl^
 ||metricsdirect.com^
-||metricsdirect.com^$third-party
 ||metricsinfo.edc.ca^
 ||metricsinfoqac.edc.ca^
 ||metricsishare.rediff.com^
@@ -507944,7 +507914,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mob2.bpt.apprevork.com^
 ||mob2.cactus-bp.com^
 ||mob2.healthapplines.com^
-||mob2.healthtrackergroup.com^
 ||mob2.musicgostudio.com^
 ||mob2.mymusic2025.com^
 ||mob2.welltastic-app.com^
@@ -507963,7 +507932,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mobalives.com^
 ||mobaliyun.res.mgtv.com^
 ||mobalyzer.net^
-||mobalyzer.net^$third-party
 ||mobantong.oss-cn-hangzhou.aliyuncs.com^
 ||mobappconfig.securities.eastmoney.com^
 ||mobclix.com^
@@ -508494,7 +508462,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||moraswaiting.shop^
 ||moratame.tw/img/contents/banner
 ||mordantapnoeal.com^
-||more-data.ru^$third-party
 ||more.bier-events.de^
 ||more.biertour.lu^
 ||more.boxxi.cz^
@@ -508781,7 +508748,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mp3-convert.org/p$popup
 ||mp3.haogeba.com^$image,object
 ||mp3fiber.com/*ml.jpg
-||mp3king.club^$third-party
 ||mp3pro.xyz^
 ||mp3vizor.com^
 ||mp4ba.com^*/js/head.js
@@ -508861,7 +508827,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mpqersrnqhqii.online^
 ||mpqpsq.homesmiths.ae^
 ||mpqyb.kissdonttell.com^
-||mpraven.org^
 ||mprju.davincibaby.com^
 ||mprkxf.teebooks.com^
 ||mpro.baidu.com^
@@ -509244,7 +509209,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mss.pvclaminaat.nl^
 ||mssdk*.capcutapi.com^
 ||mssdk*.zijieapi.com^
-||mssdk-boot.cpacutapi.com^
 ||mssdk-bu.bytedance.com^
 ||mssdk-sg.byteoversea.com^
 ||mssdk-va.byteoversea.com^
@@ -510368,7 +510332,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mylust.com/b/
 ||mylust.com/static/js/initsite.min.js
 ||mymap.icu^$all
-||mymap.quest^$all
 ||mymarketing.co.il/Include/tracker.js
 ||mymbfwwvaltwp.site^
 ||mymcxxguwlzjc.website^
@@ -510462,7 +510425,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mysite.enautics.com^
 ||mysite.webroot.com^
 ||mysitetraffic.net^
-||mysitetraffic.net^$third-party
 ||mysjhc.mommyyasmin.com^
 ||mysketchpad.com^
 ||myslavegirl.org/Promo
@@ -510883,7 +510845,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||nanostatistics.net/api/event^
 ||nanostatistics.net/static/npw2.js
 ||nanostats.nanopress.it^
-||nao.kagane.to^
 ||naoforge.net.jumia.com.ng^
 ||naompjamdbsum.site^
 ||naos.ink^
@@ -511027,7 +510988,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||navdmp.com^
 ||navdmp.com^$cookie=nid
 ||navdmp.com^$third-party
-||nave.foone.com.br^$third-party
 ||navegg.com^$third-party
 ||naver.com/PostView.nhn?$image
 ||naver.com/jackpotlog/
@@ -511372,7 +511332,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||neatrule.com^
 ||neatshade.com^
 ||neatstats.com^
-||neatstats.com^$third-party
 ||neatwheel.com^
 ||nebbukagee.com^
 ||nebnfvbsgosfp.site^
@@ -511743,7 +511702,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||neterbarit.com^
 ||neteventsmedia.be/hit.cfm?
 ||netflame.cc^
-||netflame.cc^$third-party
 ||netflavns1.com/assets/jquery/app0.
 ||netflix-thai.org/wp-content/uploads/*.gif
 ||netflix.com*/msl*/*logblob*/
@@ -511944,7 +511902,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||newrelic.com^
 ||newrotatormarch23.bid^
 ||newrrb.bid^
-||newrrb.bid^$third-party
 ||news-app-events.apple.com^
 ||news-bfujufa.cc^
 ||news-bnubiko.cc^
@@ -512429,7 +512386,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||nglqmotpfinwq.website^
 ||ngmamfwwpqzny.site^
 ||ngmco.net^
-||ngmco.net^$third-party
 ||ngmiqvdeyhjfx.site^
 ||ngnetascshfbz.online^
 ||ngnmengjbwjle.space^
@@ -513266,7 +513222,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||nontonx.com^$replace=/if \([a-zA-Z\d]+\(\)\) \{/if(!0){/,document
 ||noodle.backmarket.io^
 ||noodlemagazine.com/api/stats?
-||noodshare.pics^$all
 ||noohapou.com^$popup
 ||nookcommunication.com^
 ||nookentangledirectness.com^
@@ -513957,7 +513912,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||nt.getwellneekneepain.com^
 ||nt.phpwind.com^
 ||nt1.taniere.ca^
-||nta1vb6cdlrl.com^$third-party
 ||ntaetj.jeulia.co.uk^
 ||ntbbixmv.com^
 ||ntbhh.canonpress.com^
@@ -514684,7 +514638,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||o333o.com^
 ||o35e79f2.eulerian.io^
 ||o35jufwu6.com^
-||o365diagtelemetry.trafficmanager.net^
 ||o368sxdu.xyz^
 ||o398.trumbulltimes.com^
 ||o3gxzoewxl1x.cp.zomro.com^
@@ -514877,6 +514830,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||obscure.stomp-nutrition.com^
 ||obscureanyway.com^
 ||obscurespace.com^
+||observability.x5.ru^
 ||observare.de^
 ||observare.de^$third-party
 ||observationtable.com^
@@ -516640,6 +516594,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||online-metrix.net^$third-party
 ||online-mt-com-455208869.p06.elqsandbox.com^
 ||online-partners.lenta.com/api/tracker/sdk.js
+||online-serial.com/events|
+||online-serial.com/stat|
 ||online-umwandeln.de/analytics.js
 ||online.*/promoredirect?key=
 ||online.assuranceagency.com^
@@ -520899,7 +520855,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||persianstat.com^
 ||persianstat.com^$third-party
 ||persianstat.ir^
-||persianstat.ir^$third-party
 ||persianvocabularypeasant.com^
 ||persistarcticthese.com^
 ||persistdeportraid.com^
@@ -521494,7 +521449,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||picfbb.golfshop.de^
 ||picgd.com/images/*.gif
 ||picgd.com/images/2018/12/01/h1pi5.png
-||pichost.pics^$all
 ||pichost24.club^
 ||pichost24.site^
 ||pichost24.website^
@@ -521523,7 +521477,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pics.wanlibo.com/js/pagemodulestat.js
 ||pics.xgo-img.com.cn^
 ||picshick.com/b9ng.js
-||picshost.pics^$all
 ||picsman.ai/jrnl/
 ||pictela.net^
 ||pictoa.com/*.php
@@ -521918,6 +521871,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pixel-conversion.apps.seabroadnet.com^
 ||pixel-frontend.avito.ru^
 ||pixel-img.com^
+||pixel-pinger.aistrm.net^
 ||pixel-static.spotify.com^
 ||pixel-storage.konnektu.ru^
 ||pixel-tracker.com^
@@ -522070,7 +522024,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pixelgtm.daianemachado.com^
 ||pixelhere.com^
 ||pixelinteractivemedia.com^
-||pixelinteractivemedia.com^$third-party
 ||pixellitomedia.com^$popup
 ||pixelmoonstudio.com^
 ||pixelpop.co^
@@ -523102,7 +523055,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pnezhyeoxtvjg.site^
 ||pnfkhu.hygi.de^
 ||pngmart.com/files/10/Download-Now-Button-PNG-Free-Download.png
-||pngme.ru^$third-party
 ||pnhesw.jtb.co.jp^
 ||pniao99.com/statics/js/stat.js
 ||pnimumhijt.com^
@@ -526573,7 +526525,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pymoqb.ied.it^
 ||pympjthnuzu.com^
 ||pymx5.com^
-||pymx5.com^$third-party
 ||pynnrd.mollini.com.au^
 ||pynnywwoczyub.website^
 ||pyntbz.icu^
@@ -529253,7 +529204,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||rapidspike.com/rum/
 ||rapidspike.com/static/js/timingpcg.min.js
 ||rapidstats.net^
-||rapidstats.net^$third-party
 ||rapidtrk.net^
 ||rapidtrk.net^$third-party
 ||rapidvideo.is/genads.php
@@ -530133,7 +530083,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||redshu.com/js/pcAdv.js
 ||redshu.com/js/www/jquerygg.js
 ||redstatcounter.com^
-||redstatcounter.com^$third-party
 ||redt.bagatt.com^
 ||redt.bugatti-shoes.com^
 ||redt.salamander.de^
@@ -530240,7 +530189,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||referer.org^$third-party
 ||referer.pixplug.in^
 ||referforex.com^
-||referforex.com^$third-party
 ||refericon.pl^
 ||refernumb.com^
 ||referral-ca.mixtiles.com^
@@ -532433,7 +532381,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||rooster.cashforcolumbushouses.com^
 ||rooster.ohqcloud.com^
 ||roosterfirework.com^
-||roosterfirework.com^$third-party
 ||roostergrillee.com^
 ||rootageidorgan.com^
 ||rootau.rootlab.com.au^
@@ -532825,7 +532772,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||rs.smc.tf^
 ||rs.v4company.com^
 ||rs0.co.uk^
-||rs0.co.uk^$third-party
 ||rs6.net^$third-party
 ||rsaard.en-tea.com^
 ||rsalcch.com^
@@ -533062,7 +533008,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||rtb.prod.carbonatixaudio.com^
 ||rtb.videonow.ru^
 ||rtb.voltaxam.com^
-||rtb.wedeo.ru/track?
 ||rtb123.com^
 ||rtbanalytics.com^
 ||rtbapi.douyucdn.cn^
@@ -536812,7 +536757,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||scmetrics.vodafone.it^
 ||scmfdhzvvw.com^
 ||scmfk.skinstation.co.uk^
-||scmn0di.com^$third-party
 ||scn.lifenet-seimei.co.jp^
 ||scncc.sistaco.us^
 ||scnd-tr.com^
@@ -537229,7 +537173,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||sdk.beizi.biz^
 ||sdk.birdeatsbug.com^
 ||sdk.cferw.com^
-||sdk.conscent.in^$third-party
 ||sdk.credible.com/sdk.js$domain=fox35orlando.com
 ||sdk.duihuashijie.com^
 ||sdk.fra-*.braze.eu^
@@ -537247,7 +537190,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||sdk.optimove.net^
 ||sdk.out.usbla.net^
 ||sdk.rum.aliyuncs.com/v*/bl.js
-||sdk.stats-locations.com^
 ||sdk.tf.360.cn^
 ||sdk.tvbs.com.tw/ad/v*/ad-sdk.min.js
 ||sdk.zsdfm.com^
@@ -537269,7 +537211,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||sdkoptedge.chinanetcenter.com^
 ||sdkpay.uu.cc^
 ||sdkrec.tf.360.cn^
-||sdks.stats-locations.com^
 ||sdksitter.m.sjzhushou.com^
 ||sdksp.video.qq.com^
 ||sdkty.tradeonlyplumbing.co.uk^
@@ -537458,7 +537399,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||searchnowexpert.com/sr/
 ||searchpeack.com^
 ||searchplow.com^
-||searchplow.com^$third-party
 ||searchresultsworld.com^
 ||searchrys.com/dot.php
 ||searchsecurer.com^
@@ -538402,7 +538342,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||seputartuban.com^
 ||sepvbm.fromyouflowers.com^
 ||sepyra.com^
-||sepyra.com^$third-party
 ||sepznrnfbroar.site^
 ||seqmfwzsktmuj.site^
 ||ser.cannabisnapratica.com^
@@ -542693,7 +542632,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ses.cerelune.livewellbd.net^
 ||ses.eskill.com^
 ||ses194.getscaled.pro^
-||sesehj110.sbs^
 ||seseporn.com/photo/*.gif
 ||seshat.speenwinkel.be^
 ||seshat.speenwinkel.nl^
@@ -543058,7 +542996,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||sg.jointaxattorneysofamerica.com^
 ||sg.kapi.vc^
 ||sg.klokdakkapellen.nl^
-||sg.log.ulivetv.net^
 ||sg.lucanet.com^
 ||sg.mattisons.com^
 ||sg.measuresummit.com^
@@ -546904,7 +546841,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||shredform.com^
 ||shredquiz.com^
 ||shrek.6.cn^
-||shrekis.life^$all
 ||shrewdnarrative.com^
 ||shrewsburyshow.com^
 ||shrfbdg004.com^
@@ -548405,7 +548341,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||smartytech.io^
 ||smartytouch.co^
 ||smartzonessva.com^
-||smartzonessva.com^$third-party
 ||smashpops.com^
 ||smashquartz.com^
 ||smashshoe.com^
@@ -553355,7 +553290,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||smilesquid.com^
 ||smilewanted.com^
 ||smileyhost.net^
-||smileyhost.net^$third-party
 ||smiling.video^
 ||smilingcattle.com^
 ||smilingill.com^
@@ -555379,7 +555313,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||spellingunforgivablesneak.com^
 ||spellknight.com^
 ||spellmist.com^
-||spellsalsa.com^$third-party
 ||spendsdetachment.com^
 ||spenvp.gate.shop^
 ||sperans-beactor.com^
@@ -568076,7 +568009,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ssyqcsnuiqjce.site^
 ||sszpuw.tbs.fr^
 ||st-*.dynamicyield.com^
-||st-5cva8vttppvjafpc7jvj.kodik.biz^
 ||st-a.cdp.asia/insight.js
 ||st-a.cdp.asia^
 ||st-a8.tscubic.com^
@@ -571960,7 +571892,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||stat.alibaba.com^
 ||stat.alloha.tv^
 ||stat.altalex.com^
-||stat.apfgexfusion.com^
 ||stat.api.2gis.ru^
 ||stat.aporntv.com^
 ||stat.aranzadilaley.es^
@@ -571982,7 +571913,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||stat.chinauscargo.com^
 ||stat.ciss.es^
 ||stat.clichehosting.de^
-||stat.clickfrog.ru^
 ||stat.cncenter.cz^
 ||stat.cnmo.com^
 ||stat.cqwb.com.cn^
@@ -572227,7 +572157,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||stat24.ru^
 ||stat24.ru^$third-party
 ||statad.ru^$third-party
-||statafun.ru^$third-party
 ||statcamp.net^
 ||statclick.nate.com^
 ||statcollector.sidearmsports.com^$third-party
@@ -572612,9 +572541,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||statistic2.reichelt.de^
 ||statistical-report.djiservice.org^
 ||statistiche-free.com^
-||statistiche-free.com^$third-party
 ||statistiche-web.com^
-||statistiche-web.com^$third-party
 ||statistiche.it^
 ||statistiche.it^$third-party
 ||statistiche.openzampa.it^
@@ -572741,7 +572668,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||statowl.com^
 ||statowl.com^$third-party
 ||statpipe.ru^
-||statpipe.ru^$third-party
 ||stats*.credit-cooperatif.coop^
 ||stats*.videonow.ru^
 ||stats-*.p2pnow.ru^
@@ -572877,7 +572803,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||stats.avalu.se^
 ||stats.avendox.io^
 ||stats.avg.com^
-||stats.aviaeuro.com^
 ||stats.avisboost.ch^
 ||stats.avito.ru^
 ||stats.avv.nu^
@@ -573945,7 +573870,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||stats.otsohavanto.net^
 ||stats.oui.sncf^
 ||stats.outpostdemo.com^
-||stats.overhyped.pro^
 ||stats.ownpath.xyz^
 ||stats.owre.se^
 ||stats.oxfordclub.com^
@@ -574196,7 +574120,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||stats.sender.net/ping
 ||stats.sendngnt.com^
 ||stats.senty.com.au^
-||stats.seotraff.team^
 ||stats.septum.id^
 ||stats.servicedesignjobs.com^
 ||stats.seva.rocks^
@@ -574214,7 +574137,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||stats.shareup.app^
 ||stats.shepherd.com^
 ||stats.shh.io^
-||stats.shiftfed.com^
 ||stats.shiftx.com^
 ||stats.shopify.com^
 ||stats.shortformkit.com^
@@ -574761,7 +574683,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||statsy.net^
 ||statt-collect.herokuapp.com^
 ||stattooz.com^
-||stattooz.com^$third-party
 ||stattrax.com^
 ||stattrax.com^$third-party
 ||statuejesusburn.com^
@@ -574911,7 +574832,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||stellarcoded.com^
 ||stellarduel.com^
 ||stellaservice.com^
-||stellaservice.com^$third-party
 ||stellaspicy.org^
 ||stem.cellmedicine.com^
 ||stem.chiveceramics.com^
@@ -575468,7 +575388,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||stpio.hype-shoes.com^
 ||stpio.paskutineakimirka.lt^
 ||stpio.patmcgrath.com^
-||stpmgo.com^$third-party
 ||stpoutpersonally.com^
 ||stps.livrariadopsicologo.com.br^
 ||stpserver.appleyardflowers.com^
@@ -577843,7 +577762,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||szrvop.infoloty.pl^
 ||szshouzhai.com^
 ||szsiedxxsmjhm.site^
-||szsmtk.com^$third-party
 ||szsvc.adinaeden.com^
 ||sztpmc.branshes.com^
 ||szujqg.mlaworld.com^
@@ -577957,7 +577875,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||t.adddm.in/cl-partnter-videos?
 ||t.adegagaucha.com^
 ||t.adeu.now^
-||t.adii.se^
 ||t.adlpo.com^
 ||t.admiravision.es^
 ||t.adrili.com^
@@ -578150,7 +578067,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||t.bztest.origin.com.au^
 ||t.c-c.one/b/
 ||t.c-c.one/z/
-||t.c-rtb.com^
 ||t.c4tw.net^
 ||t.calbears.com^
 ||t.calven.ai^
@@ -578158,7 +578074,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||t.campercan.net^
 ||t.canvasdiscount.com^
 ||t.casaceramica.de^
-||t.casatocolombo.com^
 ||t.castle.io^
 ||t.catamountsports.com^
 ||t.cathetermanagement.com^
@@ -579079,9 +578994,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||t0.newnordichomes.com^
 ||t002.myjournalcourier.com^
 ||t002.ottcn.com^
-||t01.capcutapp.top^
 ||t01.dramawave.app^
-||t01.pinedramaapk.com^
 ||t01.pizzaboya.app^
 ||t0ikowg7jg.serverlesslaravelcourse.com^
 ||t0y.toyota.ca^
@@ -579491,7 +579404,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tagging.poederbaas.com^
 ||tagging.premiumproduction.de^
 ||tagging.provix-fenster.de^
-||tagging.pu.nl^
 ||tagging.pvc-strokengordijn.nl^
 ||tagging.pvcstreifen.de^
 ||tagging.pvctischdeckenshop.de^
@@ -579920,7 +579832,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tags.tiq.rbcprivateinsurance.com^
 ||tags.tiq.worldprotect.com^
 ||tags.tiqcdn.com/utag/*/prod/utag.js$domain=mcafee.com|help.dropbox.com|radissonhotels.com|post.ch|usnews.com|krymr.com|cnet.com|adidas.co.uk|adidas.nl|adidas.pl|lineadirecta.com|sibreal.org|modernatx.com|louisvuitton.com|simplybusiness.co.uk|uber.com|monroeandmain.com|totaljobs.com|mitsubishi-motors.co.jp|ubereats.com|grubhub.com|talksport.com|truecar.com|hulu.com|qvc.jp|brother-usa.com|mtvema.com|mtv.co.uk|mtv.de|mtv.it|anantara.com|iflscience.com|calvinklein.ca|taylor.com|news.com.au|agoda.com|vodafone.com.tr|huawei.com|the-sun.com|lavazza.com|greenmangamingbundles.com|paramountplus.com
-||tags.tiqcdn.com/utag/*/utag.sync.js$domain=yousee.dk|sibreal.org|calvinklein.ca|hosteurope.de|news.com.au|lavazza.com
+||tags.tiqcdn.com/utag/*/utag.sync.js$domain=yousee.dk|sibreal.org|calvinklein.ca|hosteurope.de|news.com.au|lavazza.com|usbank.com
 ||tags.tiqcdn.com/utag/*/utag.v.js
 ||tags.tiqcdn.com^$app=uk.co.thetimes|com.hulu.plus|com.booking
 ||tags.tmc.property^
@@ -580627,6 +580539,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||targhe.info^$popup
 ||tarhszehtlxis.website^
 ||taringa.net/ajax/track-visit.php
+||tarnkappe.info/businessads.js^
+||tarnkappe.info/matABC.js^
 ||tarnkappe.info^$ping
 ||tarnlxpghvqmx.site^
 ||tarnow.net.pl/uploads/advert/
@@ -582506,7 +582420,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||thepresetsroom.com/wp-content/uploads/*/daddd$script
 ||thepressurizer-ss.checkoutera.com^
 ||thequickbooksteam.intuit.ca^
-||thequin.ai^$third-party
 ||therapeuticcars.com^
 ||thereafterblazingclass.com^
 ||therealreal.com/ev56mY37/init.js
@@ -582529,7 +582442,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||thesciencetoday.com/block/$script
 ||these-organization.pro^
 ||thesearchagency.net^
-||thesearchagency.net^$third-party
 ||theseotools.net/sponsors/$image
 ||theseoultimes.com/ST/banner/
 ||theshorten.net^
@@ -584561,7 +584473,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tornadorainbow.info^
 ||tornadorainbow.me^
 ||tornvoiduneven.com^
-||toro-tags.com^$third-party
 ||toroa.merchnow.com^
 ||toroadvertising.com^
 ||torogoz.optimumketo.nl^
@@ -587482,14 +587393,12 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||track.staging.nolimitgaming.io^
 ||track.starbuildings.com^
 ||track.starmakerstudios.com^
-||track.stat.pet^$third-party
 ||track.statetaxextension.com^
 ||track.steelbuilding.com^
 ||track.stehmann-store.de^
 ||track.stillserenity.com^
 ||track.stirisc.com^
 ||track.storm.mg^
-||track.streak.ninja^
 ||track.strife.com^
 ||track.stroy-still.shop^
 ||track.studio-application.com^
@@ -587511,7 +587420,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||track.tarastyle.ch^
 ||track.tauaresorts.com.br^
 ||track.taxextension.org^
-||track.tcppu.com^
 ||track.td3x.com^
 ||track.teartune.com^
 ||track.technikmuseum.berlin^
@@ -587901,7 +587809,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tracker.tubecj.com^
 ||tracker.twenga.
 ||tracker.uira.live^
-||tracker.ulivetv.net^
 ||tracker.unbxdapi.com^
 ||tracker.uprinting.com^
 ||tracker.upstreamintel.com^
@@ -587922,7 +587829,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||trackercloud.net^
 ||trackerflw.com^$popup
 ||trackerhqu.com^$third-party
-||trackernew.ulivetv.net^
 ||trackerrr.com^
 ||trackers.adtarget.me^
 ||trackers.fubo.tv^
@@ -589862,7 +589768,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||trafic.ro^
 ||trafic.ro^$third-party
 ||trafico.prensaiberica.es^
-||trafikkfondet.no^$third-party
 ||trafit.com^
 ||trafit.com^$third-party
 ||trafix.ro^$third-party
@@ -591510,7 +591415,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||trophondollies.com^
 ||tropicalpal.com^
 ||troubled-mother.com^
-||troubledtail.com^$third-party
 ||troubleduseful.com^
 ||troubleshade.com^
 ||troublesomemanifest.com^
@@ -591860,7 +591764,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tscl.cleannutra.com^
 ||tscnwyvxzsfzv.online^
 ||tscounter.com^
-||tscounter.com^$third-party
 ||tscprts.com^
 ||tsdjz.clarins.co.uk^
 ||tsdm.live/weibo.html
@@ -593376,7 +593279,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ubilinkbin.com^
 ||ubiquitoussea.com^
 ||ubiquitoussea.com^$redirect=noopjs,script
-||ubiquitousyard.com^$third-party
 ||ubisoft.com/*/global/tracking/
 ||ubixioe.com^
 ||ubjgaemorrgfx.online^
@@ -593440,7 +593342,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||uc.shiprocket.in/v1/track/
 ||uc.ucweb.com^
 ||uc.xddi.ru^
-||uc.xddi.ru^$third-party
 ||uc129.com/images/top_hjsj.jpg
 ||uc129.com/m/
 ||uc610.com^
@@ -594202,7 +594103,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ulbsqeyjjthea.site^
 ||ulbvhbefihzzf.site^
 ||ulcgleqeazcuo.site^
-||ulclick.ru^$third-party
 ||ulcvtuslxtkxx.site^
 ||uldhyajkjmcdw.online^
 ||uldicxfsbtprz.site^
@@ -594250,7 +594150,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ulog.v6.gifshow.com^
 ||ulog1-us.kwai-pro.com^
 ||ulog2-us.kwaipros.com^
-||ulogin-stats.ru^$third-party
 ||ulogin.ru/js/stats.js
 ||ulogin.ru/stats.html
 ||ulogjs.gifshow.com^
@@ -594674,6 +594573,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||unified-ter-na.hismarttv.com^
 ||unifiedwfo.verintsystemsinc.com^
 ||unifini.de^
+||unifybots.com^$domain=tweaktown.com
 ||unifyintent.com/analytics/
 ||unigpmgsuffwj.site^
 ||unikoshardware.com/wp-content/uploads/*/*/WPointer_Ad_440x250.jpg
@@ -595552,7 +595452,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||usdiagnosis.icocofun.com^
 ||use-cr.svr-algorix.com^
 ||use-trk*.bluevoox.com^
-||use-trk.monetune.com^
 ||use.ergotherapie-obergruber.de^
 ||use.fvr.to^
 ||use.hetzner.com^
@@ -597937,7 +597836,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||viafoura.co/eventfeed?site_uuid=
 ||viahc.thebourboncentral.com^
 ||viaklera.com^
-||viaklera.com^$third-party
 ||vianaemelo.anunciojuridico.com.br^
 ||vianboaegiaed.website^
 ||viapush.com^
@@ -598601,7 +598499,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||visit.voxcpm.pro^
 ||visit.vrew.pro^
 ||visit.webhosting.yahoo.com^$third-party
-||visit.xchina.pics^
 ||visit.youtubeintro.online^
 ||visitas.agendanube.com^
 ||visiteddrunkardcontaining.com^
@@ -599067,7 +598964,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||vmuid.com^
 ||vmvps.com/aoyohost-com-bann
 ||vmvxxphjazbtu.space^
-||vmweb.net^$third-party
 ||vmwody.seibu-k.co.jp^
 ||vmwoxqroobncg.online^
 ||vmxneqttwxhcv.site^
@@ -600587,7 +600483,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||wap.yb3.cc^
 ||wap1.laogu.wang^
 ||wapbaze.com^
-||wapempire.com^$third-party
 ||wapforum.org^
 ||waplog.mobi^$third-party
 ||waplog.net^
@@ -601744,7 +601639,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||webeyo.com/ipinfo
 ||webfanclub.com^
 ||webflowmetrics.com^
-||webflowmetrics.com^$third-party
 ||webforensics.co.uk^
 ||webforensics.co.uk^$third-party
 ||webfountains.com^
@@ -604234,7 +604128,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||wstats.e-wok.tv^
 ||wstats.gameblog.fr^
 ||wstats.slashed.cloud^
-||wstatslive.com^$third-party
 ||wstdwwcsgxwqw.space^
 ||wstfad.hausgold.de^
 ||wstjxlyxtekzi.site^
@@ -604328,7 +604221,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||wtshkjtmmrvvi.online^
 ||wtstats.com^
 ||wtstats.com^$third-party
-||wtstats.ro^$third-party
 ||wttbup.novasol.de^
 ||wttd.douglas.at^
 ||wttd.douglas.ch^
@@ -606946,7 +606838,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||xtremepush.com^
 ||xtremeviewing.com^
 ||xtremline.com^
-||xtremline.com^$third-party
 ||xtroglobal.com^
 ||xtsk.6yush.cn^
 ||xttaff.com^
@@ -607727,7 +607618,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||yatemy.cn^
 ||yatr.ru^
 ||yaudience.com^
-||yaudience.com^$third-party
 ||yaukggyktvseg.space^
 ||yaupdizzy.com^
 ||yauponbotone.com^
@@ -608837,7 +608727,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||yougamma.com^
 ||yougetwhatyoupayfor.net^
 ||yougottet.com^
-||youguess.stdseek.com^
 ||youhavequited.com^
 ||youhuiguan.com^
 ||youjizz.com/KWIKY*.mp4$redirect=noopmp4-1s,domain=youjizz.com
@@ -610782,7 +610671,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||zivtux.com^
 ||zivufupwnqrwb.online^
 ||zivxgvrhzvfwd.online^
-||ziwelatum.com^
 ||ziweuu.com^
 ||ziwewm.tecovas.com^
 ||zixhpo.klopmanstore.com^
@@ -675743,6 +675631,7 @@ tweaktown.com##.tt-price-board
 tweaktown.com##center[style*="margin-bottom:"]
 tweaktown.com##center[style*="margin:"]
 tweaktown.com##center[style^="min-height:250px"]
+tweaktown.com#%#//scriptlet('ubo-acis', 'decodeURI', 'QS02')
 tweetviewer.com##.ad-container
 tweetviewer.com##.pfurn
 tweetviewer.com##.pslot

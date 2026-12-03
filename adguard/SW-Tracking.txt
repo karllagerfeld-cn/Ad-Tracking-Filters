@@ -1,9 +1,9 @@
 !
 ! Title: ShadowWhisperer Tracking DNS Filter
 ! Description: 由 ShadowWhisperer BlockLists RAW/Tracking 裸域名清单转换，经 hostlist-compiler 校验压缩，适配 AdGuard for Windows DNS 过滤器编辑器
-! Last modified: 2026-12-02T15:49:38Z
+! Last modified: 2026-12-03T17:45:04Z
 ! Expires: 6 hours
-! Total count: 132260
+! Total count: 132265
 !
 ||000.bar^
 ||01009.wikihoster.de^
@@ -46329,6 +46329,7 @@
 ||icmiwe.tacticalthreads.co.uk^
 ||icn2.cat^
 ||icnrt3trk.com^
+||icon.eu.avdomnd.com^
 ||iconmediapixel.com^
 ||iconosquare.com^
 ||icontrackr.com^
@@ -56041,6 +56042,7 @@
 ||lvngt.representclo.com^
 ||lvohyk.bookingcar.su^
 ||lvpzpk.friendsdiaper.in^
+||lvsptrack.com^
 ||lvula.4joypaddles.com^
 ||lvvhp.focl.com^
 ||lw94trk.com^
@@ -62382,6 +62384,7 @@
 ||metrics-a.wbx2.com^
 ||metrics-api.data.frontapp.com^
 ||metrics-api.dimensions.ai^
+||metrics-bunny.net^
 ||metrics-cbslocal-com.cdn.ampproject.org^
 ||metrics-cns.panasonic.com^
 ||metrics-collector.tidio.co^
@@ -122657,6 +122660,7 @@
 ||tj.makeding.com^
 ||tj.misew.top^
 ||tj.moe.sale^
+||tj.ncmamah.top^
 ||tj.xn4.net^
 ||tj.zhanqi.tv^
 ||tj66789.com^
@@ -125057,6 +125061,7 @@
 ||tracking.etidning.vetlandaposten.se^
 ||tracking.etidning.vlt.se^
 ||tracking.etidning.vn.se^
+||tracking.eu.erdwas.com^
 ||tracking.eurocorporation.it^
 ||tracking.ev-remarketing.com^
 ||tracking.evestment.com^
