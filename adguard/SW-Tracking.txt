@@ -1,9 +1,9 @@
 !
 ! Title: ShadowWhisperer Tracking DNS Filter
 ! Description: 由 ShadowWhisperer BlockLists RAW/Tracking 裸域名清单转换，经 hostlist-compiler 校验压缩，适配 AdGuard for Windows DNS 过滤器编辑器
-! Last modified: 2026-12-04T10:53:51Z
+! Last modified: 2026-12-04T22:57:18Z
 ! Expires: 6 hours
-! Total count: 132278
+! Total count: 132290
 !
 ||000.bar^
 ||01009.wikihoster.de^
@@ -15475,6 +15475,7 @@
 ||analytics.slashdev.space^
 ||analytics.slashdotmedia.com^
 ||analytics.slatersolutions.be^
+||analytics.slavecity.com^
 ||analytics.slavlee.de^
 ||analytics.slbsltd.co.uk^
 ||analytics.sleepoutfitters.com^
@@ -23731,6 +23732,7 @@
 ||cdna.rqt-paiement.cofidis.fr^
 ||cdna.tst-paiement.cofidis.fr^
 ||cdna.zopa.com^
+||cdnbasket.net^
 ||cdnbbl.kotak.com^
 ||cdnbbw.kotak.com^
 ||cdnbc-logs.hangseng.com^
@@ -23793,6 +23795,7 @@
 ||cdntm.rodanandfields.com^
 ||cdnvideos.sbs^
 ||cdnweb.aoscdn.com^
+||cdnwidget.com^
 ||cdnx.baiadellesirene.it^
 ||cdnx.capogrossocamerota.it^
 ||cdnx.hotelbaiadidiamante.it^
@@ -40159,6 +40162,7 @@
 ||gmn.gloo.com^
 ||gmreg5.net^
 ||gms.greatschools.org^
+||gmss.use2.prd.api.discomax.com^
 ||gmt-stape.powermatch.dk^
 ||gmt.reactuniverseconf.com^
 ||gmtr.gargiuloemaiello.com^
@@ -46522,7 +46526,6 @@
 ||idrove.it^
 ||ids-irl.abb.com^
 ||ids-irl.global.abb^
-||ids.cdnwidget.com^
 ||idsequoia.ai^
 ||idsfq.katespade.de^
 ||idsod.catholic.com^
@@ -46823,6 +46826,7 @@
 ||inconclusiveaction.com^
 ||increasingly.co^
 ||ind-aly-1.firsthive.com^
+||index-exchange-staging.workers.dev^
 ||indexa-matomo.up.railway.app^
 ||indexplorer.fr^
 ||indexstat.index.hu^
@@ -50102,6 +50106,7 @@
 ||lhst.mencrush.com^
 ||lhst.reidframed.com^
 ||lhtgm.cymbiotika.ca^
+||li.cnn.com^
 ||li2kclq.com^
 ||li3k4d70ig52.resourceya.com^
 ||lib.aniakruk.pl^
@@ -56118,6 +56123,7 @@
 ||m.gooux.com^
 ||m.inproma.de^
 ||m.millamilla.jp^
+||m.neostarfield.com^
 ||m.nolte-internet.com^
 ||m.olympia.it^
 ||m.refriamericas.com^
@@ -59696,6 +59702,7 @@
 ||matomo.mzibo.net^
 ||matomo.n2.agency^
 ||matomo.n3xs.io^
+||matomo.n4.hu^
 ||matomo.nada.de^
 ||matomo.naehmaschinen-welt.de^
 ||matomo.nageler.info^
@@ -73912,7 +73919,6 @@
 ||pcv.pariscityvision.com^
 ||pcw-data.video.iqiyi.com^
 ||pczmj.southerntide.com^
-||pd.cdnwidget.com^
 ||pd.claranet.com^
 ||pd.hyas.co.jp^
 ||pd.qsidental.com^
@@ -78910,7 +78916,6 @@
 ||piwix.kerv.fr^
 ||piwo.presspol.com^
 ||pix.airbusgroup.com^
-||pix.cdnwidget.com^
 ||pix.googletagservice.com^
 ||pix.lendingtree.com^
 ||pix.pub^
@@ -78964,7 +78969,6 @@
 ||pixel.casponline.com.br^
 ||pixel.catrts.com^
 ||pixel.ccolector.com^
-||pixel.cdnwidget.com^
 ||pixel.cefaleiaparafisioterapeutas.com^
 ||pixel.cerescanali.com^
 ||pixel.chaty.app^
@@ -83628,6 +83632,7 @@
 ||rpbc1.smartblinds.nl^
 ||rpbpo.armra.com^
 ||rpc.bestprice.gr^
+||rpctrk.com^
 ||rpdata.mapadelareconquista.online^
 ||rpf00trk.com^
 ||rpfkgf.volksfreund.de^
@@ -83662,6 +83667,7 @@
 ||rqtgk.breathedivinity.com^
 ||rqtrk.eu^
 ||rqzpv.designstuff.com.au^
+||rr-tracksvr.com^
 ||rr.bizrate.com^
 ||rrbsb.applevacations.com^
 ||rrc.redrattlercreative.com^
@@ -122656,6 +122662,7 @@
 ||titan.babytree.com^
 ||titan01.babytree.com^
 ||titoboard-ss.zavydeals.com^
+||tivan.video.yahoo.com^
 ||tivipdd.buscamed.com^
 ||tiw.meublezvous.com^
 ||tiwjrmpc.www.interwell.com^
@@ -123482,6 +123489,7 @@
 ||traces.ai^
 ||traces.sr.roku.com^
 ||tracify.ai^
+||tracing.squarespace.com^
 ||tracing.yelp.com^
 ||tracingsampler-events.g.ebay.com^
 ||track-app.org^
@@ -123737,6 +123745,7 @@
 ||track.draadrianadelmondes.com.br^
 ||track.drinkag1.com^
 ||track.driveniqinsights.com^
+||track.dsp-se.com^
 ||track.dunstan.media^
 ||track.dws.com^
 ||track.dws.de^
@@ -124074,6 +124083,7 @@
 ||track.mvtcorp.com.br^
 ||track.myalarmcenter1.com^
 ||track.myautosweetstats.com^
+||track.mydesi2.club^
 ||track.mysalezone.com^
 ||track.myvoice-surveys.com^
 ||track.naccas.org^
@@ -126239,6 +126249,7 @@
 ||trk.rel.deals^
 ||trk.rythmworld.in^
 ||trk.sanmichelealfiume.it^
+||trk.servefilesonly.com^
 ||trk.shopstylecollective.com^
 ||trk.simbo.de^
 ||trk.software-dealz.de^
@@ -126270,6 +126281,7 @@
 ||trk2dkt.com^
 ||trkapi.impact.com^
 ||trkcliq.com^
+||trkclks.com^
 ||trkde.russellhobbs.com^
 ||trkdml.com^
 ||trkdml4.com^

@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261204.1053
-! Last modified: 2026-12-04T10:53:46Z
+! Version: 20261204.2257
+! Last modified: 2026-12-04T22:57:13Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 503363
+! Total count: 503370
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -1670,6 +1670,7 @@
 @@||middleware.p7s1.io/galileo/v1/player/metadata/$domain=galileo.tv
 @@||middleware.p7s1.io/galileo/v1/tracking$domain=galileo.tv
 @@||middleware.p7s1.io^$app=at.zappn
+@@||miguvideo.com/mgs/websitev3/prd/*/js/fingerprint.js$domain=miguvideo.com
 @@||milb.com/shared/scripts/bam.tracking.js
 @@||mlb.com/shared/scripts/bam.tracking.js
 @@||mmstat.com/eg.js$domain=aliexpress.*
@@ -1896,6 +1897,7 @@
 @@||rtoaster.jp^$script,domain=ec-store.net
 @@||rtoaster.jp^$script,domain=jreastmall.com
 @@||rtoaster.jp^$script,domain=kanaloco.jp
+@@||rtoaster.jp^$script,domain=nishikawa1566.com
 @@||rtoaster.jp^$script,domain=nitori-net.jp
 @@||rtoaster.jp^$script,domain=store.united-arrows.co.jp
 @@||rudaw.net/images/pixel.gif$~third-party
@@ -374407,6 +374409,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||almeidanascimento.anunciojuridico.com.br^
 ||almhhn.pet-friends.co.kr^
 ||almondbuns.com^
+||almostunited.com^
 ||alnop.skidznyc.com^
 ||alo.alohii.com^
 ||alocdn.com^$third-party
@@ -381333,6 +381336,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bison.ainslieart.com^
 ||bison.stuffmatic.com^
 ||bison.weitweit.at^
+||bisontanks.com^
 ||bisrtb.vidazoo.com^
 ||bissell.pl/datalayer/index/events
 ||bisto.shinesty.com^
@@ -382830,6 +382834,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cannonborough.com^
 ||cannonchange.com^
 ||canopylabs.com^$third-party
+||cantpass.com^
 ||cantseeme.dapper.agency^
 ||canttouchme.adsimpact.nl^
 ||canttouchme.broring.com^
@@ -394852,6 +394857,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dataflow.mdrncapital.com^
 ||dataga.diviandtamarijnaruba.com^
 ||datagtm.apostou.bet.br^
+||datahighway-web.fancode.com^
 ||datahossistore.hossishop.com^
 ||datahub.linkate.me^
 ||datahub.livingbooktimelines.com^
@@ -402712,6 +402718,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||freezingbuilding.com^
 ||fremont-11-12.net.mydays.de^
 ||fremont-27-14.net.mydays.de^
+||french-stream.net/hists/
 ||frequentflesh.com^
 ||fresh.brightmeds.com^
 ||fresh.wonkybox.nz^
