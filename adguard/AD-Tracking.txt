@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261203.1744
-! Last modified: 2026-12-03T17:44:57Z
+! Version: 20261204.1053
+! Last modified: 2026-12-04T10:53:46Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 503360
+! Total count: 503363
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -385432,6 +385432,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||co8386c3.eulerian.io^
 ||co932.coloradopolitics.com^
 ||coachingalerts.com^
+||coachingprep.com^
 ||coachweb.com/vite/assets/JwPlayer/Shared/Analytics.*.js
 ||coachweb.com/vite/assets/JwPlayer/Shared/TrackingEvents.*.js
 ||coalkitchen.com^
@@ -387180,6 +387181,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||crmxg.scienceandhumans.com^
 ||crnyj.rhymesayers.com^
 ||crnze.premieraircraft.com^
+||crochetboxes.com^
 ||crochetdivas.com^
 ||crocodile.rapid-sale.co.uk^
 ||crom.spiegelshop.nl^
@@ -436122,6 +436124,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mochibot.com^$third-party
 ||mod.calltouch.ru/callback_event.php?*&analyticsId=
 ||mod.leftnewsex.com^
+||model-api.learnings.ai^
 ||models.rottne.com^
 ||modeso.net.mydays.de^
 ||modifiedchaos.com^
@@ -502643,7 +502646,7 @@ bilibili.com#%#//scriptlet('trusted-replace-argument', 'history.replaceState', '
 biologianet.com#%#//scriptlet('set-constant', 'UOLPD', 'emptyObj')
 biologianet.com#%#//scriptlet('set-constant', 'UOLPD.dataLayer', 'emptyObj')
 biologianet.com#%#//scriptlet('set-constant', '__configuredDFPTags', 'emptyObj')
-birdsandblooms.com,familyhandyman.com,rd.com,thefashionspot.com,thehealthy.com,variety.com#%#//scriptlet('ubo-abort-current-inline-script', 'setTimeout', 'succeedscene.com')
+birdsandblooms.com,familyhandyman.com,krem.com,rd.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com#%#//scriptlet('ubo-abort-current-inline-script', 'setTimeout', 'succeedscene.com')
 bitdefender.com#$#body[style="opacity: 0;"] { opacity: 1 !important; }
 bizjournals.com##.c1-ad-sticky
 blog.fc2.com#?#.side-menu > div.sidebar-style > script[src^="//counter1.fc2.com/"]:upward(2)

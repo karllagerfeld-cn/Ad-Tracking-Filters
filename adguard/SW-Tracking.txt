@@ -1,9 +1,9 @@
 !
 ! Title: ShadowWhisperer Tracking DNS Filter
 ! Description: 由 ShadowWhisperer BlockLists RAW/Tracking 裸域名清单转换，经 hostlist-compiler 校验压缩，适配 AdGuard for Windows DNS 过滤器编辑器
-! Last modified: 2026-12-03T17:45:04Z
+! Last modified: 2026-12-04T10:53:51Z
 ! Expires: 6 hours
-! Total count: 132265
+! Total count: 132278
 !
 ||000.bar^
 ||01009.wikihoster.de^
@@ -3873,6 +3873,7 @@
 ||aginganalytics.com^
 ||agkfv.ecco.com^
 ||agkn.com^
+||agl002.online^
 ||agma-analytics.de^
 ||agnes.travelpro.ca^
 ||agodn.crocs.fr^
@@ -18208,6 +18209,7 @@
 ||anaplan.com^
 ||anassets.bbh.com^
 ||anatagli.com^
+||anatracking.com^
 ||ancientact.com^
 ||andava.com^
 ||andd56trk.com^
@@ -22743,6 +22745,7 @@
 ||canada.deloitte-digital-engage.adobesandbox.com^
 ||canadiandiscst.mywellnessoffer.com^
 ||canary.monsieurbiz.com^
+||canatrace.com^
 ||canddi.com^
 ||candela.akariphototours.com^
 ||candidates.bettsrecruiting.com^
@@ -36589,6 +36592,7 @@
 ||escolarofficebrasil.euvou.events^
 ||escuelasolarinka.com^
 ||esd.energie-schwaben.de^
+||esearch.youjizz.com^
 ||esearchvision.com^
 ||esekq.kondorblue.com^
 ||esellerpro.com^
@@ -56042,7 +56046,6 @@
 ||lvngt.representclo.com^
 ||lvohyk.bookingcar.su^
 ||lvpzpk.friendsdiaper.in^
-||lvsptrack.com^
 ||lvula.4joypaddles.com^
 ||lvvhp.focl.com^
 ||lw94trk.com^
@@ -71831,6 +71834,7 @@
 ||northerntoolemail.com^
 ||northerntoolmail.com^
 ||northpass.com^
+||northstar.cr^
 ||nos.nosepinpalace.com^
 ||nos20trk.com^
 ||nose.melonking.net^
@@ -79061,6 +79065,7 @@
 ||pixel.metodonec.com.br^
 ||pixel.mikehutjens.com^
 ||pixel.milmilkshakes.com.br^
+||pixel.morphify.net^
 ||pixel.mundoentrenamiento.com^
 ||pixel.nationaldebtrelief.com^
 ||pixel.nikolassasso.com.br^
@@ -82599,6 +82604,7 @@
 ||realestate.grupoesmeralda.com^
 ||realestate.palmline.ae^
 ||realestate.urbantown.ae^
+||realintelligence360.com^
 ||realizedoor.com^
 ||realizerecess.com^
 ||realizevacation.com^
@@ -84085,6 +84091,7 @@
 ||s.bravdo.co.il^
 ||s.brixongroup.com^
 ||s.brooklynbridgepark.org^
+||s.bunkr.ru^
 ||s.buydrcleanspray.com^
 ||s.buyjetflux.com^
 ||s.buyrestowipe.com^
@@ -86802,6 +86809,7 @@
 ||seeip.org^
 ||seemlysuggestion.com^
 ||seemyusers.com^
+||seenitro.com^
 ||seeso.io^
 ||seesource.com^
 ||seeupfluence.com^
@@ -124047,6 +124055,7 @@
 ||track.mlbshopeurope.com^
 ||track.mobpeas.com^
 ||track.mocha.global^
+||track.modelexplorer.com^
 ||track.moebel-martin.de^
 ||track.mofflymediastats.com^
 ||track.momentuminvestments.io^
@@ -124434,6 +124443,7 @@
 ||track.uaw.org^
 ||track.uberlernen.com^
 ||track.ultimate-guitar.com^
+||track.uncensoredgen.ai^
 ||track.undefeatedtribe.com^
 ||track.unival.com.br^
 ||track.unixhost.pro^
@@ -125673,6 +125683,7 @@
 ||trackingb2b.com^
 ||trackingcounter.com^
 ||trackingdesk.com^
+||trackinginwtd.pro^
 ||trackingio.com^
 ||trackingmtrack.in^
 ||trackingo.in^
@@ -125855,6 +125866,7 @@
 ||trackurlsecure.com^
 ||trackuu.cloud^
 ||trackvoluum.com^
+||trackwbamedia.com^
 ||trackwill.com^
 ||trackwilltrk.com^
 ||trackyourmetrics.com^
@@ -125969,6 +125981,7 @@
 ||trboapp.com^
 ||trbohq.com^
 ||trbohub.com^
+||trc-us.superedge.co.jp^
 ||trc.agile-coding.net^
 ||trc.archive-digger.com^
 ||trc.bikesquare.eu^
