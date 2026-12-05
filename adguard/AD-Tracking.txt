@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261204.2257
-! Last modified: 2026-12-04T22:57:13Z
+! Version: 20261205.1251
+! Last modified: 2026-12-05T12:51:51Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 503370
+! Total count: 503373
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -381627,6 +381627,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bluepontoons.com^
 ||bluevinebooks.com^
 ||blumenwiese.business-db.com^
+||bluntscalpel.com^
 ||blushingbeast.com^
 ||blushingbread.com^
 ||blvdstatus.com^$third-party
@@ -480903,6 +480904,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||stats.bigsim.de^
 ||stats.bildconnect.de^
 ||stats.bimbase.nl^
+||stats.bingr.one^
 ||stats.bio.link/api/event/pageView?
 ||stats.birdhaus.store^
 ||stats.bjs.com^
@@ -499698,6 +499700,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||wst.brunabiscalchini.com.br^
 ||wstat.ozon.ru^
 ||wstats.ageverif.com^
+||wstats.cyou^
 ||wstfad.hausgold.de^
 ||wstwkdxi.legehimlen.dk^
 ||wsup.ai/ai/api/stats/

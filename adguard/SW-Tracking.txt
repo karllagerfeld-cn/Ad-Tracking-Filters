@@ -1,9 +1,9 @@
 !
 ! Title: ShadowWhisperer Tracking DNS Filter
 ! Description: 由 ShadowWhisperer BlockLists RAW/Tracking 裸域名清单转换，经 hostlist-compiler 校验压缩，适配 AdGuard for Windows DNS 过滤器编辑器
-! Last modified: 2026-12-04T22:57:18Z
+! Last modified: 2026-12-05T12:51:58Z
 ! Expires: 6 hours
-! Total count: 132290
+! Total count: 132288
 !
 ||000.bar^
 ||01009.wikihoster.de^
@@ -9640,6 +9640,7 @@
 ||analytics.glitch.cool^
 ||analytics.glitchcomet.com^
 ||analytics.global-energy-transformation.eu^
+||analytics.global-websystem.net^
 ||analytics.global.sky.com^
 ||analytics.globalalzplatform.org^
 ||analytics.globalbrandcommunication.com^
@@ -17237,6 +17238,7 @@
 ||analytics.vivoqui.it^
 ||analytics.vivun.com^
 ||analytics.vivy.app^
+||analytics.vixcloud.cc^
 ||analytics.vixio.support^
 ||analytics.vizcart.io^
 ||analytics.vizer.tech^
@@ -18071,6 +18073,7 @@
 ||analytics1.wehostmacs.com^
 ||analytics1.wpmudev.com^
 ||analytics10.com^
+||analytics16-normal-useast8.tiktokw.us^
 ||analytics2.audiencepsynch.com^
 ||analytics2.cajuclc.com^
 ||analytics2.databird.app^
@@ -18455,6 +18458,7 @@
 ||api-hotmart-tracking-manager.hotmart.com^
 ||api-idp.buffalowildwings.com^
 ||api-kampane.dovera.sk^
+||api-location.sunlogin.oray.com^
 ||api-log-analytics.cloud.toast.com^
 ||api-logger.curejoy.com^
 ||api-lytics.macpaw.com^
@@ -46084,6 +46088,7 @@
 ||hubble.remschijf.nl^
 ||hubmetrics.samsclub.com^
 ||hubspotanalytics.com^
+||hubspoteventtracking-na2.net^
 ||huckabuy.com^
 ||hudb.pl^
 ||huddly-stats.azurewebsites.net^
@@ -55547,6 +55552,7 @@
 ||log2.r2games.com^
 ||log2.user-clicks.com^
 ||log21.makeshop.co.kr^
+||log3.radiko.jp^
 ||log30.makeshop.co.kr^
 ||log4.nl^
 ||log7.citibusinessonline.com^
@@ -55561,6 +55567,7 @@
 ||logbase.io^
 ||logbor.com^
 ||logcenter.cupshe.com^
+||logcollect01.apl01.spmode.ne.jp^
 ||logcollector.entreda.com^
 ||logconfig.polarisoffice.com^
 ||logcounter.com^
@@ -73023,11 +73030,7 @@
 ||optimise.net^
 ||optimix.cn^
 ||optimize.eneatec.com^
-||optimize.ly^
 ||optimizeanalytics.com^
-||optimizely-edge.com^
-||optimizely.co.uk^
-||optimizely.com^
 ||optimizely.samsara.com^
 ||optimizely.wsj.com^
 ||optimost.com^
@@ -73241,6 +73244,7 @@
 ||ota.mistergreen.nl^
 ||ota.re-covers.nl^
 ||otdor.theprofitlab.biz^
+||otel-collector.reliability.smartnews.net^
 ||otel-edge.dashapi.com^
 ||otel-gw.booking.com^
 ||otel-hfo.fareharbor.engineering^
@@ -82956,8 +82960,6 @@
 ||report-api.alireviews.io^
 ||report-machine.com^
 ||report-uri.cloudflare.com^
-||report-uri.com^
-||report-uri.io^
 ||report.23video.com^
 ||report.alhalalcosmetics.de^
 ||report.bansa.co.kr^
@@ -85251,7 +85253,6 @@
 ||salecycle.com^
 ||salepower24.pl^
 ||sales-support.vise.com^
-||sales.accredible.com^
 ||sales.adthena.com^
 ||sales.alloy.co^
 ||sales.asayauto.com^
@@ -98781,7 +98782,6 @@
 ||sp.valumart.ca^
 ||sp.vcstar.com^
 ||sp.visaliatimesdelta.com^
-||sp.vtex.com^
 ||sp.wausaudailyherald.com^
 ||sp.wisconsinrapidstribune.com^
 ||sp.ydr.com^
@@ -98896,7 +98896,6 @@
 ||spertrk.com^
 ||spessu.mustanojankello.fi^
 ||spezc.blessed-bananas.com^
-||spfy-pxl.archive-digger.com^
 ||spghr.com^
 ||spgo.bisnow.com^
 ||spgo.io^
@@ -123745,7 +123744,6 @@
 ||track.draadrianadelmondes.com.br^
 ||track.drinkag1.com^
 ||track.driveniqinsights.com^
-||track.dsp-se.com^
 ||track.dunstan.media^
 ||track.dws.com^
 ||track.dws.de^
@@ -125261,6 +125259,7 @@
 ||tracking.lavazzapro.de^
 ||tracking.lcsdriven.com^
 ||tracking.lead-plus.jp^
+||tracking.leeep.jp^
 ||tracking.legalnysoft.pl^
 ||tracking.lengow.com^
 ||tracking.leoninestudios.com^
@@ -125993,7 +125992,6 @@
 ||trbohub.com^
 ||trc-us.superedge.co.jp^
 ||trc.agile-coding.net^
-||trc.archive-digger.com^
 ||trc.bikesquare.eu^
 ||trc.demobaza.com^
 ||trc.empreenderdinheiro.com.br^
