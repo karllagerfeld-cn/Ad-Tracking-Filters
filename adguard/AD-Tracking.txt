@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261205.1251
-! Last modified: 2026-12-05T12:51:51Z
+! Version: 20261205.2234
+! Last modified: 2026-12-05T22:34:20Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 503373
+! Total count: 503378
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -3252,6 +3252,7 @@ $domain=nzherald.co.nz,permissions=geolocation=()
 /fbevents.js
 /fbevents.min.js
 /fbpix-events-
+/fdn/bootstrap/|$script
 /fingerprint.js^
 /fingerprint/iife.min.js
 /fingerprint2.js
@@ -386906,6 +386907,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||countercentral.com^$third-party
 ||countercity.de^$third-party
 ||countercity.net^$third-party
+||countercommon.com^
 ||countergeo.com^$third-party
 ||counterland.com^$third-party
 ||counterlevel.de^$third-party
@@ -389074,6 +389076,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||daraz.com^$third-party
 ||darkartsyoga.com^
 ||darki.sokolovelaw.com^
+||darklinear.net^
 ||darngavel.com^
 ||darntough.com^$cookie=/^ph_phc_/
 ||darnuid.netflix.com^
@@ -396540,6 +396543,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dra.dragonwash.ro^
 ||dragate-in-dc.heytapmobile.com^
 ||dragate.dc.oppomobile.com^
+||dragcal.com^
 ||dragon.codemakes.art^
 ||dragon.ecoshop.ee^
 ||dragon.pdf2go.com/api/bat|
@@ -483349,6 +483353,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||subseasecurity.com^
 ||subsequent.edelstahl-tuerklingel.de^
 ||subsidies.pnoconsultants.com^
+||subsplease.org/analytics
 ||substack.com^$cookie=visit_idr
 ||substantialgrade.com^
 ||substrate.office.com/search/api/v1/events
