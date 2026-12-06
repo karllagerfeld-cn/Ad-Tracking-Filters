@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261206.1249
-! Last modified: 2026-12-06T12:49:02Z
+! Version: 20261206.2234
+! Last modified: 2026-12-06T22:34:45Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 503379
+! Total count: 503382
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -396944,6 +396944,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||duckduckgo.com/t.js?q=
 ||duckduckgo.com/t/
 ||duckduckgo.com/y.js?ifu=
+||duckshelf.com^
 ||ducoa.inthecompanyofdogs.com^
 ||ducttapeai.com/api/tracking/event
 ||dud.allarknow.online/stat
@@ -397629,6 +397630,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||eastcapelots.com^
 ||easter-analytics.com^
 ||eastpalms.com^
+||eaststanders.com^
 ||easy-hit-counters.com^$third-party
 ||easy.fixoem.com^
 ||easy.lv^$third-party
@@ -398561,6 +398563,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||elisi.anunciojuridico.com.br^
 ||elissa.nelipresson.com^
 ||elite-s001.com^$third-party
+||elitealb.com^
 ||elitebidder.com^
 ||eliteclng.ericksonbuilt.com^
 ||elitepartner.de/static_cms/elitepartner/static/peg_utils/tracking/pegtracking_combined.js
