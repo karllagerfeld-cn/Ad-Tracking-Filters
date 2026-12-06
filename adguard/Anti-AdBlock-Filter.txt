@@ -1,11 +1,11 @@
 !
 ! Title: Anti-AdBlock Filter (217heidai + anti-AD, merged)
 ! Description: 合并 217heidai AdBlock Filter 与 anti-AD for AdGuard，去重并剔除非法规则后适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261205.2234
-! Last modified: 2026-12-05T22:34:08Z
+! Version: 20261206.1248
+! Last modified: 2026-12-06T12:48:44Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 204161
+! Total count: 203936
 !
 @@#.banner%20ad.$image,domain=dokuo666.blog98.fc2.com
 @@$csp=worker-src 'none',domain=uptostream.com
@@ -9002,6 +9002,7 @@
 @@||securepubads.g.doubleclick.net/pagead/managed/js/gpt/*/pubads_impl.js$domain=theglobeandmail.com
 @@||securepubads.g.doubleclick.net/pagead/managed/js/gpt/*/pubads_impl.js$domain=worldsurfleague.com
 @@||securepubads.g.doubleclick.net/pagead/managed/js/gpt/*/pubads_impl_page_level_ads.js$domain=filext.com
+@@||securepubads.g.doubleclick.net/pagead/managed/js/gpt/m*/pubads_impl.js$script,domain=zeta-ai.io
 @@||securepubads.g.doubleclick.net/pagead/ppub_config$domain=downdetector.in
 @@||securepubads.g.doubleclick.net/pagead/ppub_config$domain=independent.co.uk
 @@||securepubads.g.doubleclick.net/pagead/ppub_config?$domain=bloomberg.com
@@ -9419,7 +9420,7 @@
 @@||speedtest.net/api/js/user-settings|$xmlhttprequest
 @@||speedtest.net/javascript/ads.js
 @@||speedtestcustom.com^$subdocument,stealth=referrer
-@@||speedwebgo.com^$stealth=referrer,domain=blacktoon512.com
+@@||speedwebgo.com^$stealth=referrer,domain=blacktoon570.com
 @@||speedynews.xyz^$generichide
 @@||spezialklinik-neukirchen.de/matomo/$~third-party
 @@||sphinx.tongdun.net^$domain=hainanairlines.com
@@ -13305,7 +13306,6 @@ $~third-party,xmlhttprequest,script,redirect-rule=nooptext,domain=zertalious.xyz
 /ads/banners/*$image
 /ads/cbr.js$script
 /ads/click?$popup
-/ads/custom_ads.js$script
 /ads/footer.$~xmlhttprequest
 /ads/gam_prebid-$script
 /ads/get-ads-by-zones/?zones%
@@ -14539,6 +14539,7 @@ $~third-party,xmlhttprequest,script,redirect-rule=nooptext,domain=zertalious.xyz
 /dynamic-pop-comb.min.js
 /dynamic.ziftsolutions.com/*
 /dynamicyield/*
+/dynatrace.js
 /dzwww/ad_dzw_inner.js
 /e.customeriomail.com/e/o/*$image
 /e.gif?
@@ -14726,6 +14727,7 @@ $~third-party,xmlhttprequest,script,redirect-rule=nooptext,domain=zertalious.xyz
 /fcp/v1/i
 /fdjdjghrut_tt.js
 /fdmg-tag-manager/tags.js
+/fdn/bootstrap/|$script
 /fe_logger?
 /feature/metrics$xmlhttprequest
 /federated-analytics.all.min.js
@@ -19341,7 +19343,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||123ppk.com^
 ||123rf.com/apicore-index/traffic_log
 ||123stat.com^
-||123vidz.com^$popup
 ||125.net.jumia.co.ke^
 ||125700.shop^
 ||126.com/get.do?*=themeHandler.
@@ -19812,7 +19813,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||1x3x.com^
 ||1x6666.com/img/
 ||1x6arks9.xyz^
-||1xlite-522762.top^$popup
 ||1xxx-tube.com/content*/lib/
 ||1y69gy2mdzaltz1.icu^
 ||1ytao.com^
@@ -19900,7 +19900,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||22712af0b1.com^
 ||22773.com^
 ||22b664d9ce.com^
-||22bettracking.online^$popup
 ||22blqkmkg.de^
 ||22ccaa.com^
 ||22hgc.com^
@@ -19984,7 +19983,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||24ur.com/bin/player/?mod=statistics&
 ||24ur.com/main-*.js$replace=/\.data="https:\/\/ads\.api\.24ur\.si\/adserver\/adblock\..*?"/.data="\/"/
 ||24x7adservice.com^
-||24x7report.com^$popup
 ||2500sz.com/site/
 ||2501may2024.com^
 ||250f0ma86.de^
@@ -20751,7 +20749,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||4m0tg6axs.com^
 ||4mwe9ki9r.com^
 ||4mythtracker.xyz^
-||4mythtracker.xyz^$third-party
 ||4name.com^
 ||4nfesm3itf.com^
 ||4o.cc^
@@ -24804,7 +24801,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||acuhespetprps.online^
 ||acuityplatform.com^
 ||aculagdnfquvf.site^
-||aculturerpa.info^$popup
 ||acuris.com/wat/v2/data-event
 ||acv.au-hikari-kddi.com^
 ||acv.auhikari-norikae.com^
@@ -24860,7 +24856,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||ad-*.com^
 ||ad-*.net^
 ||ad-adapex.io^
-||ad-block-offer.com^$popup
 ||ad-bls-tracking.lemino.docomo.ne.jp^
 ||ad-cdn.qingting.fm^
 ||ad-channel.diwodiwo.xyz^
@@ -25233,7 +25228,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||adblock-zen.com^
 ||adblock.turtlecute.org/js/*ad
 ||adblockanalytics.com^
-||adblocker-sentinel.net^$popup
 ||adblockeromega.com^
 ||adblockeronstape.me/stat/
 ||adblockeronstreamtape.me/stat/
@@ -25248,7 +25242,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||adblockstreamtape.art/stat/
 ||adblockstreamtape.fr/stat/
 ||adblockstreamtape.site/stat/
-||adblockstrtape.link^$popup
 ||adblockstrtech.link^$popup
 ||adblocktape.online/stat/
 ||adblocktape.store/stat/
@@ -25315,7 +25308,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||adc-serv.net^
 ||adc-srv.net/retargeting.php
 ||adc.hpplay.cn^
-||adca.st^$popup
 ||adcalls.nl^
 ||adcalm.com^
 ||adcannyxml.com^
@@ -25793,13 +25785,11 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||admediasales.com^
 ||admediatex.net^
 ||admedo.com^
-||admeerkat.com^$popup
 ||admeira.ch^
 ||admeira.ch^$third-party
 ||admeking.com^
 ||admeridianads.com^
 ||admetric.io^
-||admetric.io^$third-party
 ||admetrica.ru^
 ||admetrics.events^
 ||admetricspro.com^
@@ -26367,7 +26357,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||adsblockersentinel.info^
 ||adsbookie.com^
 ||adsboosters.xyz^
-||adsbreak.com^$popup
 ||adsbro.com^
 ||adsbtrk.com^
 ||adsbuddy.net^
@@ -26506,7 +26495,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||adspeed.net^
 ||adspirit.de^
 ||adsplay.in^
-||adsplex.com^$popup
 ||adspop.me^
 ||adspredictiv.com^
 ||adspruce.com^
@@ -26526,7 +26514,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||adsring.com^
 ||adsrv.net^
 ||adsrv.wtf^
-||adsrv4k.com^$popup
 ||adsrvmedia.com^
 ||adsrvr.org^
 ||adss.video.qq.com^
@@ -26640,7 +26627,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||adtechus.com^
 ||adtechvideo.s3.amazonaws.com^
 ||adtector.com^
-||adtector.com^$third-party
 ||adtegrity.net^
 ||adtelligence.de^
 ||adtelligent.com^
@@ -27003,7 +26989,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||aed08832da.com^
 ||aedns.weixin.qq.com^
 ||aeeg5idiuenbi7erger.com^
-||aeelookithdifyf.com^$popup
 ||aeethbxljqnet.site^
 ||aeewjq.dr-vegefru.com^
 ||aeffe3nhrua5hua.com^
@@ -27315,7 +27300,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||afsanalytics.com^
 ||aftelecom.com.br^
 ||afterclick.co^
-||afterclick.co^$third-party
 ||afterdownload.com^
 ||afterdownloads.com^
 ||aftermostagrounduneasily.com^
@@ -27702,7 +27686,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||airlessstereoadvised.com^
 ||airlinerholesacquaintance.com^
 ||airlogak.com^
-||airlogak.com^$third-party
 ||airplanecoffee.com^
 ||airpr.com^
 ||airpush.com^
@@ -27729,7 +27712,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||aitevcoqiwzzu.website^
 ||aitlewqvasxut.online^
 ||aitrejydphpbl.website^
-||aitsatho.com^$popup
 ||aitugmtvcanxdh.com^
 ||aitygyoncwrcm.space^
 ||aiuaraudkcpjp.online^
@@ -27979,7 +27961,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||alertcitrus.com^
 ||alertgraph.com^
 ||alertme.news^
-||alertme.news^$third-party
 ||alerts.ironmountain.com^
 ||alerts.ndtv.com^
 ||alerts.steadyapp.com^
@@ -28010,7 +27991,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||algineshutoku.com^
 ||algkrqjbvnoib.online^
 ||alglhogzeqhel.site^
-||algocashmaster.com^$popup
 ||algolia.io/1/events?
 ||algolia.io/1/isalive
 ||algopine.com^
@@ -28048,7 +28028,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||alibaba.com/search/api/wendingSearch?
 ||alibaba.com/ts?
 ||alibabapizza.openapp.link^
-||alibabatraffic.com^$popup
 ||alibirasppoliteness.com^
 ||alibisboast.com^
 ||alibisstately.com^
@@ -28194,7 +28173,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||allkeyshop.com/blog/wp-content/uploads/Kinguin_Fifa_AKS_bg_EN.webp
 ||allkeyshop.com/blog/wp-content/uploads/skins_mo2.gif
 ||allmediadesk.com^
-||allmt.com
 ||allnewhost.com^
 ||allo-media.net^
 ||allocine.fr/_/geolocalize
@@ -28224,7 +28202,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||allsports4free.online^
 ||allsportsflix.
 ||allsportsflix.$document
-||allsportsflix.best^$popup
 ||allsportsflix.xyz^$popup
 ||allstat-pp.ru^
 ||allsunflowers.com^
@@ -28273,7 +28250,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||alowpirl.click^
 ||alp1.drimki.fr^
 ||alpacaearth.org^
-||alpenridge.top^$popup
 ||alpha-affiliates.com^
 ||alpha.go.levelbank.com^
 ||alphabird.com^
@@ -28316,7 +28292,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||altema-log.com^
 ||alterassumeaggravate.com^
 ||altereddolph.com^
-||alternads.info^$popup
 ||alternatewavyrid.com^
 ||alternativas.ru^
 ||alternativecpmgate.com^
@@ -29413,7 +29388,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||analyze.lemurbrowser.com^
 ||analyzecorona.com^
 ||analyzee.io^
-||analyzee.io^$third-party
 ||analyzer*.fc2.com^
 ||analyzer.fc2.com^
 ||analyzer2.fc2.com^
@@ -29488,7 +29462,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||angarebkikuyu.shop^
 ||angatholed.click^
 ||angebote.plex.com^
-||angege.com^$popup
 ||angelabedsautopsy.com^
 ||angelesfoldingpatsy.com^
 ||angelfishstats.com^
@@ -29497,7 +29470,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||anglepremise.com^
 ||anglezinccompassionate.com^
 ||angorch-cdr7.com^
-||angorch-cdr7.com^$third-party
 ||angrilyanimatorcuddle.com^
 ||angrilyrecede.com^
 ||angry-cheek.pro^
@@ -29540,7 +29512,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||animeinweb.com/api/proxy/data/ads/
 ||animeland.tv/zenny/
 ||animeloundry.com^
-||animemeat.com^$popup
 ||animenippon.cc^
 ||animeshqip.org/kira.php
 ||animeshqip.org/rizoto.php
@@ -31274,7 +31245,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||appmetrica.yandex.com^
 ||appmifile.com/webfile/globalweb/stat/
 ||appn.center^
-||appn.center^$third-party
 ||appnext.com^
 ||appnvkryvazjj.site^
 ||appocalypsis.com^
@@ -31487,7 +31457,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||arbattadr.in^
 ||arbiscan.io/images/gen/*_StylusBlitz_Arbiscan_Ad.png
 ||arbitrytenuate.com^
-||arborerplanful.shop^$popup
 ||arbwkzntfkfmz.website^
 ||arc.io/widget.min.js
 ||arc.msn.com^
@@ -32141,7 +32110,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||atecomprisedispel.com^
 ||atencion.banrural.com.gt^
 ||atendimen.to^
-||atentherel.org^$popup
 ||aterlthkgirxw.space^
 ||atetzmuakscfs.site^
 ||ateveq.street-beat.ru^
@@ -32431,7 +32399,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||auslanced.com^
 ||ausmflow.com^
 ||auspipe.com^
-||austeemsa.com^$popup
 ||austerefriendship.com^
 ||australiarevival.com^
 ||autchoog.net^
@@ -32542,7 +32509,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||auyydavghsuox.site^
 ||auzrhbhbylxhy.site^
 ||auztzwjhpjwwm.site^
-||av.ageverify.co/*.html
 ||av.sharktube.net^
 ||av6fm8zw2cvz.furucombo.app^
 ||av6k.com/shop/a4.jpg
@@ -32767,7 +32733,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||aws-br-cdn.kwai.net.iberostar.com^
 ||aws-br-pic.kwai.net.iberostar.com^
 ||aws-v2-cdn.token.im^
-||awsclic.com^$popup
 ||awsexam.quantresear.ch^
 ||awstats.cloud^
 ||awsurveys.com^
@@ -33559,7 +33524,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||bailervirtue.click^
 ||baimakanshu.com/assets/public/
 ||baimuyuan.com.cn^
-||baipahanoop.net^$popup
 ||bairenad.com^
 ||baishuku.com/news/$script
 ||baistervowers.com^
@@ -33567,7 +33531,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||baitaiad.com^
 ||baitbaseball.com^
 ||baiten.cn/images/weInternation/
-||baitenthenaga.com^$popup
 ||baitoru.com/pu/js/2017/adobe_send_tracking.js
 ||baiwanchuangyi.com^
 ||baiwv.com^
@@ -33584,7 +33547,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||bakersequaled.com^
 ||baki-xeber.com/informers/$third-party
 ||bakingbeheld.com^
-||bakjaqa.net^$popup
 ||bakteso.ru^
 ||baku.ws/banners
 ||baku.ws/images/banners/
@@ -33884,7 +33846,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||bazlny.homepal.it^
 ||baztfhhqiuvttm.com^
 ||baztrack.com^
-||baztrack.com^$third-party
 ||bb.itwc.ca/js/cube.js
 ||bb.onjoyri.de^
 ||bb1429.com^
@@ -34538,7 +34499,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||beqioy.promessedefleurs.com^
 ||berateveng.ru^
 ||berg-6-82.com^
-||berg-6-82.com^$third-party
 ||beringmedia.com^
 ||beringterm.com^
 ||berliner-stadtplan.com/t.gif
@@ -34569,7 +34529,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||best-top.de^
 ||best-top.ro^
 ||best-video-app.com^
-||best-vpn-app.com^$popup
 ||best.obs.cn-sz1.ctyun.cn^
 ||best0ne.com^
 ||best10cdn.blob.core.windows.net^
@@ -34605,7 +34564,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||bestcontentuse.top^
 ||bestconvertor.club^
 ||bestcpmnetwork.com^
-||bestcripto.xyz/assets/images/banners/
 ||bestdahlia.com^
 ||bestdatte4you.com^
 ||bestdisplaycontent.com^
@@ -34631,7 +34589,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||bestowmeasurement.com^
 ||bestpornsites.tv/i/js/extra/metrics.js
 ||bestpriceonly.com^
-||bestproducttesters.com^$popup
 ||bestpush.pconline.com.cn^
 ||bestqikan.com/static/js/swt.js
 ||bestrevenuenetwork.com^
@@ -34713,7 +34670,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||betweenprimarily.com^
 ||betwinner1.com^
 ||betzillopartners.com^
-||betzone2000.com^$popup
 ||beugvprxnmxke.online^
 ||beuniquelyinsured.selective.com^
 ||beusable.net^
@@ -34969,7 +34925,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||bidtoolads.com^
 ||bidvance.com^
 ||bidverdrd.com^
-||bidverdrs.com^$popup
 ||bidvertiser.com^
 ||bidvol.com^
 ||biecarauqzeqi.online^
@@ -35499,7 +35454,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||bleachbubble.com^
 ||bleachscarecrow.com^
 ||bleak-afternoon.com^
-||bleandworldw.org^$popup
 ||bleatedgeek.com^
 ||bleaterpolys.com^
 ||bleatstringinch.com^
@@ -35618,14 +35572,12 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||blogmeetsbrand.com^
 ||blogmura.com/js/*/gtag-event-
 ||blogo.it/app/plugins/TooPib/
-||blogostock.com^$popup
 ||blogoutils.com/online-$third-party
 ||blogpatrol.com^
 ||blograffo.net/wp-content/uploads/*/amazon-offerte-del-giorno.jpg
 ||blogrankers.com^
 ||blogranking.net^
 ||blogreaderproject.com^
-||blogreaderproject.com^$third-party
 ||blogs.sokun.jp^
 ||blogspot.com^$domain=blogtruyen.vn
 ||blogspot.com^$domain=image
@@ -35952,9 +35904,7 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||bobbywobby.com^
 ||bobgames-prolister.com^
 ||bobo.163.com^
-||bobo.com/special/mod-follow/
 ||bobo.com^
-||bobo.com^$third-party
 ||bobo.corp.163.com^
 ||bobosrcazjisr.site^
 ||bobparsons.com/image.aspx?
@@ -35968,7 +35918,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||bodapet.com^
 ||bodgg.com^
 ||bodilysubtractoversight.com^
-||bodrumshuttle.net^$popup
 ||bodsforthemods.com/srennab/
 ||bodtdwiswmmsc.space^
 ||bodybossmotivate.com^
@@ -36195,7 +36144,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||bosselinorrummage.com^
 ||bossip.com/wp-content/plugins/ione-modules/*/universal-ads/
 ||bosspush.com^
-||bosspush.com^$third-party
 ||bossyratio.pro^
 ||bostonscally.com/api/collect
 ||bosw.net/js/bos/*960
@@ -36888,7 +36836,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||browsermine.com^
 ||browserpro.online^
 ||browserpusher.com^
-||browserpusher.com^$third-party
 ||browserr.top^
 ||browsers.support^
 ||browserscan.net/dist/adspower_zh.
@@ -37101,7 +37048,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||btowerexkphfu.site^
 ||btpian.com/static/*960.js
 ||btpian.com/static/wenquan.js
-||btpnav.com^$popup
 ||btpopoogrnqvj.site^
 ||btprmnav.com^
 ||btptod.aerzteblatt.de^
@@ -37317,7 +37263,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||burningclock.com^
 ||burntdoormantdoormantjoan.com^
 ||burpee.xyz^
-||burpee.xyz^$third-party
 ||bursa.conxxx.pro^
 ||burstbeacon.com^
 ||burstcloud.co/jwe?
@@ -37408,7 +37353,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||bux1le001.com^
 ||buxflow.com^
 ||buxrundhtjfzj.space^
-||buyadvupfor24.com^$popup
 ||buybox.click^$domain=benchmark.pl
 ||buyeasy.by^
 ||buyer.okiela.com^
@@ -37632,8 +37576,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||bytytxkz.icu^
 ||byumhwhapayad.space^
 ||byvkyedpuwadd.website^
-||byvngx98ssphwzkrrtsjhnbyz5zss81dxygxvlqd05.com^$popup
-||byvue.com^$popup
 ||bywiuyaeje.com^
 ||bywsijvjatyfp.space^
 ||byxcbk.ipekevi.com^
@@ -38552,7 +38494,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||catbox.moe/bb5wdv.jpg
 ||catch.tube/images/pro/converter/converter.png
 ||catchesbaiza.com^
-||catchtheclick.com^$popup
 ||caterpillarsigns.coversandall.ca^
 ||caterpillarsigns.coversandall.co.uk^
 ||caterpillarsigns.coversandall.com.au^
@@ -38755,7 +38696,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||ccrrnhwxxaied.online^
 ||ccrtvi.com^
 ||ccscserver.com^
-||ccscserver.com^$third-party
 ||ccshymxkbepsl.online^
 ||cctblmittniqn.space^
 ||cctime.com/UpLoadFile/201*.gif
@@ -39342,7 +39282,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||censusmarrydespair.com^
 ||centageswacken.com^
 ||centassels.com^
-||centent.stemplay.cc^$popup
 ||center.io^
 ||centerblog.net/a/in
 ||centerblog.net/stats.js
@@ -39697,7 +39636,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||chdnenjtyssmn.online^
 ||chdrircbditlp.online^
 ||cheahmruzo.in^
-||cheap-jewelry-online.com^$popup
 ||cheaperredressrationally.com^
 ||cheaplyhumiliatedhunt.com^
 ||cheaplyregainthrift.com^
@@ -39812,7 +39750,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||chiatlaadovus.website^
 ||chibanippo.co.jp/api/page-tracker
 ||chibi.sh^
-||chibi.sh^$third-party
 ||chic9usia.com^
 ||chickadvisor.com/js/detect.min.js
 ||chicken18.com^
@@ -40056,7 +39993,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||cifnews.com/common/js/d/d/tea.js
 ||cifnews.com/yuguo3.0/live_dynamic/js/live_dynamic.js
 ||cig.com.cn^
-||cig.com.cn^$third-party
 ||cigjihhpao.in^
 ||cigygozsqgnmt.online^
 ||cihac.ubmmexico.com^
@@ -40358,7 +40294,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||clb.biz/Public/static/js/common-v2.js
 ||clb.yahoo.co.jp^
 ||clbaf.com^
-||clbanners16.com^$popup
 ||clbjmp.com^
 ||clc.wanmancn.com^
 ||clc2l.com/build/boxHtml/gizus.js$domain=gizmodo.com
@@ -40411,7 +40346,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||clecfcwjdgsoq.online^
 ||cleftplumous.com^
 ||clenchedtea.com^
-||clentrk.com^$popup
 ||clerk.io/static/clerk.js
 ||clerks.doccheck.com^
 ||clerrrep.com^
@@ -40597,7 +40531,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||clickmatic.pl^
 ||clickmediahub.com^
 ||clickmeter.com^
-||clickmetertracking.com^$popup
 ||clickmi.net^
 ||clickmobad.net^
 ||clickmon.co.kr^
@@ -40682,7 +40615,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||clickzs.com^
 ||clickzzs.nl^
 ||clictoload.com^$domain=gizmodo.com
-||clictrck.com^$popup
 ||client-analytics.braintreegateway.com^
 ||client-analytics.mts.ru^
 ||client-api.ele.me^
@@ -40740,7 +40672,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||clixcrafts.com^
 ||clixgalore.com^
 ||clixpy.com^
-||clixpy.com^$third-party
 ||clixsense.com^
 ||clixtell.com/track.js
 ||clixtrac.com^
@@ -40767,7 +40698,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||clkhryrngtxjz.website^
 ||clkmg.com^
 ||clknrtrg.pro^
-||clkpback3.com^$popup
 ||clkrev.com^
 ||clkservice.mail.youdao.com^
 ||clkservice.youdao.com^
@@ -40844,7 +40774,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||cloud-exploration.com^
 ||cloud-ingenuity.com^
 ||cloud-iq.com^
-||cloud-iq.com^$third-party
 ||cloud-miner.de^
 ||cloud-miner.eu^
 ||cloud-suites.xyz^
@@ -40887,7 +40816,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||cloudhustles.com^
 ||cloudimagesa.com^
 ||cloudiq.com^
-||cloudiq.com^$third-party
 ||cloudjumbo.com^
 ||cloudlessdatapowerful.com^
 ||cloudmade.com^
@@ -41084,7 +41012,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||cms.opendsp.tanx.com^
 ||cms.tanx.com^
 ||cms.ucweb.com^
-||cms100.xyz^$popup
 ||cmsapi.wifi8.com^
 ||cmshow.gtimg.cn^
 ||cmsuausybkdkj.online^
@@ -41900,7 +41827,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||conan.screencast-o-matic.com^
 ||conanttopspin.com^
 ||conative.network^
-||concealmentmimic.com^$popup
 ||concealtraveller.com^
 ||concedederaserskyline.com^
 ||conceitclevernessethic.com^
@@ -41936,7 +41862,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||conduit-services.com^
 ||conduit.redfast.com^
 ||conduze.com^
-||conduze.com^$third-party
 ||conermoocher.com^
 ||conevastly.com^
 ||conf.funshion.com^
@@ -42435,7 +42360,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||contingentsolemnlykettle.com^
 ||continue-download.com^
 ||continue.com^
-||continue.com^$third-party
 ||continueallergic.com^
 ||contoso-my.sharepoint.com^
 ||contractor-app.buildforce.com^
@@ -42468,7 +42392,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||conversationstruggle.com^
 ||conversion.pl^
 ||conversionfly.com^
-||conversionfly.com^$third-party
 ||conversionlabs.net.pl^
 ||conversionlogic.net^
 ||conversionly.com^
@@ -42762,7 +42685,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||correctdilutetrophy.com^
 ||correctedcode.com^
 ||correlationcocktailinevitably.com^
-||correry.com^$popup
 ||correspclucky.com^
 ||correspondimpulsive.com^
 ||correspondingsphereconceited.com^
@@ -42854,7 +42776,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||countabledawdlerunaudited.com^
 ||countar.de^
 ||countby.com^
-||countby.com^$third-party
 ||counter*-yadro*-ru.unblocked.lol^
 ||counter*.freecounter.ovh^
 ||counter*.stat.ovh^
@@ -42917,7 +42838,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||counter2.blog.livedoor.com^
 ||counter247.live^
 ||counter27.ch^
-||counterapi.dev^$third-party
 ||counterbot.com^
 ||countercentral.com^
 ||countercity.net^
@@ -43144,7 +43064,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||cpv-adv.ggytc.com^
 ||cpv.czpush.com^
 ||cpv6.com^
-||cpvadvertise.com^$popup
 ||cpvx.cn^
 ||cpx-research.com^
 ||cpx-research.com^$third-party
@@ -43431,7 +43350,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||crjpgate.com^
 ||crjpingate.com^
 ||crjshop.com^
-||crjugate.com^$popup
 ||crkyencdcmrlf.online^
 ||crl.microsoft.com^
 ||crm-analytics.imweb.ru^
@@ -43589,9 +43507,7 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||cryptomininggame.com/uploads/partner/images/
 ||cryptonoter.com^
 ||cryptonoter.com^$third-party
-||cryptopuffs.io^$popup
 ||cryptovot.com^
-||cryptowheel.net^$popup
 ||cryptowin.io/aads-
 ||crystal-blocker.com^$popup
 ||crystalapp.miguvideo.com^
@@ -44195,7 +44111,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||cwimdusmizcma.site^
 ||cwlnrlnmalwof.site^
 ||cwlrlyxjmctws.online^
-||cwn0drtrk.com^$popup
 ||cwnqfrehigqdb.online^
 ||cwpnsfapies.com^
 ||cwpush.com^
@@ -44285,13 +44200,11 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||cyber.boozallen.com^
 ||cyberanalytics.nl^
 ||cyberfluxer.com^
-||cyberlink.pro^$popup
 ||cybernetentertainment.com^
 ||cybernews.com/clientfpid/
 ||cybernews.com/images/tools/*/banner/
 ||cybernews.com/js/ads-body-*.js
 ||cybernews.com/js/editorial-sidebar-ads-*.js
-||cyberprivacy.pro^$popup
 ||cyberscoop.com/advertising/
 ||cyberscore.live/images/bnrk-res/
 ||cybkit.com^
@@ -45684,7 +45597,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||daemonanime.net/wp-content/themes/covernews/js/NMBERDNS.js
 ||daezmvsczkyjc.space^
 ||daf-rs.com/imageViewer/wpAd
-||dafabet.odds.am^$popup
 ||daffaite.com^
 ||daffodilacorn.com^
 ||daffodilfrost.mobi^
@@ -45709,7 +45621,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||dai.google.com/ondemand/hls/content/*/time-events.json$domain=aetv.com|mylifetime.com
 ||dai.video.aetnd.com/ondemand/hls/content/*.m3u8$hls=/redirector\.googlevideo\.com\/videoplayback[\s\S]*?dclk_video_ads/
 ||dai18.mumu01.com^
-||daichoho.com^$popup
 ||daifez.thebay.com^
 ||daiichi-kamotsu.co.jp/js/google_analytics.js
 ||daily-datehere.com^
@@ -46377,7 +46288,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||data.tw-email.princess.com^
 ||data.tw-guest.princess.com^
 ||data.txn.puntoscolombia.com^
-||data.u.software^$third-party
 ||data.ubi.com^
 ||data.ublock-browser.com^
 ||data.uk-email.princess.com^
@@ -46434,7 +46344,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||datacomm.ch^*/count.cgi?
 ||dataconsumed.com^
 ||datacoral.com^
-||datacoral.com^$third-party
 ||datacoral.io^
 ||datacygnal.io^
 ||datado.me^
@@ -46458,14 +46367,12 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||datalayer.orange.fr^
 ||datam.com^
 ||datamilk.app^
-||datamilk.app^$third-party
 ||datamind.ru^
 ||datanoticias.prisasd.com^
 ||dataperforma.com^
 ||datapickles.com^
 ||dataprajna.net^
 ||datapulse.app^
-||datapulse.app^$third-party
 ||datareport.fkw.com^
 ||datareporter.eu^
 ||datariaarpent.com^
@@ -46525,9 +46432,7 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||datingmeetnet.com^
 ||datingprudethimble.com^
 ||datingsspads.com^
-||datingstyle.top^$popup
 ||datingtopgirls.com^
-||datingtorrid.top^$popup
 ||datingwithmee.net^
 ||dato.porn/*.php?$popup
 ||datouniao.com^
@@ -46653,7 +46558,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||dbzhotfyrsqtu.online^
 ||dbzpek.nike.com^
 ||dbzwgmwxnqiiy.website^
-||dc-rotator.com^$popup
 ||dc-storm.com^
 ||dc-tag.jp^
 ||dc.audi.com^
@@ -47124,7 +47028,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||deertulip.com^
 ||deezer.com/ajax/gw-light.php?method=triton.pixelTracking&
 ||def.bayer04.de^
-||defas.site^$popup
 ||defeatedbadge.com^
 ||defeature.xyz^
 ||defenceflamboyant.com^
@@ -47328,7 +47231,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||denunciationparted.com^
 ||denver.thexlife.co^
 ||denvygrulrqga.space^
-||denza.pro^$popup
 ||deofleadyetca.org^
 ||deokxdgzwdyzm.website^
 ||deostr.com^
@@ -47398,7 +47300,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||desertgates.com^
 ||desertpreparedsparkling.com^
 ||desertsreceiverbasket.com^
-||desertsutilizetopless.com^$popup
 ||deserveenjoymentcobbler.com^
 ||desfypgckwhzc.space^
 ||desgao1zt7irn.cloudfront.net^
@@ -48339,7 +48240,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||discussfaithless.com^
 ||discussionvapour.com^
 ||disdainevaluation.com^
-||disdainsneeze.com^$popup
 ||disefyqrmsbya.website^
 ||disfiguredcommon.com^
 ||disfiguredrow.com^
@@ -49195,8 +49095,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||donnons.org/log.js
 ||donreach.com^
 ||dontbeevils.de^
-||dontbeevils.de^$third-party
-||dontbeevils.de^$websocket
 ||donttbeevils.de^
 ||donuheridimylo.com^
 ||donutsmpclient.net^
@@ -49224,10 +49122,8 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||doowe.cn^
 ||dopa.com.cn^
 ||dopa.com^
-||dopaleads.com^$popup
 ||dopansearor.com^$popup
 ||dopattaoutcant.com^
-||dope.autos^$popup
 ||dopecontraction.com^
 ||dopeycandidate.pro^
 ||dopljl.noleggiosemplice.it^
@@ -51635,7 +51531,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||ebdfedoyvojak.online^
 ||ebdqmslzfints.site^
 ||ebeca096c8caf9bd59163307d4237176.com^
-||eberalofe.pro
 ||ebetoni.com^
 ||ebfidkiilncan.site^
 ||ebfmyagqgtcth.site^
@@ -52152,7 +52047,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||eeqkygeabndmo.online^
 ||eeqzqfexskuzh.site^
 ||eer.zhthf.com^
-||eergortu.net^$popup
 ||eeritqaihovhd.space^
 ||eesexz.butyraj.pl^
 ||eetspaae.net^
@@ -52618,7 +52512,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||eliteclng.ericksonbuilt.com^
 ||elitesingles.com/cs/tp.png?
 ||elitics.com^
-||eliwitensirg.net^$popup
 ||elizarucksack.com^
 ||elizei.xyz^
 ||eljclnqgctqng.online^
@@ -53447,7 +53340,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||enlightenedmountain.com^
 ||enlivenindex.com^
 ||enlor.xyz^
-||enloweb.com^$popup
 ||enmityclaspexperiments.com^
 ||enmvagnhdfann.online^
 ||enmvvyoxasqbk.site^
@@ -53593,8 +53485,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||eondunpea.com^
 ||eonmxd.urban-research.jp^
 ||eonrjanlbksmi.website^
-||eonsmedia.com^$popup
-||eontappetito.com^$popup
 ||eontent.streamplay.to/apv.hh?$important
 ||eonwuljgmyjep.site^
 ||eoocpp.fujiidaimaru.co.jp^
@@ -53888,7 +53778,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||errorreports.couponcabin.com^
 ||errors.darkreader.app^
 ||errors.snackly.co^
-||errumoso.xyz^$popup
 ||ers.baidu.com^
 ||ershniff.com^
 ||ersislaqands.com^
@@ -54650,7 +54539,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||excellentrobin.com^
 ||excellentwave.me^
 ||excellingvista.com^
-||exceptional-ingress.life^$popup
 ||exceptionlog.kugou.com^
 ||exceptlone.com^
 ||exchange.carte-gr.total.fr^
@@ -54990,7 +54878,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||ezaudueu6.com^
 ||ezcgojaamg.com^
 ||ezdjat.shoesme.nl^
-||ezdownloadpro.info^$popup
 ||ezec.co.uk^
 ||ezexfzek.com^
 ||ezgbwivfmqbgl.website^
@@ -55780,7 +55667,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||feesee.com^
 ||feesoon.com/js/cnzz_
 ||feevcurpsryrh.site^
-||fefinegoldforeyes.com^$popup
 ||fefupklsamwme.online^
 ||fegbzyfhjrthb.space^
 ||fegekejynewyhe.com^
@@ -56343,7 +56229,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||first-id.fr^
 ||first-rate.com^
 ||first-security-verden.de^
-||firstclass-download.com^$popup
 ||firstendpoint.com^
 ||firsthandlake.com^
 ||firsthoughtstudios.com^
@@ -56384,7 +56269,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||fistpoke.com^
 ||fitacxak.in^
 ||fitanalytics.com/metrics/
-||fitcenterz.com^$popup
 ||fitgreatest.com^
 ||fitlyzincic.com^
 ||fitnesseternalsignificant.com^
@@ -56671,7 +56555,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||flocdn.com/*/ads-coordinator/
 ||flocdn.com^*/dpl/
 ||flockrocket.io^
-||flockrocket.io^$third-party
 ||flocktory.com^
 ||flocktory.com^$third-party
 ||flocktory.com^*/tracks/
@@ -56703,7 +56586,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||flow8free.com^
 ||flower-ads.com^
 ||flower-byte.com^
-||flowerdicks.com^$popup
 ||flowersonthebay.com^
 ||flowersornament.com^
 ||flowerstreatment.com^
@@ -57433,7 +57315,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||fqqwubotkwynt.site^
 ||fqrbsgwelcypat.com^
 ||fqsecure.com^
-||fqsecure.com^$third-party
 ||fqtag.com^
 ||fqthetotf.com^
 ||fqtmywyncpzwl.space^
@@ -57674,8 +57555,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||freshnewsasia.com/*/fn-banner.js
 ||freshnewsasia.com/advertise/
 ||freshplum.com^
-||freshplum.com^$third-party
-||freshpops.net^$popup
 ||freshporch.info^
 ||freshrelevance.com^
 ||fresnel-events.vimeocdn.com^
@@ -57826,7 +57705,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||fstqyvpwbwnvf.space^
 ||fstrk.net^
 ||fstsrv.com^$popup
-||fstsrv5.com^$popup
 ||fstsrv9.com^
 ||fstsspfwthukh.site^
 ||fsubjnihjf.com^
@@ -58011,7 +57889,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||fungatewhalers.com^
 ||fungidcolder.com^
 ||funkpit.com^
-||funmatrix.net^$popup
 ||funnedravage.com^
 ||funneld.com^
 ||funnelserv.systems^
@@ -58521,7 +58398,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||gadslimz.com^
 ||gadspms.com^
 ||gadspmz.com^
-||gadssystems.com^$popup
 ||gadzetomania.pl^$replace=/(<VAST[\s\S]*?>)[\s\S]*<\/VAST>/\$1<\/VAST>/,xmlhttprequest,other,~script
 ||gadzetomania.pl^$replace=/(^(WP\.[\s\S]*?\.bodies)=WP\.[\s\S]*?\.bodies\|\|\{\};[\s\S]*)//,script
 ||gadzetomania.pl^$replace=/(^.{1\,150}\(\{).*?"bunch".*?"bidRequestId".*(}\);)/\$1\$2/,script
@@ -59490,18 +59366,15 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||getfivestars.com^
 ||getfluxfile.com^
 ||getfreebl.com^
-||getfreebl.com^$third-party
 ||getglue.com^
 ||getgx.net^$popup
 ||getinfo.fullsail.edu^
 ||getinsights.io^
-||getinsights.io^$third-party
 ||getitfree.cn/wp-content/plugins/adunblocker/*.js
 ||getitfree.cn/wp-content/plugins/anti-
 ||getiton.com^
 ||getjad.io^
 ||getjan.io^
-||getkudos.me/a?$image
 ||getkudos.me^
 ||getl4w.lookout.com^
 ||getlasso.co^
@@ -59519,7 +59392,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||getpos.de/ext/
 ||getpush.net^
 ||getpushmonkey.com^
-||getpushmonkey.com^$third-party
 ||getpxq.rivolishop.com^
 ||getqonfi.com^
 ||getresponse.com^
@@ -60100,7 +59972,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||global.ymtracking.com^
 ||global.zenprise.com^
 ||globaladblocker.com^
-||globaladblocker.net^$popup
 ||globaladmedia.com^
 ||globaladmedia.net^
 ||globaladsales.com^
@@ -61039,7 +60910,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||gonzuzjvacews.website^
 ||goo.gl/jvPtF2$domain=stream4free.live
 ||goo.ne.jp^*/vltracedmd.js
-||goobakocaup.com^$popup
 ||good-ads-online.com^
 ||goodadvert.
 ||goodadvert.ru^
@@ -61194,7 +61064,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||gossipycompetitive.com^
 ||gossipyperennial.com^
 ||gostats.*^
-||gostats.org^$third-party
 ||gosupersonic.ai^
 ||gosupersonic.ai^$third-party
 ||gotadd.cn^
@@ -61513,7 +61382,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||grepr.com^
 ||gresrv.com^
 ||greyaxgqpraqj.website^
-||greygrid.net^$popup
 ||greylagbact.com^
 ||greynoise.io/nvhc9u4gxsagNjY3ZGQ0MGViYjgwOTVlODlmMjc1NjM5/
 ||greystripe.com^
@@ -63428,7 +63296,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||hickeysideaful.com^
 ||hicnwrwfphkyz.website^
 ||hiconversion.com^
-||hicpm10.com^$popup
 ||hicrqskneechm.website^
 ||hicuci2f9bd.net^
 ||hidblnahtgbid.site^
@@ -63449,7 +63316,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||hidlinsboart.com^
 ||hidtcfzxvvxhv.space^
 ||hidyiieqhuahn.website^
-||hiend.xyz^$popup
 ||hievviijgvakk.site^
 ||hif.to^
 ||hif.to^$third-party
@@ -63468,7 +63334,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||highfalutinhoney.com^
 ||highlight.io^
 ||highlight.run^
-||highlight.run^$third-party
 ||highlights-schadenmanager.schwacke.de^
 ||highlights-schwackenet.schwacke.de^
 ||highlights.legaseriea.it^$referrerpolicy=origin
@@ -63489,7 +63354,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||highprofitnetwork.com^
 ||highratecpm.com^
 ||highrevenuecpm.com^
-||highrevenuecpmnetwork.com^$popup
 ||highrevenueformat.com^
 ||highrevenuegate.com^
 ||highrevenuenetwork.com^
@@ -63539,7 +63403,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||himgs.com/js/comunes/ads/demandManagerAds.js
 ||himosteg.xyz^
 ||hims1nice.com^
-||himunpractical.com^$popup
 ||hincedyigppqw.online^
 ||hindrancegate.com^
 ||hindustantimes.com/res/images/one-pixel.png
@@ -63571,7 +63434,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||hiqidi.com^
 ||hiqwjfuerhjnq.online^
 ||hira-meki.jp^
-||hira-meki.jp^$third-party
 ||hiraethtranslation.com/wp-content/plugins/e*.*?ver=
 ||hirmatrix.hu^
 ||hirmbzroviasa.online^
@@ -63701,7 +63563,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||hixrulevqaikz.online^
 ||hixxuctufod.in^
 ||hixyhbsodvkip.site^
-||hiy.vidzi.tv/socket.io^
 ||hiyksu.karllagerfeldparis.com^
 ||hiynedguboxqm.website^
 ||hizelubiqyyuq.website^
@@ -64192,7 +64053,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||hookconference.com^
 ||hookeragluing.click^
 ||hookupbucks.com^
-||hooliganapps.com^$popup
 ||hooliganmedia.com^
 ||hooliganrosebuddescendent.com^
 ||hooligs.app^
@@ -64365,7 +64225,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||hotstar.com^*/midroll?
 ||hotstar.com^*/preroll?
 ||hottercensorbeaker.com^
-||hottest-girls-online.com^$popup
 ||hottmatchy.com^
 ||hottraffic.nl^
 ||hottystop.com/f9de7147b187.js
@@ -64407,7 +64266,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||houzz.com/js/log?
 ||hoveltran.xyz^
 ||hovnsktlnluky.space^
-||howboxmaa.site^$popup
 ||howbuy.com/subject/js/jquery.blockUI.js
 ||howbuy.com/subject/js/layer/layer.js
 ||howcast.com/.bootscripts/webcomponents/adOutstream.min.js
@@ -64539,7 +64397,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||hqsawmshhxcoe.site^
 ||hqscene.com^
 ||hqstcsetsckmf.website^
-||hqtrk.com^$popup
 ||hqtube.xxx/api/pu/
 ||hqtube.xxx/tmp/
 ||hqurnvlwjlqgk.space^
@@ -64555,7 +64412,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||hrb1tng0.com^
 ||hrbitov.viessmann.cz^
 ||hrbpark.bid^
-||hrbpark.bid^$third-party
 ||hrcmzp.cn^
 ||hrcpql.candymagic.jp^
 ||hrdekhozxnoyf.online^
@@ -64825,7 +64681,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||hugit.xyz^
 ||hugo3c.tw^$csp=script-src 'self' * 'unsafe-inline'
 ||hugophysicallyairline.com^
-||hugregregy.pro^$popup
 ||hugrenapi.com^
 ||hugupq.selency.fr^
 ||hugysoral.digital^
@@ -64859,7 +64714,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||humanclick.com^
 ||humanoid.fr/register-impression?
 ||humanpresence.app^
-||humanpresence.app^$third-party
 ||humble-gap.com^
 ||humbleoven.pro^
 ||humbleparticular.com^
@@ -64898,7 +64752,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||hung.ch^
 ||hungerworktroubles.com^
 ||hungry-care.pro^
-||hungryrise.com^$popup
 ||hunkal.com^
 ||hunkhideliability.com^
 ||hunkvoluntaryanalogy.com^
@@ -65927,7 +65780,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||iglinptrmtzff.site^
 ||igloohq.com^
 ||ign.com/s/js/zad.js
-||ignals.com^$popup
 ||ignateignatepredominanteatable.com^
 ||ignateignatetame.com^
 ||ignchq.kentaku.co.jp^
@@ -67364,7 +67216,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||improbablejar.com^
 ||improperscrubbedvendor.com^
 ||improve.tempest.com^
-||improvebin.xyz^$popup
 ||improvedigital.com^
 ||improving.wuzhuiso.com^
 ||improvisevariables.com^
@@ -68784,7 +68635,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||inswellbathes.com^
 ||int-shares.ri.la^
 ||int.deltafaucet.com^
-||intab.fun^$popup
 ||intake-analytics.wikimedia.org^
 ||intake-lr.com^
 ||inte.net^
@@ -69635,7 +69485,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||itqxicjfstami.website^
 ||itraamelr.com^
 ||itrac.it^
-||itrac.it^$third-party
 ||itracker360.com^
 ||itrackerpro.com^
 ||itracmediav4.com^
@@ -69672,7 +69521,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||itsup.com^
 ||itsviral.net^
 ||ittnkzxsfggqx.website^
-||ittontrinevengre.info^$popup
 ||ittoxicroakon.club^
 ||itv.hexun.com^
 ||itvalleynews.com^
@@ -69884,10 +69732,8 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||iyf.tv/app/*.js$replace=/this\.shouldSkipAds\|\|/!0||/
 ||iyf.tv/play/$xmlhttprequest
 ||iyfbodn.com^
-||iyfnz.com^$popup
 ||iyfnzgb.com^
 ||iyfsearch.com^
-||iyfsearch.com^$popup
 ||iyfubh.com^
 ||iyi.net^
 ||iyiitjnhntnvcl.com^
@@ -71684,7 +71530,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||jsmentry.com^
 ||jsmjmp.com^
 ||jsmpsi.com^
-||jsmptjmp.com^$popup
 ||jsmpus.com^
 ||jsmsmdjpkmpre.site^
 ||jsmxkj.com^
@@ -72317,7 +72162,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||kami-labs.fr/*/ads-widget.js
 ||kami-labs.fr/*/house-ads.js
 ||kaminari.click^
-||kaminari.click^$third-party
 ||kaminari.space^
 ||kaminari.systems^
 ||kaminoretail.io/tracking/
@@ -72908,7 +72752,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||kikibobo.com/banner/
 ||kikinote.net/iframe
 ||kikoe.aisei.co.jp^
-||kiksajex.com^$popup
 ||kikumonboggart.com^
 ||kil.longkoupeanut.cn^
 ||killdeesolaria.com^
@@ -74250,7 +74093,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||ladymetro.com^
 ||ladysabryna-xxiqlkt.work^
 ||laferia.cr^
-||laferia.cr^$third-party
 ||lafontainedessenterue.cn^
 ||lafundahyxevo.website^
 ||lagacetanewspaper.com/wp-content/uploads/banners/
@@ -76110,11 +75952,9 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||link.zurp.com^
 ||link1.fanfight.com^
 ||link114.cn/template/js/showpics_
-||link1s.com/kiem-tien-mua-sua-cho-con-gai.js
 ||link2.strawberrynet.com^
 ||link2.strawberrynet.com^$image
 ||link5view.com^
-||linkadvdirect.com^$popup
 ||linkaffectionately.com^
 ||linkbuddies.com^
 ||linkbux.com/track?$popup
@@ -77226,7 +77066,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||loglady.skypicker.com^
 ||logly.co.jp^
 ||logmatic.io^
-||logmatic.io^$third-party
 ||lognormal.net^
 ||logofa.st/js/script.js
 ||logomet.com^
@@ -78007,7 +77846,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||luuonz.motoblouz.com^
 ||luupbprahqlvc.site^
 ||luuspdbnxvyjs.site^
-||luvaihoo.com^$popup
 ||luvttuhc.in^
 ||luwjcqbkeeeni.site^
 ||luwzem.skala.nl^
@@ -79400,7 +79238,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||m32.media^
 ||m365.cloud.microsoft/events
 ||m365log.com^
-||m365log.com^$third-party
 ||m3ds.subarumetropolitain.com^
 ||m3rsa3rnbm.com^
 ||m3uef4b38brmbntdzx.franchiseplus.nl^
@@ -81560,7 +81397,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||massrelevance.com^
 ||mastaxdefalk.com^
 ||master-push.com^
-||master-push.com^$third-party
 ||master-push.net^
 ||master.cifraclub.com.br^
 ||masterani.me/static/neenee/*-*.$image
@@ -81941,7 +81777,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||mdsglvod-a.akamaihd.net/vod/2.0/progressive/*/x.mp4$redirect=noopmp4-1s,domain=ttv.pl
 ||mdsmxzoxqghyd.site^
 ||mdstats.fr^
-||mdstats.fr^$third-party
 ||mdstats.info^
 ||mdstrm.com/js/lib/streammetrics.js
 ||mdszdrpzlukcg.online^
@@ -82717,7 +82552,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||metricas.agzero.com.br^
 ||metricfresh.com^
 ||metricode.com^
-||metricode.com^$third-party
 ||metrics*.fitanalytics.com^
 ||metrics-a.wbx2.com^
 ||metrics-ad-drcn.dt.hihonorcloud.com^
@@ -85337,7 +85171,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||momcool.com/ftu/
 ||momentfilter.com^
 ||momently.com^
-||momently.com^$third-party
 ||momentumperhapsvine.com^
 ||momijoy.ru^
 ||mommegap.com^
@@ -85363,7 +85196,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||mon-com-01.com^
 ||mon-com-net.com^
 ||mon-pagerank.com^
-||mon-pagerank.com^$third-party
 ||mon-sg.byteintlapi.com^
 ||mon-v*-boot.capcutapi.com^
 ||mon-va*.capcutapi.com^
@@ -85407,7 +85239,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||money.pl^$replace=/(aabv\d[\s\S]*?.=function\(\)\{)return .===.(\}\,)/\$1return\$2/,script
 ||moneycontrol.com/news/services/get_comscore_pageview/
 ||moneymakercdn.com^
-||moneysyst.biz
 ||moneyweekly.com.tw/UC/JQueryJson.aspx/MwAD
 ||moneyweekly.com.tw/Uploads/AD/*970x
 ||mongoosejs.net/docs/images/lagoujika.jpeg
@@ -86736,7 +86567,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||myvidster.com/ads/
 ||myvidster.com/js/myv_ad_camp2.php
 ||myvisitorcounter.com^
-||myvisitorcounter.com^$third-party
 ||myvisitors.se^
 ||myvoicenation.com^
 ||myvppmgositlb.website^
@@ -87013,7 +86843,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||nasosettoourm.com^$popup
 ||nasscom.epoise.com^
 ||nasscomtest.epoise.com^
-||nasssmedia.com^$popup
 ||nastelul.com^
 ||nastyantonym.click^
 ||nastydollars.com^
@@ -90022,7 +89851,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||ohabyhzhqzinz.space^
 ||ohaplvrbzkcee.site^
 ||ohayoo.io^
-||ohayoo.io^$third-party
 ||ohbah.com^
 ||ohbognmxxssou.space^
 ||ohbtuekvqpsha.online^
@@ -91864,7 +91692,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||owywlwjvvkcjc.site^
 ||owzmdz.glamira.co.uk^
 ||ox-bio.com^
-||ox-bio.com^$third-party
 ||oxado.com^
 ||oxanrkzbcufst.space^
 ||oxauxgbuzyyae.online^
@@ -92892,7 +92719,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||pbmdmucwvxmrb.space^
 ||pbmixbfrgkarj.space^
 ||pbmkglrlqcpgi.site^
-||pbmp.ali213.net/js/
 ||pbmp.ali213.net^
 ||pbnzgmotvibem.space^
 ||pboadsgyalldd.site^
@@ -93168,7 +92994,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||peaslunchfinal.com^
 ||peasseventy.com^
 ||peasy.so^
-||peasy.so^$third-party
 ||peatfarming.com^
 ||pebblemedia.be^
 ||pebfvv.icu^
@@ -93407,7 +93232,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||pertholin.com^
 ||pertinentking.com^
 ||pertishlhota.com^
-||pertlouv.com^$popup
 ||pervasivefreakish.com^
 ||pervclips.com/tube/js/customscript.js
 ||pervclips.com/tube/jsb/$script
@@ -93975,7 +93799,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||pingo.staticmoly.me^
 ||pingomatic.com^
 ||pingometer.com^
-||pingometer.com^$third-party
 ||pingpang.info/themes/v1.0/images/temp/ad/
 ||pingpongmap.net/images/ppm-
 ||pingprove.com^
@@ -96532,7 +96355,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||ptlxskwprwfri.space^
 ||ptmcos.beginning.kr^
 ||ptmind.com^
-||ptmind.com^$third-party
 ||ptmnd.com^
 ||ptmsaizsfobeys.com^
 ||ptmswdrrentsd.site^
@@ -96944,7 +96766,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||pushflow.org^
 ||pushible.com^
 ||pushify.com^
-||pushify.com^$third-party
 ||pushimg.com^
 ||pushingtiling.com^
 ||pushinpage.com^
@@ -96956,7 +96777,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||pushking.net^
 ||pushlapush.com^
 ||pushloop.io^
-||pushly.com/pushly-event-tracker
 ||pushly.com^
 ||pushmaster-cdn.xyz^
 ||pushmaster-in.xyz^
@@ -96976,7 +96796,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||pushpad.xyz^
 ||pushpanda.io^
 ||pushpong.net^
-||pushpro.io/api/logging/
 ||pushpro.io^
 ||pushprofit.net^
 ||pushprofit.ru^
@@ -98948,7 +98767,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||radiantspacecraftbell.com^
 ||radiantvalerelieve.com^
 ||radiateb2b.com^
-||radiateb2b.com^$third-party
 ||radiateprose.com^
 ||radio.*/assets/js/clickperformance/RAD_singlepageapp.js
 ||radio.moodybible.org^
@@ -99835,7 +99653,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||refinedads.com^
 ||refinepiledcumbersome.com^
 ||refix.ai^
-||refix.ai^$third-party
 ||refl3alea.com^
 ||reflectingbunaloud.com^
 ||reflectinglouiseera.com^
@@ -100468,7 +100285,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||retarget.gites-de-france.com^
 ||retarget2core.com^
 ||retargetapp.com^
-||retargetapp.com^$third-party
 ||retargetcore.com^
 ||retargeted.co^
 ||retargeter.com.br^
@@ -101020,7 +100836,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||rkstmr.cyrillus.ch^
 ||rksywlbzwlvoz.online^
 ||rktch.com^
-||rktch.com^$third-party
 ||rktu.com^
 ||rkuaqpagcofuy.online^
 ||rkv1.com^
@@ -103456,7 +103271,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||sayac.net.tr^
 ||sayinnovation.com^
 ||sayutracking.co.uk^
-||sayutracking.co.uk^$third-party
 ||sayyac.com^
 ||sayyac.net^
 ||sb-stat1.com^
@@ -104173,7 +103987,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||seasickeranist.com^
 ||seasideunevenbowl.com^
 ||seaskypro.com^
-||seat.it/cgi-bin/getcod.cgi?
 ||seat6worn.com^
 ||seatac15.com^
 ||seatrackingdomain.com^$popup
@@ -104593,7 +104406,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||seethisinaction.com^
 ||seetron.net^
 ||seevolution.com^
-||seevolution.com^$third-party
 ||seeyourdata.de^
 ||seezfmslkkffz.space^
 ||sefemedical.com/images/down.png
@@ -105526,6 +105338,7 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||sheenlypentyl.com^
 ||sheeta.nrj-play.fr^
 ||sheets.googleapis.com^$domain=telugucinema.com
+||sheets.works/api/track
 ||sheetvibe.com^
 ||shejiben.com/common/libs/layer.js
 ||shejiben.com/common/widgets/ui/*zb.js
@@ -106212,7 +106025,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||sitebro.de^
 ||sitebro.net^
 ||sitebuilderanalytics.com^
-||sitebuilderanalytics.com^$third-party
 ||sitecat.eset.com^
 ||sitecat.troweprice.com^
 ||sitecatalyst.pts.se^
@@ -106461,7 +106273,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||skypipehookahs.com^
 ||skyplayer.tiscali.it^
 ||skyprivate.com^*/external/$third-party
-||skysa.com/tracker/
 ||skysa.com^
 ||skyscanner.*/rf8vapwA/init.js
 ||skyscanner.*/slipstream/view
@@ -111037,7 +110848,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||speee-ad.akamaized.net^
 ||speee-ad.jp^
 ||speetals.com^
-||speetals.com^$third-party
 ||spelar.org^
 ||spellchecker.net/public/*/images/grammarly
 ||spellchecker.net/public/*/js/bioep.js
@@ -112811,7 +112621,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||static.vebotv.app/images/blv/$third-party
 ||static.videezy.com/assets/shutterstock-api-*.js
 ||static.videezy.com/assets/underpop-*.js
-||static.vidzi.tv/down.png
 ||static.wauee.com^
 ||static.wgospodarce.pl/images/top_banners
 ||static.whatsapp.net.iberostar.com^
@@ -113869,7 +113678,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||stereumpsora.click^
 ||sterilecontradiction.com^
 ||sterlingwoods.com^
-||sterlingwoods.com^$third-party
 ||steroidprop.com^
 ||sterra.web.id/stera1/
 ||sterra.web.id/stera2/
@@ -117538,7 +117346,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||tgcnwyxljrhne.website^
 ||tgd.a1eg07.cn^
 ||tgdaudience.com^
-||tgdaudience.com^$third-party
 ||tgel2ebtx.ru^
 ||tget.me^
 ||tggrurcutf.com^
@@ -121547,7 +121354,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||trafficpimps.com^
 ||trafficregenerator.com^
 ||trafficroots.com^
-||trafficroots.com^$third-party
 ||trafficroutehub.com^
 ||trafficsan.com^
 ||trafficscanner.pl^
@@ -121637,7 +121443,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||trans.firm.in/*.js
 ||transact.blackboard.com^
 ||transactionale.com^
-||transactionale.com^$third-party
 ||transactionproducer.com^
 ||transactionscookclotted.com^
 ||transcend.io/collect
@@ -121671,7 +121476,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||trashycontinuousbubbly.com^
 ||trashyepochabsorbing.com^
 ||trasre.com^
-||trasupr.com^$popup
 ||tratobid.com^
 ||traumatic-initial.com^
 ||traumaticpower.com^
@@ -121706,7 +121510,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||traxltbwvenps.website^
 ||tray0bury.com^
 ||trbas.com^
-||trbas.com^$third-party
 ||trbpuxwbtvfnn.space^
 ||trc.gpcdn.pl^
 ||trc97.com^
@@ -124485,7 +124288,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||unultrareenter.com^
 ||unurnalgedo.click^
 ||unusual.ai^
-||unusual.ai^$third-party
 ||unusuallypilgrim.com^
 ||unusualtitle.com^
 ||unuyjbisppuep.online^
@@ -126233,9 +126035,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||vedznh.cumhuriyet.com.tr^
 ||vee24.com/c/PageBehaviour?
 ||veectrshtsdlk.site^
-||veeseo.com/tracking/
-||veeseo.com^*/url.gif?
-||veeseo.com^*/view/$image
 ||veev.to^$replace=/<head>([\s\S]*?)(\,)/<head><script>try{document.currentScript?.remove();(()=>{const t={apply:(t\$2n\$2e)=>{if(e[0]&&null===e[0].html?.detected&&"function"==typeof e[0].html?.instance?.start&&"function"==typeof e[0].env?.instance?.start&&"function"==typeof e[0].http?.instance?.start){const t=function(){Object.keys(this).forEach((t=>{"boolean"==typeof this[t]&&(this[t]=!1)}))};["html"\$2"env"\$2"http"].forEach((n=>{e[0][n].instance.start=t}))}return Reflect.apply(t\$2n\$2e)}};window.Object.keys=new Proxy(window.Object.keys\$2t)})();}catch(e){}<\/script>\$1\$2/,document,subdocument
 ||vefmfptjnucij.online^
 ||veganab.co/wp-content/uploads/ozlrxj.js
@@ -126545,7 +126344,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||viaklera.com^
 ||vianboaegiaed.website^
 ||viapush.com^
-||viapush.com^$third-party
 ||viatechonline.com^
 ||viatrisneuropathicpain.co.uk^
 ||vibez.pl^$replace=/(<VAST[\s\S]*?>)[\s\S]*<\/VAST>/\$1<\/VAST>/,xmlhttprequest,other,~script
@@ -127317,7 +127115,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||volomedia.com^
 ||vols7feed.com^
 ||volument.com^
-||volument.com^$third-party
 ||volumesundue.com^
 ||volumesystem.com^
 ||voluminous-mine.com^
@@ -128228,7 +128025,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||wapbaze.com^
 ||wapforum.org^
 ||waplog.net^
-||waplog.net^$third-party
 ||wapn1.flosports.tv^
 ||wapperrattage.com^
 ||wappv.zol.com.cn^
@@ -128472,7 +128268,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||wbxyusccfitux.site^
 ||wc.yahoodns.net^
 ||wc4.net^
-||wc4.net^$image,third-party
 ||wcanj.com/2345/
 ||wcaos.com^
 ||wcareviews.com/bh/
@@ -128625,7 +128420,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||web-ivcbrasil-tag.s3.us-west-2.amazonaws.com^
 ||web-perf.booking.com^
 ||web-stat.*^
-||web-stat.fr^$third-party
 ||web-trace.ksapisrv.com^
 ||web-track.go2yd.com^
 ||web-tracker.smsbump.com^
@@ -128941,7 +128735,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||webminepool.com^
 ||webminerpool.com^
 ||webmining.co^
-||webmining.co^$third-party
 ||webmobile.ws^
 ||webnovelonline.com/static/media/banner_
 ||weborama.com^
@@ -129500,7 +129293,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||whistlingincur.com^
 ||whistlingwentwool.com^
 ||whiteclick.biz^
-||whiteclick.biz^$third-party
 ||whiteline.mail.ru^
 ||whitemad.pl/wp-content/uploads/*/*-750x300-
 ||whitemad.pl/wp-content/uploads/*/OLED_WHITEMAD.jpg
@@ -130729,7 +130521,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||wtroovmmh.com^
 ||wts.one^
 ||wts2.one^
-||wts2.one^$third-party
 ||wtsbmtpmcsxvd.website^
 ||wtshkjtmmrvvi.online^
 ||wtstats.com^
@@ -132544,7 +132335,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||xuaildchpomncg.com^
 ||xuajhybskerxo.space^
 ||xuan5.com^
-||xuan5.com^$third-party
 ||xuanhk.com^
 ||xuanlimin.top^
 ||xuanxuan520.com^
@@ -133082,7 +132872,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||yardernooked.com^
 ||yardianalytics.com^
 ||yardr.net^
-||yarpp.org/pixels/
 ||yashi.com^
 ||yast.rutube.ru^
 ||yastatic.net/pcode/adfox/header-bidding.js
@@ -133510,7 +133299,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||yieldkit.com^
 ||yieldlab.net^
 ||yieldlift.com^
-||yieldlift.com^$third-party
 ||yieldlove-ad-serving.net^
 ||yieldlove.com^
 ||yieldmanager.com^
@@ -133979,7 +133767,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||youpornzz.com/*.gif
 ||youqumob.com^
 ||your-analytics.org^
-||your-analytics.org^$third-party
 ||your-local-dream.com^
 ||your-notice.com^
 ||your-sugar-girls.com^$popup
@@ -141431,7 +141218,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ##.ad-banner-2
 ##.ad-banner-250x600
 ##.ad-banner-300
-##.ad-banner-300x250
 ##.ad-banner-5
 ##.ad-banner-6
 ##.ad-banner-728x90
@@ -145065,7 +144851,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ##.advertisement-300
 ##.advertisement-300x250
 ##.advertisement-background
-##.advertisement-banner
 ##.advertisement-block
 ##.advertisement-bottom
 ##.advertisement-box
@@ -150835,12 +150620,10 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ##a[href^="http://www.adultempire.com/unlimited/promo?"][href*="&partner_id="]
 ##a[href^="http://www.iyalc.com/"]
 ##a[href^="http://yunbofangbt."]
-##a[href^="https://Click.ggpickaff.com/"]
 ##a[href^="https://a.bestcontentoperation.top/"]
 ##a[href^="https://a.candyai.love/"]
 ##a[href^="https://a.medfoodhome.com/"]
 ##a[href^="https://a.medfoodsafety.com/"]
-##a[href^="https://aweptjmp.com/"]
 ##a[href^="https://bc.game/"]
 ##a[href^="https://best-experience-cool.com/"]
 ##a[href^="https://billing.purevpn.com/aff.php"] > img
@@ -150848,7 +150631,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ##a[href^="https://bongacams2.com/track?"]
 ##a[href^="https://camfapr.com/landing/click/"]
 ##a[href^="https://chaturbate.com/in/?"]
-##a[href^="https://click.Ggpickaff.com/"]
 ##a[href^="https://click.hoolig.app/"]
 ##a[href^="https://combodef.com/"]
 ##a[href^="https://datewhisper.life/"]
@@ -150895,7 +150677,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ##a[href^="https://slkmis.com/"]
 ##a[href^="https://stellarcashflow.net/trck/"]
 ##a[href^="https://t.acam.link/"]
-##a[href^="https://t.adating.link/"]
 ##a[href^="https://t.ajrkm1.com/"]
 ##a[href^="https://t.ajrkm3.com/"]
 ##a[href^="https://t.ajump1.com/"]
@@ -151379,7 +151160,6 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ##iframe[src^="//ad.a-ads.com/"]
 ##iframe[src^="//tempest.services.disqus.com/ads-iframe/"]
 ##iframe[src^="//tsyndicate.com/"]
-##iframe[src^="https://av.ageverify.co/"]
 ##iframe[src^="https://creative."][src*="/widgets/v4/Universal?"]
 ##iframe[style="position: absolute; top: -1000px; left: -1000px; visibility: hidden; border: medium none; background-color: transparent;"]
 ##iframe[width="100%"][height="120"]:not([src*="bandcamp.com"], [src*="player-widget.mixcloud.com"])
@@ -168572,9 +168352,6 @@ ft.com##pg-slot.pg-slot[id]
 ft.com,ftchinese.com##.bn-ph
 ftchinese.com#%#//scriptlet('prevent-setTimeout', '.offsetHeight')
 ftopx.com,gayboystube.com,gayporntube.com,hungangels.com,porngameshub.com##.advert
-ftuapps.dev###abDetectorModal
-ftuapps.dev#%#//scriptlet('prevent-fetch', 'pagead2.googlesyndication.com')
-ftuapps.dev#?##secondary > aside[id^="custom_html-"]:has(> .textwidget > .adsbygoogle)
 ftuapps.farlad.com$$script:contains(showAntiAdblockOverlay)
 ftvlive.com###sidebar-one-wrapper
 ftvlive.com##.sqs-block-image-link
@@ -175389,7 +175166,6 @@ izle.az###mediarek
 izoomyou.com##.rect-270
 j-cast.com#%#//scriptlet('abort-on-stack-trace', 'navigator', 'html-load')
 j2dw.ngo#%#//scriptlet("set-constant", "DHNewAntiAdBlocker", "true")
-j2team.dev#%#//scriptlet('prevent-setTimeout', 'afterRedirectUrl')
 jabank-tokushima.or.jp#@#.ad_middle
 jabank-tokushima.or.jp#@#.top_ad
 jabank-tokushima.or.jp,joins.com,jtbc.co.kr#@#.ad_bottom
@@ -178123,7 +177899,6 @@ link.snipcash.com#%#//scriptlet('remove-node-text', 'script', 'urlPC')
 link.snipcash.com$$script:contains(urlPC)
 link.technics-goods.info,mysafe.stisda.ac.id##.text-center > h3
 link1s.*###baolink1s
-link1s.com#%#//scriptlet('prevent-window-open')
 link1s.com,azsoft.*#%#//scriptlet("abort-current-inline-script", "document.getElementById", "style.display")
 link99.bid,sampledrive.org###adblock-overlay
 linkbin.me#%#//scriptlet("abort-on-property-read", "Object.prototype.loadCosplay")
@@ -193874,6 +193649,7 @@ straitstimes.com##.container > div.mx-auto:has(> div#am-widget)
 straitstimes.com##.group-brandinsider+div.sidebar-list.sbl-lt-blue
 straitstimes.com##div[id^="below-article-thumbnails-"]
 straitstimes.com#$#html { overflow: auto !important; }
+stratechery.com##.wp-image-20421
 strategicenergy.eu##.et_pb_text_inner > [href] > [src]
 strawpoll.com##.strawpoll-container .mx-auto[style*="min-height:"]:has(> .adsbygoogle)
 strawpoll.com##.wrapsense
@@ -197193,7 +196969,6 @@ toolfk.com##wavy + div[style]
 toolify.ai##.banner-top-sponsored-by
 toolify.ai##.tools > div.flex:has(> div.ap-tag)
 toolify.ai##.top-sponsored
-tools.dik.si#%#//scriptlet("set-constant", "canRunAds", "true")
 tools.seobook.com###blog
 toolslib.net###cta-box
 toolslib.net##.custom > a[href*="campaign=adverts&"][rel="nofollow"][target="_blank"]
@@ -198962,7 +198737,6 @@ up-load.io#%#//scriptlet("prevent-addEventListener", "DOMContentLoaded", ".conte
 up-load.io#%#//scriptlet('prevent-window-open')
 up01.cc###popad
 up01.cc##div[style="position:fixed;width:468px;left: 50%;transform:translate(-50%,0);height:60px;background:#fff;bottom:0px;text-align:center;z-index:9"]
-up4pc.com##center > button.user
 upbolt.to#%#//scriptlet('prevent-setTimeout', 'handleClick')
 updatesmarugujarat.in###adsense-target #adsense-content
 updatesmarugujarat.in#?##adsense-target .tr_bq > span:contains(Advertisement)
@@ -203824,6 +203598,7 @@ zestolu.cz##div[style="min-height: 200px;"]
 zestolu.cz,osobnosti.cz##div[class^="desktop-"]
 zeta-ai.io#%#//scriptlet('prevent-element-src-loading', 'script', 'securepubads.g.doubleclick.net/tag/js/gpt.js')
 zeta-ai.io#%#//scriptlet('prevent-fetch', 'tpc.googlesyndication.com/sodar/sodar2.js')
+zeta-ai.io#%#//scriptlet('set-constant', 'googletag._loaded_', 'true')
 zetmoon.live#%#//scriptlet('set-local-storage-item', 'fajgklad', '1')
 zglww.net##.tool
 zgonr.miliongames.com##.container_second
