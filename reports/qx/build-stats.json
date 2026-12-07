@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-06T22:37:33Z",
+  "generatedAt": "2026-12-07T14:39:45Z",
   "output": {
     "file": "Quantumult-X/Anti-AdTracking-QX.list",
     "raw": "https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/Quantumult-X/Anti-AdTracking-QX.list",
-    "total": 356700,
-    "bytes": 14110216,
+    "total": 350119,
+    "bytes": 13836700,
     "changed": true,
     "sortOrder": "type (host → host-suffix → host-keyword → ip-cidr → ip6-cidr → ip-asn → geoip → user-agent), then value"
   },
   "equation": {
-    "candidates": 638706,
-    "duplicates": 267953,
+    "candidates": 631215,
+    "duplicates": 267274,
     "whitelisted": 5,
-    "compressed": 14048,
-    "final": 356700,
+    "compressed": 13817,
+    "final": 350119,
     "ok": true
   },
   "sources": {
@@ -37,11 +37,11 @@
     "src8": {
       "label": "AdBlock QX (217heidai)",
       "url": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockqx.conf",
-      "lines": 279431,
+      "lines": 271897,
       "comments": 9,
       "blank": 1,
-      "parsed": 279312,
-      "invalid": 109,
+      "parsed": 271779,
+      "invalid": 108,
       "invalidReasons": [
         {
           "reason": "IP address",
@@ -50,7 +50,7 @@
         },
         {
           "reason": "private suffix apex (shared hosting)",
-          "count": 52,
+          "count": 51,
           "sample": "host-suffix,3utilities.com,reject"
         },
         {
@@ -59,15 +59,15 @@
           "sample": "host-suffix,fb_servpub-a.akamaihd.net,reject"
         }
       ],
-      "contribution": 279312
+      "contribution": 271779
     },
     "src9": {
       "label": "ShadowWhisperer Tracking (bare domain list)",
       "url": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/RAW/Tracking",
-      "lines": 134507,
+      "lines": 134544,
       "comments": 0,
       "blank": 1,
-      "parsed": 134493,
+      "parsed": 134530,
       "invalid": 13,
       "invalidReasons": [
         {
@@ -81,13 +81,13 @@
           "sample": "gvenwgnquiyqayctxrqe-matomo.services.clever-cloud.com"
         }
       ],
-      "contribution": 134493
+      "contribution": 134530
     },
     "src10": {
       "label": "AdGuard Spyware filter",
       "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/refs/heads/master/filters/filter_3_Spyware/filter.txt",
-      "lines": 508112,
-      "comments": 3969,
+      "lines": 508121,
+      "comments": 3970,
       "directives": 162,
       "directivesSeen": {
         "if": 77,
@@ -99,14 +99,14 @@
         "safari_cb_affinity": 2
       },
       "blank": 15,
-      "domains": 123704,
+      "domains": 123709,
       "exceptions": 12,
       "dropped": {
         "cosmetic": 863,
         "regex": 752,
-        "pathOrUrl": 5567,
-        "scopedModifiers": 6307,
-        "unsupportedSyntax": 366515,
+        "pathOrUrl": 5568,
+        "scopedModifiers": 6308,
+        "unsupportedSyntax": 366516,
         "invalidDomain": 246,
         "publicSuffix": 0
       },
@@ -118,7 +118,7 @@
         "invalidDomain": "||logws*.ati-host.net^",
         "pathOrUrl": "||hentaitoon.tv/api/track"
       },
-      "contribution": 123704
+      "contribution": 123709
     }
   },
   "whitelist": {
@@ -133,12 +133,12 @@
     ]
   },
   "dedupe": {
-    "duplicates": 267953
+    "duplicates": 267274
   },
   "compression": {
-    "suffixRemoved": 14048,
+    "suffixRemoved": 13817,
     "hostRemoved": 0,
-    "totalRemoved": 14048,
+    "totalRemoved": 13817,
     "suffixSamples": [
       "appimg.0575bbs.com",
       "pic.0597kk.com",
@@ -149,6 +149,6 @@
     "hostSamples": []
   },
   "finalByType": {
-    "host-suffix": 356700
+    "host-suffix": 350119
   }
 }
