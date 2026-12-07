@@ -1,9 +1,9 @@
 !
 ! Title: ShadowWhisperer Tracking DNS Filter
 ! Description: 由 ShadowWhisperer BlockLists RAW/Tracking 裸域名清单转换，经 hostlist-compiler 校验压缩，适配 AdGuard for Windows DNS 过滤器编辑器
-! Last modified: 2026-12-06T22:34:49Z
+! Last modified: 2026-12-07T14:33:34Z
 ! Expires: 6 hours
-! Total count: 132304
+! Total count: 132341
 !
 ||000.bar^
 ||01009.wikihoster.de^
@@ -375,6 +375,7 @@
 ||3p-udc.yahoo.com^
 ||3radical.com^
 ||3s.sreanalyze.com^
+||3tt0xhv5u7.execute-api.us-east-1.amazonaws.com^
 ||3vr.com^
 ||3wn3w3skxpym.round.t3.gg^
 ||3wny2.fietsenwinkel.nl^
@@ -3679,6 +3680,7 @@
 ||affectv.com^
 ||affi.valuetake.com^
 ||afficv.lettuce.co.jp^
+||affijet.com^
 ||affilate.hh.ru^
 ||affilbox.mironet.cz^
 ||affiliate.campus-vegan-masterclass.de^
@@ -4868,6 +4870,7 @@
 ||analyticcdn.globalmailer.com^
 ||analyticcdn.pc161021.com^
 ||analyticcdn.pc20160301.com^
+||analyticharbor.com^
 ||analyticlaw.com^
 ||analytico-academy.co^
 ||analytico.ca^
@@ -20553,6 +20556,7 @@
 ||aycs.musonet.cloud^
 ||ayfufj.almacenesbrissa.com.co^
 ||ayo.arredoitaliano.it^
+||ayotrk.com^
 ||aytm.com^
 ||ayvcb7trk.com^
 ||ayypep.travelking.cz^
@@ -20890,6 +20894,7 @@
 ||bb3bjtrk.com^
 ||bbbb.metabafit.com^
 ||bbc-reporting-api.app^
+||bbcwebhosting.com^
 ||bbdhvd.mazzolari-milano.com^
 ||bbelements.com^
 ||bbfi6qtrk.com^
@@ -21149,6 +21154,9 @@
 ||bemobtracks.com^
 ||benchmarkanalytics.com^
 ||benchmarkonline.app^
+||benchmarks.cdn-b.compute-pipe.com^
+||benchmarks.cdn-c.compute-pipe.com^
+||benchmarks.cdn.compute-pipe.com^
 ||beneath.co.in^
 ||beneficialbeef.com^
 ||benefiio.com^
@@ -21233,6 +21241,7 @@
 ||bf3jdsk2d.com^
 ||bf84idkj.com^
 ||bfa.bauerfeind.at^
+||bfast.com^
 ||bfbna.charleskeith.com^
 ||bfdnk.aroma360.pl^
 ||bffc-analytics.invotra.com^
@@ -23565,6 +23574,7 @@
 ||cdn-ln.ozk.com^
 ||cdn-lntmps.mintmobile.com^
 ||cdn-lntmps.ultramobile.com^
+||cdn-metric.com^
 ||cdn-mktg.prettylittlething.com^
 ||cdn-net.com^
 ||cdn-pinzweb-at.b-cdn.net^
@@ -24451,6 +24461,7 @@
 ||click.reclips.ai^
 ||click.redditmail.com^
 ||click.resourcesforclients.net^
+||click.revsharecash.com^
 ||click.royalalbatross.sg^
 ||click.ru^
 ||click.sparkpost.safetystore.mx^
@@ -24531,6 +24542,7 @@
 ||clicks9.com^
 ||clickshop.misstomrsbox.com^
 ||clickspree.com^
+||clickstack-prod-ingest.format.com^
 ||clickstream-prd.massmutual.com^
 ||clickstream.events^
 ||clickstrm.wf.com^
@@ -35911,6 +35923,7 @@
 ||effectivemeasure.net^
 ||effervescentvista.com^
 ||efficaciouscactus.com^
+||efficientflow.net^
 ||effirst.com^
 ||effulgenttempest.com^
 ||efgnv3trk.com^
@@ -38056,6 +38069,7 @@
 ||fir4trk.com^
 ||fire.grupobipp.com.br^
 ||fire.tribemd.com^
+||fireanalytics.firestream.to^
 ||firebase.afafb.com^
 ||firebaselogging-pa.googleapis.com^
 ||firebaselogging.googleapis.com^
@@ -48961,6 +48975,7 @@
 ||k.trails.so^
 ||k.truffaut.com^
 ||k.vibe3d.ai^
+||k.xtslthb.com^
 ||k030.koco.com^
 ||k0mgd8qtw3trk.com^
 ||k0plk23trk.com^
@@ -49726,6 +49741,7 @@
 ||l1nk.com^
 ||l2.io^
 ||l2026.netfed.de^
+||l2kimi.com^
 ||l337.njbiz.com^
 ||l37sdh.com^
 ||l3fnstrk.com^
@@ -49953,6 +49969,7 @@
 ||leads.radioedit.iheart.com^
 ||leadscloud.com^
 ||leadscope.de^
+||leadsecnow.com^
 ||leadsflo.co^
 ||leadshook.io^
 ||leadsmart24.pl^
@@ -55727,6 +55744,7 @@
 ||logstatis.net^
 ||logtrackback.com^
 ||loguq.com^
+||logx.optimizely.com^
 ||lohhp.champion.com^
 ||lohrex.livinn.lt^
 ||loiete.com^
@@ -57117,6 +57135,7 @@
 ||master-shopify-tracker.s3.amazonaws.com^
 ||master.dankkume.com^
 ||master.packmasterlegacy.net^
+||masterstats.com^
 ||masterworks.digital^
 ||mastodon.internalnewsletters.co^
 ||mastodon.thrustcarbon.com^
@@ -61218,6 +61237,7 @@
 ||matomo.wirtschaftsagentur.at^
 ||matomo.wirtschaftspsychologie-leadership.de^
 ||matomo.wisecat.net^
+||matomo.wist.win^
 ||matomo.withgrips.com^
 ||matomo.wittekindshof.de^
 ||matomo.wittelsbacher-immobilien.de^
@@ -86328,6 +86348,7 @@
 ||secretsaucepartners.com^
 ||secretspiders.com^
 ||secretturtle.com^
+||secthatlead.com^
 ||sectsewv.colectivoweb.com^
 ||secu.hagerty.ca^
 ||secu.hagerty.com^
@@ -86747,6 +86768,7 @@
 ||securedata.unsw.edu.au^
 ||securedatad.com^
 ||securedvisit.com^
+||secureleadsforever.com^
 ||secureleadsrn.com^
 ||securemetrics.apple.com.cn^
 ||securemetrics.apple.com^
@@ -90058,6 +90080,7 @@
 ||sgs.justfit-yoga.com^
 ||sgs.justfit.app^
 ||sgsst.shirtigo.de^
+||sgstats.com^
 ||sgt.cloakanddaggerlondon.co.uk^
 ||sgt.die-rueckgrat-center.de^
 ||sgt.ensinejogando.com.br^
@@ -110626,6 +110649,7 @@
 ||stat.ptc-gps.de^
 ||stat.pth-kuljetus.fi^
 ||stat.ptk-svarka.ru^
+||stat.pubhtml5.com^
 ||stat.pukuvuokraus.fi^
 ||stat.punaviinit.fi^
 ||stat.putiikkiroosa.fi^
@@ -113379,6 +113403,7 @@
 ||stats.durand.tf^
 ||stats.duras.me^
 ||stats.duravit.com^
+||stats.duskcams.com^
 ||stats.dutchplanespotters.nl^
 ||stats.dutchwow.com^
 ||stats.dvl.org^
@@ -117510,6 +117535,7 @@
 ||stats.thehackermonkey.com^
 ||stats.thehomeofanime.de^
 ||stats.theke2go.de^
+||stats.theknotywhole.site^
 ||stats.themania.org^
 ||stats.themazzone.com^
 ||stats.thenetexperts.info^
@@ -119824,6 +119850,7 @@
 ||t.adminer.pro^
 ||t.admiravision.es^
 ||t.adsagencyunlocked.com^
+||t.adultlink.com^
 ||t.advalia.it^
 ||t.advclinical.org^
 ||t.affluent.academy^
@@ -122602,6 +122629,7 @@
 ||tidymitten.com^
 ||tiedot.avoin.systems^
 ||tif.webjavaskript.net^
+||tigeoip.com^
 ||tiger.aofinance.com.au^
 ||tiger.melissajclark.ca^
 ||tigershark.hasanahmad.ca^
@@ -124555,6 +124583,7 @@
 ||trackabout.com^
 ||trackad.cz^
 ||trackadm.com^
+||trackadspresent.com^
 ||trackalyzer.com^
 ||trackbee.ai^
 ||trackbiz.pl^
@@ -124962,6 +124991,7 @@
 ||tracking.codepartner.de^
 ||tracking.codesmo.de^
 ||tracking.codin9.de^
+||tracking.codking.tech^
 ||tracking.coldbloodedmerch.com^
 ||tracking.collisionconf.com^
 ||tracking.color-theories.com^
@@ -125554,6 +125584,7 @@
 ||tracking.soulanalyse.com^
 ||tracking.sp-software.org^
 ||tracking.squareonegmbh.de^
+||tracking.srovname.cz^
 ||tracking.st.nu^
 ||tracking.stad-gakusyu.jp^
 ||tracking.starzplay.com^
@@ -125914,6 +125945,7 @@
 ||traf.sebservices.net^
 ||trafego.activelife.com.br^
 ||trafego.arcom.com.br^
+||traffic.adultlink.com^
 ||traffic.av.se^
 ||traffic.brightflair.com^
 ||traffic.capitalbrief.com^
@@ -126164,6 +126196,7 @@
 ||tritethunder.com^
 ||triton-analytics.up.railway.app^
 ||triton.cutterstick.com^
+||trk-architecto.com^
 ||trk.365dagensuccesvol.nl^
 ||trk.619brickell.com^
 ||trk.abcdpdf.com^
@@ -126303,6 +126336,7 @@
 ||trkio.com^
 ||trkkr.bugatti-media.com^
 ||trkkr.bugatti-newsroom.com^
+||trklc.petcareclub.com^
 ||trkme.net^
 ||trkn.us^
 ||trkoffline.thedentoza.com^
@@ -126924,6 +126958,7 @@
 ||ubssn.namesakehome.com^
 ||ubsumw.ifp.es^
 ||ubt-sgp.trip.com^
+||ubuyanalytics.ubuy.com^
 ||ubyutmey.www.idolcam.com^
 ||ubzdk.opopop.com^
 ||uc.eon.de^
@@ -128855,6 +128890,7 @@
 ||visitor.hear-my-name.de^
 ||visitor.novartisoncology.us^
 ||visitor.pharma.us.novartis.com^
+||visitor.service.ksearchnet.com^
 ||visitor.wearlila.com^
 ||visitorbadge.io^
 ||visitorcounter.metaweb.id^
@@ -130708,6 +130744,7 @@
 ||wn4bhtrk.com^
 ||wnbpr.perfectlens.ca^
 ||wndln.randoreizen.nl^
+||wo0f-woof.com^
 ||wof-piwik2.desy.de^
 ||wof.wordonfire.org^
 ||wogaa.sg^

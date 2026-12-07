@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261206.2234
-! Last modified: 2026-12-06T22:34:45Z
+! Version: 20261207.1433
+! Last modified: 2026-12-07T14:33:29Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 503382
+! Total count: 503390
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -462,6 +462,7 @@
 @@||cdn.segmentify.com^$domain=mediamarkt.com.tr
 @@||cdn.segmentify.com^$domain=pttavm.com
 @@||cdn.shopify.com/*/trekkie*.js$domain=koh.com
+@@||cdn.shopify.com/oxygen-v*/assets/clarity-*.js$domain=westwing.co.uk|westwing.com.br|westwing.cz|westwing.de|westwing.es|westwing.fr|westwing.it|westwing.nl|westwing.sk
 @@||cdn.shopify.com/oxygen-v2/*/assets/Clarity-$domain=thegoodguys.com.au
 @@||cdn.shopify.com/shopifycloud/arrive-server/pay/vite-pay/assets/AnalyticsProvider*.js$domain=shop.app
 @@||cdn.sophi.io/assets/demeter/*/stable/*.js$domain=nationalpost.com
@@ -375142,6 +375143,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||analytics.chimar.com^
 ||analytics.chita.ru^
 ||analytics.chocolatemoo53.com^
+||analytics.chophim.
 ||analytics.churchthemes.com^
 ||analytics.churchtools.website^
 ||analytics.churnzero.net^
@@ -380645,6 +380647,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||beacon.gutefrage.net^
 ||beacon.itmedia.jp^
 ||beacon.kmi-us.com^
+||beacon.logging.zozo.com^
 ||beacon.lycos.com^
 ||beacon.nc-net.or.jp^
 ||beacon.necotracks.jp^
@@ -380735,6 +380738,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||beget.com/p$image,third-party
 ||begging.vintageaksesuar.com^
 ||beginnerpancake.com^
+||begoniaflora.com^
 ||beha.ksmobile.com^
 ||behave.noen.at^
 ||behavior-tracking-event-gateway.imweb.me^
@@ -398448,6 +398452,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||eifkea.lfmaquinaseferramentas.com.br^
 ||eiftfa.fashionette.de^
 ||eiga.k-img.com/javascripts/td.js?1578981009
+||eightcolor.com^
 ||eightgreens.com^
 ||eighthlayer.net^
 ||eightsleep.api.kustomerapp.com/*/tracking/
@@ -419045,6 +419050,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ldorlv.seiban.co.jp^
 ||ldovz.deckhandmarinesupply.com^
 ||ldpl.zeres.nl^
+||ldplayer.net/api/visitor-signal|
 ||ldpns.ruggable.com^
 ||ldpsh.fashionnova.com^
 ||ldpsww.autocreditexpress.com^
@@ -430267,6 +430273,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||matheranalytics.com^$third-party
 ||mathrevolt.com^
 ||mathtag.com^
+||matk.temu.com^
 ||mato.clanto.cloud^
 ||mato.pruebasfondeo.com^
 ||mato.rov.dufr.digital^
@@ -494632,6 +494639,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||u.btserve.com^
 ||u.fordprotectplans.com^
 ||u.getevo.ai^
+||u.gh-proxy.com^
 ||u.kirkify.co^
 ||u.knuffelwuff.at^
 ||u.knuffelwuff.dk^
