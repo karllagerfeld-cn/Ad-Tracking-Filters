@@ -1,7 +1,7 @@
 !
 ! Title: ShadowWhisperer Tracking DNS Filter
 ! Description: 由 ShadowWhisperer BlockLists RAW/Tracking 裸域名清单转换，经 hostlist-compiler 校验压缩，适配 AdGuard for Windows DNS 过滤器编辑器
-! Last modified: 2026-12-07T14:33:34Z
+! Last modified: 2026-12-08T04:46:06Z
 ! Expires: 6 hours
 ! Total count: 132341
 !
@@ -22245,7 +22245,6 @@
 ||bs.yandex.ru^
 ||bsbho.randco.com^
 ||bsd.brandschutzdozenten.de^
-||bsg.brave.com^
 ||bsgnw.astoria-activewear.com^
 ||bshlk.boutiquebb.co^
 ||bshntrk.com^
@@ -127462,6 +127461,7 @@
 ||umami.futurearchi.io^
 ||umami.gafner.swiss^
 ||umami.galaxybot.app^
+||umami.galgamebox.top^
 ||umami.gaohangip.com^
 ||umami.gbsl.website^
 ||umami.gcc.lennons.xyz^
