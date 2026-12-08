@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261208.0445
-! Last modified: 2026-12-08T04:45:59Z
+! Version: 20261208.2141
+! Last modified: 2026-12-08T21:41:08Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 533177
+! Total count: 533189
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -408462,6 +408462,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||atlas.dignite-international.org^
 ||atlas.rambler.ru/metrics
 ||atlas1.krone.at^
+||atlassian.net/gateway/api/telemetry|
 ||atlihk.dukeanddexter.com^
 ||atlkse.aosom.it^
 ||atm.autotorino.it^
@@ -409468,7 +409469,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||beacon.gutefrage.net^
 ||beacon.itmedia.jp^
 ||beacon.kmi-us.com^
-||beacon.logging.zozo.com^
 ||beacon.lycos.com^
 ||beacon.nc-net.or.jp^
 ||beacon.necotracks.jp^
@@ -410097,6 +410097,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bike.turbobd.com^
 ||bikeexerciser.com^
 ||bikemag.com/.api/admiral
+||bikeparade.net^
 ||bikepaws.com^
 ||bikesboard.com^
 ||biknbs.otrium.fr^
@@ -416711,6 +416712,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||customersucceed.nanophase.com^
 ||customersvn.net.mydays.de^
 ||customfingerprints.bablosoft.com/clientsafe.js
+||customizejackets.com^
 ||customserver.zerolabs.co^
 ||cutecalculator.com^
 ||cutechin.com^
@@ -425218,6 +425220,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dm.costarrosaclub.com^
 ||dm.danessamyricksbeauty.eu^
 ||dm.pstatp.com^
+||dm.slim01.jp^
 ||dm.smasfleet.jp^
 ||dm.smfl.jp^
 ||dm.syntelli.com^
@@ -429755,6 +429758,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||eye.rd.services^
 ||eye.staffly.pl^
 ||eye.targetads.io/web/pixel
+||eyebuydirect.com/conversion/log?
 ||eyein.com^$third-party
 ||eyenox.eschuhe.de^
 ||eyeota.net^$third-party
@@ -441949,6 +441953,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||hot-count.com^$third-party
 ||hotel-marketing.hrs.com^
 ||hotel.idealo.de/report
+||hotelcloset.com^
 ||hotels.com/api/uisprime/track
 ||hotels.com/cl/*.gif?
 ||hotels.com/cl/2x2.json
@@ -442839,6 +442844,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||igtgh.rejuvia.co^
 ||igtuh.nosignalloss.com^
 ||iguana.delbaoliveira.com^
+||iguanaowners.com^
 ||iguazu.doordash.com^
 ||igvjd.cousinssubs.com^
 ||igxqyi.iese.edu^
@@ -448096,6 +448102,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||landingtelecentro.mkt.telecentro.com.ar^
 ||landkarts.com^
 ||landlordspy.com^
+||landsizes.com^
 ||landsnail.brownfield.dev^
 ||landsnail.garasjeport1.no^
 ||landsnail.motin.eu^
@@ -456362,6 +456369,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||logging.h3z.jp^
 ||logging.prefixbox.com^
 ||logging.pw.adn.cloud^
+||logging.zozo.com^
 ||loggly.cheatsheet.com^
 ||loggw-ex.alipay.com^
 ||loggw-exsdk.alipay.com^
@@ -465313,6 +465321,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mmm.theweek.co.uk^
 ||mmmtl.marshallsgarden.com^
 ||mmobsz.edenviaggi.it^
+||mmopixel.com/fuiy/
 ||mmqap.intimatesforall.com^
 ||mmqkf.theplantguy.com^
 ||mmrcg.feelreformed.com^
@@ -493732,6 +493741,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||soundcloud.com/v*/events
 ||soundcloud.com^$cookie=sc_anonymous_id
 ||soundcloud.com^$cookie=sc_tracking_anonymous_id
+||soundcore.com/metrics?
 ||sounder.skywaybehavioralhealth.com^
 ||soundmachine.net^
 ||soundmuseums.com^
@@ -510817,6 +510827,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||stats.ekomenyong.com^
 ||stats.elcrucerista.es^
 ||stats.elementary.io^
+||stats.eliasruiz.com^
 ||stats.eliteclng.com^
 ||stats.eliveshop.de^
 ||stats.elixir-lang.org^
@@ -514332,6 +514343,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||t.freestore.ai^
 ||t.friars.com^
 ||t.frtyi.com^
+||t.fullres.net^
 ||t.futuregolf.com.au^
 ||t.futuregolf.com^
 ||t.fuzeon.com^
