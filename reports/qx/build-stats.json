@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-09T06:24:26Z",
+  "generatedAt": "2026-12-10T00:34:54Z",
   "output": {
     "file": "Quantumult-X/Anti-AdTracking-QX.list",
     "raw": "https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/Quantumult-X/Anti-AdTracking-QX.list",
-    "total": 352433,
-    "bytes": 13926852,
+    "total": 357335,
+    "bytes": 14115656,
     "changed": true,
     "sortOrder": "type (host → host-suffix → host-keyword → ip-cidr → ip6-cidr → ip-asn → geoip → user-agent), then value"
   },
   "equation": {
-    "candidates": 634874,
-    "duplicates": 268882,
+    "candidates": 640182,
+    "duplicates": 269277,
     "whitelisted": 5,
-    "compressed": 13554,
-    "final": 352433,
+    "compressed": 13565,
+    "final": 357335,
     "ok": true
   },
   "sources": {
@@ -37,10 +37,10 @@
     "src8": {
       "label": "AdBlock QX (217heidai)",
       "url": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockqx.conf",
-      "lines": 273266,
+      "lines": 278568,
       "comments": 9,
       "blank": 1,
-      "parsed": 273148,
+      "parsed": 278450,
       "invalid": 108,
       "invalidReasons": [
         {
@@ -59,7 +59,7 @@
           "sample": "host-suffix,fb_servpub-a.akamaihd.net,reject"
         }
       ],
-      "contribution": 273148
+      "contribution": 278450
     },
     "src9": {
       "label": "ShadowWhisperer Tracking (bare domain list)",
@@ -86,7 +86,7 @@
     "src10": {
       "label": "AdGuard Spyware filter",
       "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/refs/heads/master/filters/filter_3_Spyware/filter.txt",
-      "lines": 537923,
+      "lines": 537931,
       "comments": 3970,
       "directives": 162,
       "directivesSeen": {
@@ -99,12 +99,12 @@
         "safari_cb_affinity": 2
       },
       "blank": 15,
-      "domains": 124746,
+      "domains": 124752,
       "exceptions": 12,
       "dropped": {
         "cosmetic": 864,
         "regex": 752,
-        "pathOrUrl": 5572,
+        "pathOrUrl": 5574,
         "scopedModifiers": 6308,
         "unsupportedSyntax": 395276,
         "invalidDomain": 246,
@@ -118,7 +118,7 @@
         "invalidDomain": "||logws*.ati-host.net^",
         "pathOrUrl": "||hentaitoon.tv/api/track"
       },
-      "contribution": 124746
+      "contribution": 124752
     }
   },
   "whitelist": {
@@ -133,12 +133,12 @@
     ]
   },
   "dedupe": {
-    "duplicates": 268882
+    "duplicates": 269277
   },
   "compression": {
-    "suffixRemoved": 13554,
+    "suffixRemoved": 13565,
     "hostRemoved": 0,
-    "totalRemoved": 13554,
+    "totalRemoved": 13565,
     "suffixSamples": [
       "appimg.0575bbs.com",
       "pic.0597kk.com",
@@ -149,6 +149,6 @@
     "hostSamples": []
   },
   "finalByType": {
-    "host-suffix": 352433
+    "host-suffix": 357335
   }
 }
