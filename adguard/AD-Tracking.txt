@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261213.0144
-! Last modified: 2026-12-13T01:44:56Z
+! Version: 20261213.1844
+! Last modified: 2026-12-13T18:44:56Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 533248
+! Total count: 533251
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -487638,6 +487638,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||sigma.cases.gg^
 ||sigma.litimes.org^
 ||sigma.tracking18cb.online^
+||sigmawizard.com^
 ||sigmob.cn^
 ||sign.ing/libs/martech/analytics.js
 ||signal-collector.gemaltodigitalbankingidcloud.com^$script
@@ -493793,6 +493794,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||soundmuseums.com^
 ||soundstocking.com^
 ||soup.themadisonpartners.com^
+||souptasting.com^
 ||source-66584305d5.mainpost.de^
 ||source-ed91a21bf0.dastelefonbuch.de^
 ||source.codacy.com^
@@ -523682,6 +523684,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||truejasmine.com^
 ||trueprofit.io^$third-party
 ||trueroas.io^$third-party
+||truescuba.com^
 ||trueselfkeys.com^
 ||truliantfcu.fmservice.com^
 ||trupda.m3automacao.com.br^
@@ -532520,6 +532523,7 @@ bilibili.com#%#//scriptlet('set-constant', '__MIRROR_REPORT__.pbReportPv', 'noop
 bilibili.com#%#//scriptlet('set-constant', '__MIRROR_REPORT__.techReportPb', 'noopFunc')
 bilibili.com#%#//scriptlet('trusted-replace-argument', 'history.pushState', '2', 'replace:/(?<=[?&])(?:vd_source|trackid|spm_id_from)=[^&#]*&?//g')
 bilibili.com#%#//scriptlet('trusted-replace-argument', 'history.replaceState', '2', 'replace:/(?<=[?&])(?:vd_source|trackid|spm_id_from)=[^&#]*&?//g')
+billboard.com,hollywoodreporter.com,nj.com,weather.com#%#//scriptlet('ubo-acs', 'setTimeout', 'succeedscene.com')
 biologianet.com#%#//scriptlet('set-constant', 'UOLPD', 'emptyObj')
 biologianet.com#%#//scriptlet('set-constant', 'UOLPD.dataLayer', 'emptyObj')
 biologianet.com#%#//scriptlet('set-constant', '__configuredDFPTags', 'emptyObj')
@@ -532754,7 +532758,6 @@ hmangamatome.net###text-39
 hobbylog.jp##.pbancut
 hochi.news###ohtani-pickup
 hokkaido-np.co.jp##.main > section:has(> #ai_recommend_section)
-hollywoodreporter.com,nj.com,weather.com#%#//scriptlet('ubo-acs', 'setTimeout', 'succeedscene.com')
 holtrenfrew.com#%#//scriptlet('set-constant', 'ometria', 'emptyObj')
 holtrenfrew.com#%#//scriptlet('set-constant', 'ometria.init', 'noopFunc')
 home-learn.co.kr#%#//scriptlet("set-constant", "eglc", "noopFunc")
