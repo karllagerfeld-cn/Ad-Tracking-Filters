@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261212.0759
-! Last modified: 2026-12-12T07:59:04Z
+! Version: 20261213.0144
+! Last modified: 2026-12-13T01:44:56Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 533240
+! Total count: 533248
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -431254,6 +431254,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||footprintdns.com^$third-party
 ||footprintlive.com^$third-party
 ||footwear.ubmfashion.com^
+||fopkit.com^
 ||for-enum22.stape.dev^
 ||forbes.com^$cookie=client_id
 ||forbes.com^$cookie=fadvuke2etid
@@ -459576,6 +459577,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mato.pruebasfondeo.com^
 ||mato.rov.dufr.digital^
 ||matome.xvps.jp/beacon
+||matomeantena.com^$ping
 ||matomo-demo-*.amazonaws.com^
 ||matomo-elkwue.wbk-dev.de^
 ||matomo-prod.cgorod.pw^
@@ -472449,6 +472451,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||podiums.link/event
 ||podname.com^
 ||podph.mielleorganics.com^
+||podstudioapp.com^
 ||poe.com/api/ping
 ||poefd.bigbarker.com^
 ||poemprompt.com^
@@ -473615,6 +473618,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pumpedpurpose.com^
 ||pumpkin.abine.com^
 ||pumpkin.bellaandduke.com^
+||punabuse.com^
 ||puncherr.com^
 ||punk.strangereaction.com^
 ||puntodebreak.com/themes/sami/js/optimized/add_event_analytics_clic_mdba.js
@@ -474413,6 +474417,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||qualzz.com/assets/trackingScript/webtracking.js
 ||quant.jp^$third-party
 ||quantcount.com^
+||quantifygolf.com^
 ||quantserve.com/api/
 ||quantserve.com/pixel$third-party
 ||quantserve.com^$cookie=mc
@@ -474960,6 +474965,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||readnotify.com^$third-party
 ||readourminds.com^
 ||readthedocs.*/javascript/readthedocs-analytics.js
+||readthisweb.com^
 ||ready.capitalbankgroup.com^
 ||ready.curriculumassociates.com^
 ||readymoon.com^
@@ -478222,6 +478228,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||sailthru.com^$third-party
 ||saimon.nordesignsolution.com^
 ||saint.to/api/stats.php?ping=
+||saintlytones.com^
 ||saitama-u.ac.jp/common/js/analytics.js
 ||sajari.com^$third-party
 ||sajeb.ownabode.com^
@@ -510753,6 +510760,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||stats.crosshair.dev^
 ||stats.cruisingpower.com^
 ||stats.crunchtime.fun^
+||stats.crustat.com^
 ||stats.crypdit.com^
 ||stats.cuddlers.co.za^
 ||stats.curd.io^
