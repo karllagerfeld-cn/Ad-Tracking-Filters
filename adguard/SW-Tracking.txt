@@ -1,9 +1,9 @@
 !
 ! Title: ShadowWhisperer Tracking DNS Filter
 ! Description: 由 ShadowWhisperer BlockLists RAW/Tracking 裸域名清单转换，经 hostlist-compiler 校验压缩，适配 AdGuard for Windows DNS 过滤器编辑器
-! Last modified: 2026-12-13T18:45:03Z
+! Last modified: 2026-12-14T09:48:57Z
 ! Expires: 6 hours
-! Total count: 132383
+! Total count: 132389
 !
 ||000.bar^
 ||01009.wikihoster.de^
@@ -27822,6 +27822,7 @@
 ||ct.capterra.com^
 ||ct.cariitti.fi^
 ||ct.clectiq.com^
+||ct.ddc.venmo.com^
 ||ct.fastpasslearning.com^
 ||ct.imagine.io^
 ||ct.inkkari.net^
@@ -39577,6 +39578,7 @@
 ||geo.battle.net^
 ||geo.clients.config.office.akadns.net^
 ||geo.cnbc.com^
+||geo.ddc.venmo.com^
 ||geo.dealsontips.com^
 ||geo.digitalpoint.com^
 ||geo.emol.cl^
@@ -119778,6 +119780,7 @@
 ||symphonyretailai.com^
 ||syn.ebilet.pl^
 ||synametrics.com^
+||synapoe.com^
 ||synapticdigital.com^
 ||sync-a8.cocolocala.jp^
 ||sync-usor.tidaltv.com.akadns.net^
@@ -124151,6 +124154,7 @@
 ||track.mrjet.se^
 ||track.mspmagtracking.com^
 ||track.mtasrv.net^
+||track.muddymats.com^
 ||track.mueen-mkh.com^
 ||track.muhammod.com^
 ||track.multicrediario.com.br^
@@ -128118,6 +128122,7 @@
 ||up.juicysneakers.com.br^
 ||up.nytimes.com^
 ||up.rttshop.com.br^
+||up.swordflake.com^
 ||up.upficient.com^
 ||upa-logger.east.aws.openshift.bestbuy.com^
 ||upalytics.com^
@@ -130805,6 +130810,7 @@
 ||wonderflow.ai^
 ||wondersofwildlifenews.com^
 ||wondersofwildlifenews.org^
+||wonprises.com^
 ||wood.theoakbedstore.co.uk^
 ||woodpecker.ember.ly^
 ||woodpecker.mikehalliday.com^
