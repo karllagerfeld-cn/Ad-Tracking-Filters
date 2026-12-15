@@ -1,9 +1,9 @@
 !
 ! Title: ShadowWhisperer Tracking DNS Filter
 ! Description: 由 ShadowWhisperer BlockLists RAW/Tracking 裸域名清单转换，经 hostlist-compiler 校验压缩，适配 AdGuard for Windows DNS 过滤器编辑器
-! Last modified: 2026-12-14T09:48:57Z
+! Last modified: 2026-12-15T07:15:59Z
 ! Expires: 6 hours
-! Total count: 132389
+! Total count: 132403
 !
 ||000.bar^
 ||01009.wikihoster.de^
@@ -3834,6 +3834,7 @@
 ||afzph.myarthaus.com^
 ||ag3z58htek.execute-api.us-west-2.amazonaws.com^
 ||agaso.de^
+||agb60wl.com^
 ||agcs-knowledge.allianz.com^
 ||agenciaplanner.arenaeletromusic.com.br^
 ||agency.elevationservicesllc.com^
@@ -15836,6 +15837,7 @@
 ||analytics.stevewalesch.lu^
 ||analytics.stg.online.xl.pt^
 ||analytics.stickup.bg^
+||analytics.stickysites.ch^
 ||analytics.stifter-haus.at^
 ||analytics.stifter-haus.eu^
 ||analytics.stifter-haus.org^
@@ -22309,6 +22311,7 @@
 ||bucklemail.com^
 ||bucksiteanalytics.com^
 ||budapest.imprenditore-vero.com^
+||buddy-shops.com^
 ||buddy.skipbuddy.com.au^
 ||buddystat.com^
 ||budgetingsolutions.co.uk^
@@ -22390,6 +22393,7 @@
 ||butterbulb.com^
 ||butterburst.com^
 ||butterfly.rfortherestofus.com^
+||button.click^
 ||buttonladybug.com^
 ||buukm.asarai.com^
 ||buwal.uni-wuppertal.de^
@@ -22653,6 +22657,7 @@
 ||c615.denverpost.com^
 ||c6cmgvtrk.com^
 ||c6orlterk.com^
+||c6rjclk.com^
 ||c705.trentonian.com^
 ||c729.autoexpress.co.uk^
 ||c7bwtrk.com^
@@ -24306,6 +24311,7 @@
 ||ck.matratzen-nach-mass.de^
 ||ck.wohnwagenmatratzen.com^
 ||ck.zzipps.com^
+||ck8a6iad.com^
 ||ckclick.com^
 ||ckfkzn.dubz.com^
 ||ckhfv.bangnbody.com^
@@ -29016,6 +29022,7 @@
 ||d2n92a4bi8klzf.cloudfront.net^
 ||d2na2p72vtqyok.cloudfront.net^
 ||d2nj2idkddbtuj.cloudfront.net^
+||d2nysvt2e2u12u.cloudfront.net^
 ||d2o5idwacg3gyw.cloudfront.net^
 ||d2o9p5vky89u4e.cloudfront.net^
 ||d2oarllo6tn86.cloudfront.net^
@@ -33270,6 +33277,7 @@
 ||datastape.hometexbd.com^
 ||datastape.institutoexaltere.com.br^
 ||datastape.macronadlan.co.il^
+||datastat.me^
 ||datatechone.com^
 ||datatechonert.com^
 ||datatrack.congressocied.com.br^
@@ -33309,6 +33317,7 @@
 ||datorum.wb-fernstudium.de^
 ||datos.internationalcoverpool.es^
 ||datos.miaudifono.com^
+||datosly.com^
 ||datum.jsdelivr.com^
 ||daufv.sher.vc^
 ||daughterstone.com^
@@ -33334,6 +33343,7 @@
 ||db.cord-tie.com^
 ||db4objects.com^
 ||db4objects.org^
+||db5po4lk.com^
 ||db6gbm9trk.com^
 ||dback.work^
 ||dbcru.ryka.com^
@@ -37417,6 +37427,7 @@
 ||ezrcd.uniforms4healthcare.com^
 ||ezsok.mokumono.com^
 ||ezstat.ru^
+||ezwheels.com^
 ||ezzdk.lectricebikes.com^
 ||f-log-at.grammarly.io^
 ||f-log-extension.grammarly.io^
@@ -74141,6 +74152,7 @@
 ||personalive.ai^
 ||personalizado.caicobrindes.net.br^
 ||personalization-api.delta.com^
+||personalization-speedtest.omega.maestra.io^
 ||personalization-web-stable.mindbox.ru^
 ||personalization.bloomberg.com^
 ||personalization.centech.glulive.com^
@@ -109607,6 +109619,7 @@
 ||starman.fathomdns.com^
 ||starmatrix11.com^
 ||starry-galaxy.com^
+||start.aftersell.app^
 ||start.dahausdigital.com^
 ||start.ef.com^
 ||start.ewicenter.pl^
@@ -123274,6 +123287,7 @@
 ||topichawaii.com^
 ||toplist.cz^
 ||toplist.eu^
+||toplist.sk^
 ||topofferlink.com^
 ||topofthehill.brynje.no^
 ||topspin.npo.nl^
