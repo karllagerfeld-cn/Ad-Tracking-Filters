@@ -1,9 +1,9 @@
 !
 ! Title: ShadowWhisperer Tracking DNS Filter
 ! Description: 由 ShadowWhisperer BlockLists RAW/Tracking 裸域名清单转换，经 hostlist-compiler 校验压缩，适配 AdGuard for Windows DNS 过滤器编辑器
-! Last modified: 2026-12-16T04:38:26Z
+! Last modified: 2026-12-16T19:45:16Z
 ! Expires: 6 hours
-! Total count: 132640
+! Total count: 132638
 !
 ||000.bar^
 ||01009.wikihoster.de^
@@ -121045,7 +121045,6 @@
 ||t066.anwb.nl^
 ||t0wrp0ob.com^
 ||t1.edm.greencrossvets.com.au^
-||t1.gstatic.com^
 ||t1.tacdn.com^
 ||t1.wodboard.com^
 ||t11.identity.aikyam.com^
@@ -121071,7 +121070,6 @@
 ||t13.upworthy.com^
 ||t13.venturebeat.com^
 ||t133.sun-sentinel.com^
-||t2.gstatic.com^
 ||t2.hulu.com^
 ||t2.huluim.com^
 ||t2.plino.ai^
