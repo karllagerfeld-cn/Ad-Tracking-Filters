@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261216.1945
-! Last modified: 2026-12-16T19:45:11Z
+! Version: 20261217.0200
+! Last modified: 2026-12-17T02:00:39Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 548589
+! Total count: 548592
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -461060,6 +461060,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||linkedin.com/rest/trackingApiService/track
 ||linkedin.com/sensorCollect/?action=
 ||linkinprofile.com/api/v1/raw_page_view_stats
+||linkmil.com^
 ||linkpulse.com^$third-party
 ||links.asbury.org^
 ||links.banking.scottishwidows.co.uk^
@@ -478678,6 +478679,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mindhs.mindwell.health^
 ||mindmeister.kiuvix.com^
 ||mindtake.com^$third-party
+||minedcoins.com^
 ||mineinvoice.com^
 ||minerva.devices.a2z.com^
 ||minerva.healthcentral.com^
@@ -479859,6 +479861,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mukbom.paperlanternstore.com^
 ||mule.caddyserver.com^
 ||mule.pricelessai.com^
+||muleoutlaw.com^
 ||multporn.net/modules/statistics/statistics.php
 ||mum.alibabachengdun.com^
 ||munchkin.marketo.net^
@@ -547943,6 +547946,7 @@ cyber.sports.ru#%#//scriptlet('set-local-storage-item', '/^sports:/', '$remove$'
 cyclestyle.net,rbbtoday.com##.cx-top-news
 dailyrecord.co.uk##div[data-testid^="non-commercial-"]
 dailyrecord.co.uk##div[data-testid^="recommended-"]
+danslescoulisses.com,kiiitv.com,nationalpost.com,news.com.au,sacbee.com#%#//scriptlet('ubo-acs', 'decodeURI', '/Array\.isArray.+?\.unshift|\|pubads|blocker/')
 dealdoktor.de##img[src*="//vg09.met.vgwort.de/"]
 decrypt.co#%#//scriptlet('set-local-storage-item', 'spindl_persistent_id', '$remove$')
 demae-can.com#%#//scriptlet('remove-attr', 'data-trm-action|data-trm-category|data-trm-label', '.trm_event')
@@ -548167,7 +548171,6 @@ kf.qq.com#%#//scriptlet('set-constant', 'Aegis', 'noopFunc')
 kgm-actyon.co.kr#%#//scriptlet('set-constant', 'kakaoPixel', 'noopFunc')
 kick.com#%#//scriptlet('prevent-fetch', 'litix.io')
 kick.com#%#//scriptlet('prevent-setTimeout', 'startBeaconSending')
-kiiitv.com,nationalpost.com,news.com.au,sacbee.com#%#//scriptlet('ubo-acs', 'decodeURI', '/Array\.isArray.+?\.unshift/')
 kino-zeit.de##.vgwort-metis-marker
 kinotan.ru,kinotochka.club,legend.az##.counts
 kio.ac#%#//scriptlet('set-local-storage-item', '/^kio.ac_fa_/', '$remove$')

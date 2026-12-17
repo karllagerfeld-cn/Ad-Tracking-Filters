@@ -1,9 +1,9 @@
 !
 ! Title: ShadowWhisperer Tracking DNS Filter
 ! Description: 由 ShadowWhisperer BlockLists RAW/Tracking 裸域名清单转换，经 hostlist-compiler 校验压缩，适配 AdGuard for Windows DNS 过滤器编辑器
-! Last modified: 2026-12-16T19:45:16Z
+! Last modified: 2026-12-17T02:00:45Z
 ! Expires: 6 hours
-! Total count: 132638
+! Total count: 132635
 !
 ||000.bar^
 ||01009.wikihoster.de^
@@ -21976,7 +21976,6 @@
 ||board.de^
 ||boavista.ondec.com.br^
 ||bob.budgetthing.nl^
-||bob.dmpxs.com^
 ||bobcat.pronounce.technology^
 ||bobcat.snapshooter.io^
 ||bobcat.wdng-fotograf.de^
@@ -109832,8 +109831,6 @@
 ||starget.beneplace.com^
 ||starget.bestoforlando.com^
 ||starget.bestofvegas.com^
-||starget.dev15plumbenefits.ebgaffiliates.com^
-||starget.dev8plumbenefits.ebgaffiliates.com^
 ||starget.huntington.com^
 ||starget.ladbrokes.be^
 ||starget.latrobe.edu.au^
