@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T02:00:12Z",
+  "generatedAt": "2026-12-17T10:43:51Z",
   "homepage": "https://github.com/karllagerfeld-cn/Ad-Tracking-Filters",
   "sortOrder": "exception → network → cosmetic, then lexicographic",
   "headerComparison": "仅比对规则正文，忽略 ! Last modified / ! Version 等全部注释头字段",
@@ -12,7 +12,7 @@
         {
           "id": "src1-adblockfilters",
           "label": "AdBlock Filter (217heidai)",
-          "inputLines": 106757,
+          "inputLines": 106768,
           "comments": 9,
           "directives": 0,
           "excludedByCondition": 0,
@@ -20,8 +20,8 @@
           "empty": 1,
           "invalid": 10,
           "duplicate": 0,
-          "kept": 106737,
-          "candidates": 106747,
+          "kept": 106748,
+          "candidates": 106758,
           "reasons": [
             {
               "reason": "syntax error",
@@ -36,7 +36,7 @@
         {
           "id": "src2-antiedadguard",
           "label": "anti-AD for AdGuard",
-          "inputLines": 102207,
+          "inputLines": 102204,
           "comments": 8,
           "directives": 0,
           "excludedByCondition": 0,
@@ -44,23 +44,23 @@
           "empty": 1,
           "invalid": 0,
           "duplicate": 0,
-          "kept": 102198,
-          "candidates": 102198,
+          "kept": 102195,
+          "candidates": 102195,
           "reasons": [],
           "unknownFlags": [],
           "includes": 0,
           "unbalancedDirectives": 0
         }
       ],
-      "candidates": 208945,
+      "candidates": 208953,
       "duplicates": 9,
       "invalidRules": 48,
-      "total": 208888,
+      "total": 208896,
       "equation": {
-        "candidates": 208945,
+        "candidates": 208953,
         "duplicates": 9,
         "invalid": 48,
-        "final": 208888,
+        "final": 208896,
         "ok": true
       },
       "invalid": [
@@ -157,7 +157,7 @@
           "rule": "/manifest.mpd$xmlprune=/MPD/Period[contains(@id\\,'ad-')],domain=hulu.com"
         },
         {
-          "line": 89644,
+          "line": 89649,
           "message": "Non-existent modifier: 'urltransform'",
           "rule": "||af.gog.com/game/$urltransform=/^https:\\/\\/af\\.gog\\.com\\/game\\//https:\\/\\/www.gog\\.com\\/game\\//"
         }
@@ -168,7 +168,7 @@
         "warningCount": 1,
         "passes": 1
       },
-      "bytes": 8422936,
+      "bytes": 8430930,
       "changed": true
     },
     "adTracking": {
@@ -178,7 +178,7 @@
       "source": {
         "id": "src3-spyware",
         "label": "AdGuard Spyware filter",
-        "inputLines": 553327,
+        "inputLines": 553334,
         "comments": 3973,
         "directives": 162,
         "excludedByCondition": 124,
@@ -186,8 +186,8 @@
         "empty": 15,
         "invalid": 0,
         "duplicate": 175,
-        "kept": 548597,
-        "candidates": 548772,
+        "kept": 548604,
+        "candidates": 548779,
         "reasons": [],
         "unknownFlags": [
           "ext_ublock",
@@ -198,15 +198,15 @@
         "includes": 0,
         "unbalancedDirectives": 0
       },
-      "candidates": 548772,
+      "candidates": 548779,
       "duplicates": 175,
       "invalidRules": 5,
-      "total": 548592,
+      "total": 548599,
       "equation": {
-        "candidates": 548772,
+        "candidates": 548779,
         "duplicates": 175,
         "invalid": 5,
-        "final": 548592,
+        "final": 548599,
         "ok": true
       },
       "invalid": [],
@@ -234,32 +234,32 @@
       ],
       "falsePositivesAllowed": [
         {
-          "line": 540581,
+          "line": 540586,
           "message": "Non-existent modifier: 'urltransform'",
           "rule": "||www.awin1.com/cread.php?*ued=$urltransform=/^https?:\\/\\/(?:[a-z0-9-]+\\.)*?.*\\.awin1\\.com.*[?&]ued=([^&]*).*/\\$1/|pct"
         },
         {
-          "line": 540582,
+          "line": 540587,
           "message": "Non-existent modifier: 'urltransform'",
           "rule": "||clk.tradedoubler.com/click?*url=$urltransform=pct|/^https?:\\/\\/(?:[a-z0-9-]+\\.)*?.*\\.tradedoubler\\.com.*[?&]url=([^&]*).*/\\$1/|pct"
         },
         {
-          "line": 540583,
+          "line": 540588,
           "message": "Non-existent modifier: 'urltransform'",
           "rule": "||track.effiliation.com/servlet/effi.redir$urltransform=/%3A/:/"
         },
         {
-          "line": 540584,
+          "line": 540589,
           "message": "Non-existent modifier: 'urltransform'",
           "rule": "||track.effiliation.com/servlet/effi.redir$urltransform=/%2F/\\//"
         },
         {
-          "line": 540585,
+          "line": 540590,
           "message": "Non-existent modifier: 'urltransform'",
           "rule": "||track.effiliation.com/servlet/effi.redir$urltransform=/^https?:\\/\\/(?:[a-z0-9-]+\\.)*?track\\.effiliation\\.com.*[?&]url=(.+)$/\\$1/"
         },
         {
-          "line": 540586,
+          "line": 540591,
           "message": "Non-existent modifier: 'urltransform'",
           "rule": "||digidip.net/visit?url=$urltransform=/^https?:\\/\\/(?:[a-z0-9-]+\\.)*?.*\\.digidip\\.net.*url=([^&]*)/\\$1/|pct"
         }
@@ -270,7 +270,7 @@
         "warningCount": 0,
         "passes": 1
       },
-      "bytes": 18403547,
+      "bytes": 18403787,
       "changed": true
     },
     "dnsFilter": {
@@ -281,31 +281,31 @@
         {
           "id": "src4-adblockdns",
           "label": "AdBlock DNS (217heidai)",
-          "ruleLines": 281105
+          "ruleLines": 281309
         },
         {
           "id": "src5-easylist",
           "label": "anti-AD easylist",
-          "ruleLines": 96610
+          "ruleLines": 96607
         }
       ],
-      "compiledRules": 304104,
+      "compiledRules": 304247,
       "rejectedByRefine": 57,
-      "candidates": 377715,
-      "duplicates": 71611,
-      "invalidRules": 2057,
-      "total": 304047,
+      "candidates": 377916,
+      "duplicates": 71670,
+      "invalidRules": 2056,
+      "total": 304190,
       "equation": {
-        "candidates": 377715,
-        "duplicates": 71611,
-        "invalid": 2057,
-        "final": 304047,
+        "candidates": 377916,
+        "duplicates": 71670,
+        "invalid": 2056,
+        "final": 304190,
         "ok": true
       },
       "invalid": [
         {
           "reason": "covered by parent domain rule (Compress)",
-          "count": 1942,
+          "count": 1941,
           "sample": "||kwflvcdn.000dn.com^"
         },
         {
@@ -319,7 +319,7 @@
           "sample": "@@||ad.jp^"
         }
       ],
-      "bytes": 7219722,
+      "bytes": 7222895,
       "changed": true
     },
     "swTracking": {
@@ -362,7 +362,7 @@
         }
       ],
       "bytes": 3243187,
-      "changed": true
+      "changed": false
     },
     "antiAdTrackingDns": {
       "file": "adguard/Anti-AdTracking-Dns.txt",
@@ -372,12 +372,12 @@
         {
           "id": "src4-adblockdns",
           "label": "AdBlock DNS (217heidai)",
-          "ruleLines": 281105
+          "ruleLines": 281309
         },
         {
           "id": "src5-easylist",
           "label": "anti-AD easylist",
-          "ruleLines": 96610
+          "ruleLines": 96607
         },
         {
           "id": "src6-sw-tracking",
@@ -385,23 +385,23 @@
           "ruleLines": 134827
         }
       ],
-      "compiledRules": 358594,
+      "compiledRules": 358740,
       "rejectedByRefine": 57,
-      "candidates": 512542,
-      "duplicates": 141989,
-      "invalidRules": 12016,
-      "total": 358537,
+      "candidates": 512743,
+      "duplicates": 142050,
+      "invalidRules": 12010,
+      "total": 358683,
       "equation": {
-        "candidates": 512542,
-        "duplicates": 141989,
-        "invalid": 12016,
-        "final": 358537,
+        "candidates": 512743,
+        "duplicates": 142050,
+        "invalid": 12010,
+        "final": 358683,
         "ok": true
       },
       "invalid": [
         {
           "reason": "covered by parent domain rule (Compress)",
-          "count": 11901,
+          "count": 11895,
           "sample": "||kwflvcdn.000dn.com^"
         },
         {
@@ -415,7 +415,7 @@
           "sample": "@@||ad.jp^"
         }
       ],
-      "bytes": 8436717,
+      "bytes": 8439999,
       "changed": true
     },
     "antiAdTrackingFilter": {
@@ -425,22 +425,22 @@
       "mergedFrom": [
         {
           "file": "adguard/Anti-AdBlock-Filter.txt",
-          "rules": 208888
+          "rules": 208896
         },
         {
           "file": "adguard/AD-Tracking.txt",
-          "rules": 548592
+          "rules": 548599
         }
       ],
-      "candidates": 757480,
+      "candidates": 757495,
       "duplicates": 28217,
       "invalidRules": 0,
-      "total": 729263,
+      "total": 729278,
       "equation": {
-        "candidates": 757480,
+        "candidates": 757495,
         "duplicates": 28217,
         "invalid": 0,
-        "final": 729263,
+        "final": 729278,
         "ok": true
       },
       "lintDropped": [],
@@ -461,37 +461,37 @@
           "rule": "/manifest.mpd$xmlprune=/MPD/Period[contains(@id\\,'ad-')],domain=hulu.com"
         },
         {
-          "line": 28130,
+          "line": 28131,
           "message": "Non-existent modifier: 'urltransform'",
           "rule": "||af.gog.com/game/$urltransform=/^https:\\/\\/af\\.gog\\.com\\/game\\//https:\\/\\/www.gog\\.com\\/game\\//"
         },
         {
-          "line": 629990,
+          "line": 630000,
           "message": "Non-existent modifier: 'urltransform'",
           "rule": "||clk.tradedoubler.com/click?*url=$urltransform=pct|/^https?:\\/\\/(?:[a-z0-9-]+\\.)*?.*\\.tradedoubler\\.com.*[?&]url=([^&]*).*/\\$1/|pct"
         },
         {
-          "line": 639406,
+          "line": 639416,
           "message": "Non-existent modifier: 'urltransform'",
           "rule": "||digidip.net/visit?url=$urltransform=/^https?:\\/\\/(?:[a-z0-9-]+\\.)*?.*\\.digidip\\.net.*url=([^&]*)/\\$1/|pct"
         },
         {
-          "line": 718389,
+          "line": 718402,
           "message": "Non-existent modifier: 'urltransform'",
           "rule": "||track.effiliation.com/servlet/effi.redir$urltransform=/%2F/\\//"
         },
         {
-          "line": 718390,
+          "line": 718403,
           "message": "Non-existent modifier: 'urltransform'",
           "rule": "||track.effiliation.com/servlet/effi.redir$urltransform=/%3A/:/"
         },
         {
-          "line": 718391,
+          "line": 718404,
           "message": "Non-existent modifier: 'urltransform'",
           "rule": "||track.effiliation.com/servlet/effi.redir$urltransform=/^https?:\\/\\/(?:[a-z0-9-]+\\.)*?track\\.effiliation\\.com.*[?&]url=(.+)$/\\$1/"
         },
         {
-          "line": 726275,
+          "line": 726289,
           "message": "Non-existent modifier: 'urltransform'",
           "rule": "||www.awin1.com/cread.php?*ued=$urltransform=/^https?:\\/\\/(?:[a-z0-9-]+\\.)*?.*\\.awin1\\.com.*[?&]ued=([^&]*).*/\\$1/|pct"
         }
@@ -502,7 +502,7 @@
         "warningCount": 1,
         "passes": 1
       },
-      "bytes": 26126954,
+      "bytes": 26135188,
       "changed": true
     }
   },
@@ -512,40 +512,40 @@
       "url": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockfilters.txt",
       "usedUrl": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockfilters.txt",
       "fromCache": false,
-      "lines": 106757,
-      "bytes": 6168062
+      "lines": 106768,
+      "bytes": 6176141
     },
     "src2": {
       "label": "anti-AD for AdGuard",
       "url": "https://anti-ad.net/adguard.txt",
       "usedUrl": "https://anti-ad.net/adguard.txt",
       "fromCache": false,
-      "lines": 102207,
-      "bytes": 2260122
+      "lines": 102204,
+      "bytes": 2260037
     },
     "src3": {
       "label": "AdGuard Spyware filter",
       "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/refs/heads/master/filters/filter_3_Spyware/filter.txt",
       "usedUrl": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/refs/heads/master/filters/filter_3_Spyware/filter.txt",
       "fromCache": false,
-      "lines": 553327,
-      "bytes": 19189000
+      "lines": 553334,
+      "bytes": 19189247
     },
     "src4": {
       "label": "AdBlock DNS (217heidai)",
       "url": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockdns.txt",
       "usedUrl": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockdns.txt",
       "fromCache": false,
-      "lines": 281116,
-      "bytes": 6768284
+      "lines": 281320,
+      "bytes": 6772843
     },
     "src5": {
       "label": "anti-AD easylist",
       "url": "https://anti-ad.net/easylist.txt",
       "usedUrl": "https://anti-ad.net/easylist.txt",
       "fromCache": false,
-      "lines": 96617,
-      "bytes": 2115856
+      "lines": 96614,
+      "bytes": 2115771
     },
     "src6": {
       "label": "ShadowWhisperer Tracking (raw domain list)",
@@ -559,51 +559,51 @@
   "summary": [
     {
       "name": "Anti-AdBlock-Filter.txt",
-      "candidates": 208945,
+      "candidates": 208953,
       "duplicates": 9,
       "invalidRules": 48,
-      "total": 208888,
-      "bytes": 8422936,
+      "total": 208896,
+      "bytes": 8430930,
       "changed": true,
       "subscriptionUrl": "https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-AdBlock-Filter.txt"
     },
     {
       "name": "Anti-Adblock-Dns.txt",
-      "candidates": 377715,
-      "duplicates": 71611,
-      "invalidRules": 2057,
-      "total": 304047,
-      "bytes": 7219722,
+      "candidates": 377916,
+      "duplicates": 71670,
+      "invalidRules": 2056,
+      "total": 304190,
+      "bytes": 7222895,
       "changed": true,
       "subscriptionUrl": "https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-Adblock-Dns.txt"
     },
     {
       "name": "Anti-AdTracking-Dns.txt",
-      "candidates": 512542,
-      "duplicates": 141989,
-      "invalidRules": 12016,
-      "total": 358537,
-      "bytes": 8436717,
+      "candidates": 512743,
+      "duplicates": 142050,
+      "invalidRules": 12010,
+      "total": 358683,
+      "bytes": 8439999,
       "changed": true,
       "subscriptionUrl": "https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-AdTracking-Dns.txt"
     },
     {
       "name": "Anti-AdTracking-Filter.txt",
-      "candidates": 757480,
+      "candidates": 757495,
       "duplicates": 28217,
       "invalidRules": 0,
-      "total": 729263,
-      "bytes": 26126954,
+      "total": 729278,
+      "bytes": 26135188,
       "changed": true,
       "subscriptionUrl": "https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/Anti-AdTracking-Filter.txt"
     },
     {
       "name": "AD-Tracking.txt",
-      "candidates": 548772,
+      "candidates": 548779,
       "duplicates": 175,
       "invalidRules": 5,
-      "total": 548592,
-      "bytes": 18403547,
+      "total": 548599,
+      "bytes": 18403787,
       "changed": true,
       "subscriptionUrl": "https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/AD-Tracking.txt"
     },
@@ -614,7 +614,7 @@
       "invalidRules": 2192,
       "total": 132635,
       "bytes": 3243187,
-      "changed": true,
+      "changed": false,
       "subscriptionUrl": "https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/adguard/SW-Tracking.txt"
     }
   ]

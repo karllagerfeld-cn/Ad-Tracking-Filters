@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261217.0200
-! Last modified: 2026-12-17T02:00:39Z
+! Version: 20261217.1044
+! Last modified: 2026-12-17T10:44:12Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 548592
+! Total count: 548599
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -3671,6 +3671,7 @@ $domain=nzherald.co.nz,permissions=geolocation=()
 /webtracking.min.js
 /wmxtracker.js
 /wp-content/cache/busting/google-tracking/*
+/wp-content/pa-t.js^
 /wp-content/plugins/advanced-ads-tracking/*
 /wp-content/plugins/affiliate-wp/assets/js/tracking.min.js
 /wp-content/plugins/asmb-tracking/*
@@ -418588,6 +418589,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||api.searchdataapi.com/v1/rum/
 ||api.sec.miui.com^
 ||api.securityleaders.com.br^
+||api.seel.com/gateway/frontend/api/push-event|
 ||api.segment.io^
 ||api.selovac.com.br^
 ||api.sempararcondominio.com.br^
@@ -445123,6 +445125,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||getloomax-ss.getspyfocus.com^
 ||getloomax-ss.zavydeals.com^
 ||getlumiwarm-ss.shopperlo.com^
+||getmatch.ru/api/analytics/
 ||getme.akupanelgigant.nl^
 ||getme.badovo.nl^
 ||getme.glasnu.nl^
@@ -489164,6 +489167,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||remixbistro.com^
 ||remixslot.com^
 ||remnkv.doda.jp^
+||remoterange.com^
 ||remzba.maninstore.co.kr^
 ||renata.bodydanceprogress.com^
 ||renotifier.miniclippt.com/rntracking.js
@@ -490358,6 +490362,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||rtb.voltaxam.com^
 ||rtbanalytics.com^
 ||rtbscale.com^
+||rtbtrackie.com^
 ||rtbuniverse.com^
 ||rtc-logger-va.tiktokv.com^
 ||rtc-logger.bytevcloud.com^
@@ -544261,6 +544266,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||wemqip.misli.com^
 ||wemztu.cuirs-guignard.com^
 ||weneor.europcar.co.nz^
+||wentasunder.com^
 ||wepany.tripbeat.com^
 ||wer.beauty-hall.gr^
 ||wer.beautyhall.gr^
@@ -548070,6 +548076,7 @@ gazetadopovo.com.br##section[class^="pianoRecommender"]
 geinoukame.com##.ninja-recommend-block + br
 geinoukame.com##.ninja-recommend-block + hr
 gendai.media#?#.elementSectionHeadingsWithSuffix:has(+ div[id^="taboola-below-article-thumbnails-gendai_biz-desktop"])
+getmatch.ru#%#//scriptlet('set-local-storage-item', 'ca_landing_anon_id', '$remove$')
 giga.chat#%#//scriptlet('set-local-storage-item', '/DEVICE_ID/', '$remove$')
 gio.com.au#%#//scriptlet('set-constant', 'webAnalytics', 'emptyObj')
 gio.com.au#%#//scriptlet('set-constant', 'webAnalytics.publish', 'noopFunc')
