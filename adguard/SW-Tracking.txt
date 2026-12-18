@@ -1,9 +1,9 @@
 !
 ! Title: ShadowWhisperer Tracking DNS Filter
 ! Description: 由 ShadowWhisperer BlockLists RAW/Tracking 裸域名清单转换，经 hostlist-compiler 校验压缩，适配 AdGuard for Windows DNS 过滤器编辑器
-! Last modified: 2026-12-17T02:00:45Z
+! Last modified: 2026-12-18T20:16:48Z
 ! Expires: 6 hours
-! Total count: 132635
+! Total count: 132638
 !
 ||000.bar^
 ||01009.wikihoster.de^
@@ -90013,6 +90013,7 @@
 ||sev.seevilla.at^
 ||seva.sevasatkar.com^
 ||seven.com^
+||sevenlytics.com^
 ||sever.clodoaldopinho.com.br^
 ||sever.shilpomoy.com^
 ||severspate.jhonizini.com.br^
@@ -125785,6 +125786,7 @@
 ||tracking.psychicoz.com^
 ||tracking.puglia.network^
 ||tracking.pulsehealth.tech^
+||tracking.punt.com^
 ||tracking.puredigitalmarketing.com^
 ||tracking.rabbits.world^
 ||tracking.rainrebel.de^
@@ -131109,6 +131111,7 @@
 ||wowoffers24.com^
 ||wowpromo.pl^
 ||wowpromo24.com^
+||wowtraffic.pl^
 ||wowtrendy.pl^
 ||wowxmedia.com^
 ||wowzi.co^

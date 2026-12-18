@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261218.1015
-! Last modified: 2026-12-18T10:15:02Z
+! Version: 20261218.2016
+! Last modified: 2026-12-18T20:16:40Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 548605
+! Total count: 548609
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -2881,6 +2881,7 @@ $domain=nzherald.co.nz,permissions=geolocation=()
 -config.sensic.net/sui.js
 -datareceiver.aki-game.net^
 -events-collector.spot.im^
+-inapps.appsflyersdk.com^
 -logsdk.kwai-pro.com^
 -pcre-js-gen.herokuapp.com/tracking-event|
 -pia.appsflyersdk.com^
@@ -421384,6 +421385,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||beam.remp.impresa.pt^
 ||beam.remp.nv.ua^
 ||beam.telegram.hr^
+||beamboons.com^
 ||beamvolcano.com^
 ||beancontrol.com^
 ||beandelight.com^
@@ -422189,6 +422191,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||blink.fra-01.braze.eu^
 ||blink.willowmovies.com^
 ||blisscalendar.com^
+||blissfulbackyard.com^
 ||blissfulcrescendo.com^
 ||blissfullagoon.com^
 ||blitz.gg/js/feature-ads-lr/
@@ -426012,6 +426015,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cloudninefresh.com^
 ||clouds.stapepeople.com^
 ||cloudx.io^
+||clovehall.com^
 ||clover.luckycharmgold.com^
 ||cloverkeys.com^
 ||cloverleaf.infor.com^
@@ -453559,6 +453563,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||hera.rottne.com^
 ||herbal.naturegreenbd.com^
 ||heredomain.stape.dev^
+||hermes-api.learnings.ai^
 ||hermes-api.net.mydays.de^
 ||hermes.allo-media.net^
 ||hernandescapi.reformadigital.org^
@@ -461224,7 +461229,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||lkjtdydert.deutsche-seniorenbetreuung.de^
 ||lkkqmp.partners-finances.pt^
 ||lkksdgme.homeratessaver.com^
-||lklfwu-inapps.appsflyersdk.com^
 ||lkluoz.saraceniwines.com^
 ||lklzo.demandflow.ai^
 ||lkmaev.footway.ie^
