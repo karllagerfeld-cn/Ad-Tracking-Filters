@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-17T20:16:49Z",
+  "generatedAt": "2026-12-18T01:13:03Z",
   "output": {
     "file": "Quantumult-X/Anti-AdTracking-QX.list",
     "raw": "https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/Quantumult-X/Anti-AdTracking-QX.list",
-    "total": 360284,
-    "bytes": 14242333,
+    "total": 360365,
+    "bytes": 14245479,
     "changed": true,
     "sortOrder": "type (host → host-suffix → host-keyword → ip-cidr → ip6-cidr → ip-asn → geoip → user-agent), then value"
   },
   "equation": {
-    "candidates": 647760,
+    "candidates": 647841,
     "duplicates": 273771,
     "whitelisted": 5,
     "compressed": 13700,
-    "final": 360284,
+    "final": 360365,
     "ok": true
   },
   "sources": {
@@ -37,10 +37,10 @@
     "src8": {
       "label": "AdBlock QX (217heidai)",
       "url": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockqx.conf",
-      "lines": 281536,
+      "lines": 281617,
       "comments": 9,
       "blank": 1,
-      "parsed": 281419,
+      "parsed": 281500,
       "invalid": 107,
       "invalidReasons": [
         {
@@ -59,7 +59,7 @@
           "sample": "host-suffix,fb_servpub-a.akamaihd.net,reject"
         }
       ],
-      "contribution": 281419
+      "contribution": 281500
     },
     "src9": {
       "label": "ShadowWhisperer Tracking (bare domain list)",
@@ -149,6 +149,6 @@
     "hostSamples": []
   },
   "finalByType": {
-    "host-suffix": 360284
+    "host-suffix": 360365
   }
 }
