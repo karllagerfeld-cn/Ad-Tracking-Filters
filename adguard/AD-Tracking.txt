@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261218.2016
-! Last modified: 2026-12-18T20:16:40Z
+! Version: 20261219.0059
+! Last modified: 2026-12-19T00:59:39Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 548609
+! Total count: 548611
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -412192,6 +412192,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ab.tienda.primemobiliario.com^
 ||ab.vmevent.dk^
 ||ab.vmmad.dk^
+||abbeybricks.com^
 ||abbqns.gowabi.com^
 ||abbserver.globalbookpublishing.com^
 ||abc.3starcosmetics.com^
@@ -444014,6 +444015,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||freshcounter.com^$third-party
 ||freshlyhuman.com^
 ||freshmarketer.com^$third-party
+||freshoutlook.net^
 ||fresnel-events.vimeocdn.com^
 ||fresnel.vimeocdn.com/add/player-test-impression?beacon
 ||freundin.de/_next/data
