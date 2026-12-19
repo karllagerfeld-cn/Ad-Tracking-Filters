@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-19T09:51:42Z",
+  "generatedAt": "2026-12-19T15:21:15Z",
   "output": {
     "file": "Quantumult-X/Anti-AdTracking-QX.list",
     "raw": "https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/Quantumult-X/Anti-AdTracking-QX.list",
-    "total": 360373,
-    "bytes": 14246684,
+    "total": 360761,
+    "bytes": 14261563,
     "changed": true,
     "sortOrder": "type (host → host-suffix → host-keyword → ip-cidr → ip6-cidr → ip-asn → geoip → user-agent), then value"
   },
   "equation": {
-    "candidates": 647749,
-    "duplicates": 273683,
+    "candidates": 648046,
+    "duplicates": 273552,
     "whitelisted": 5,
-    "compressed": 13688,
-    "final": 360373,
+    "compressed": 13728,
+    "final": 360761,
     "ok": true
   },
   "sources": {
@@ -37,10 +37,10 @@
     "src8": {
       "label": "AdBlock QX (217heidai)",
       "url": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockqx.conf",
-      "lines": 281515,
+      "lines": 281812,
       "comments": 9,
       "blank": 1,
-      "parsed": 281400,
+      "parsed": 281697,
       "invalid": 105,
       "invalidReasons": [
         {
@@ -59,7 +59,7 @@
           "sample": "host-suffix,fb_servpub-a.akamaihd.net,reject"
         }
       ],
-      "contribution": 281400
+      "contribution": 281697
     },
     "src9": {
       "label": "ShadowWhisperer Tracking (bare domain list)",
@@ -86,7 +86,7 @@
     "src10": {
       "label": "AdGuard Spyware filter",
       "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/refs/heads/master/filters/filter_3_Spyware/filter.txt",
-      "lines": 553350,
+      "lines": 553353,
       "comments": 3975,
       "directives": 162,
       "directivesSeen": {
@@ -104,7 +104,7 @@
       "dropped": {
         "cosmetic": 873,
         "regex": 758,
-        "pathOrUrl": 5630,
+        "pathOrUrl": 5633,
         "scopedModifiers": 6316,
         "unsupportedSyntax": 406562,
         "invalidDomain": 247,
@@ -133,12 +133,12 @@
     ]
   },
   "dedupe": {
-    "duplicates": 273683
+    "duplicates": 273552
   },
   "compression": {
-    "suffixRemoved": 13688,
+    "suffixRemoved": 13728,
     "hostRemoved": 0,
-    "totalRemoved": 13688,
+    "totalRemoved": 13728,
     "suffixSamples": [
       "appimg.0575bbs.com",
       "pic.0597kk.com",
@@ -149,6 +149,6 @@
     "hostSamples": []
   },
   "finalByType": {
-    "host-suffix": 360373
+    "host-suffix": 360761
   }
 }
