@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261219.1518
-! Last modified: 2026-12-19T15:18:24Z
+! Version: 20261219.1928
+! Last modified: 2026-12-19T19:28:52Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 548616
+! Total count: 548620
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -417409,6 +417409,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ape.pytch.co.uk^
 ||apehg.foxandfallow.com.au^
 ||apelih.rajapack.be^
+||apeorganics.com^
 ||apetite.index.hr^
 ||apetq.swaddelini.com^
 ||apex.elitemeds.com^
@@ -422815,6 +422816,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||browndogmanor.com^
 ||brownies.bobbyseamoss.com^
 ||brownmouse.net^
+||browsecasts.com^
 ||browser-fp.production.linktr.ee^
 ||browser-intake-*-datadoghq.com^
 ||browser-intake-datadoghq.com^
@@ -429939,6 +429941,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||darkartsyoga.com^
 ||darki.sokolovelaw.com^
 ||darklinear.net^
+||darkmeteor.com^
 ||darngavel.com^
 ||darntough.com^$cookie=/^ph_phc_/
 ||darnuid.netflix.com^
@@ -436464,6 +436467,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||detaillog-global-dual.coolccloud.com^
 ||detaillog-global-dual.coolgcloud.com^
 ||detaillog-global-dual.coolhcloud.com^
+||detailmgr.com^
 ||detailroi.com^
 ||details.pella.com^
 ||detect.rayjump.com^

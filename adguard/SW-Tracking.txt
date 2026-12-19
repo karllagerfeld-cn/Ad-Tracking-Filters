@@ -1,9 +1,9 @@
 !
 ! Title: ShadowWhisperer Tracking DNS Filter
 ! Description: 由 ShadowWhisperer BlockLists RAW/Tracking 裸域名清单转换，经 hostlist-compiler 校验压缩，适配 AdGuard for Windows DNS 过滤器编辑器
-! Last modified: 2026-12-18T20:16:48Z
+! Last modified: 2026-12-19T19:29:00Z
 ! Expires: 6 hours
-! Total count: 132638
+! Total count: 132640
 !
 ||000.bar^
 ||01009.wikihoster.de^
@@ -38008,7 +38008,6 @@
 ||financialservices.teranet.ca^
 ||finch.condita.co.uk^
 ||find-ip.net^
-||findfiles.net^
 ||findmydevice-pa.googleapis.com^
 ||findmyip.org^
 ||findologic.com^
@@ -128821,6 +128820,7 @@
 ||vampirebat.tinamrak.com^
 ||vampiresqu.minimanaged.com^
 ||vampn.calpaktravel.com^
+||vandorise.com^
 ||vandra.ai^
 ||vanfireworks.com^
 ||vanillaforums.com^
@@ -131172,8 +131172,10 @@
 ||ws5cujkl.com^
 ||wsainc.com^
 ||wsassets.sincrod.com^
+||wsd5sn5p.com^
 ||wsgeoip.pdf-suite.com^
 ||wsknow.net^
+||wslqob32asi.com^
 ||wss.hrs.de^
 ||wss.media^
 ||wsstm.4gvn.com^

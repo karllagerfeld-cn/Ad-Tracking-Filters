@@ -1,9 +1,9 @@
 !
 ! Title: Anti-AdTracking DNS Filter (Anti-Adblock-Dns + SW-Tracking, merged)
 ! Description: 合并 Anti-Adblock-Dns 与 SW-Tracking 两份 DNS 过滤器，跨源去重并做父域压缩，适配 AdGuard for Windows DNS 过滤器编辑器
-! Last modified: 2026-12-19T15:18:34Z
+! Last modified: 2026-12-19T19:29:08Z
 ! Expires: 6 hours
-! Total count: 359503
+! Total count: 359505
 !
 @@||5471782.fls.doubleclick.net^
 @@||79423.analytics.edgekey.net^
@@ -112176,7 +112176,6 @@
 ||finderlocator.com^
 ||finders-cafe.de^
 ||findfavour.com^
-||findfiles.net^
 ||findglocal.com^
 ||findhaunts.com^
 ||findicons.com^
@@ -337827,6 +337826,7 @@
 ||vanderplanki-plausible.b-cdn.net^
 ||vandexio.com^
 ||vandexio.org^
+||vandorise.com^
 ||vandra.ai^
 ||vandreverdinaden-no.com^
 ||vane3alga.com^
@@ -348227,6 +348227,7 @@
 ||wsbjknoa.com^
 ||wsclick.com^
 ||wsd.guonongllc.com^
+||wsd5sn5p.com^
 ||wsdazglmaboql.store^
 ||wsdpepznqkrzy.space^
 ||wsds.cn^
@@ -348253,6 +348254,7 @@
 ||wslog-global-dual.coolfcloud.com^
 ||wslog-global-dual.coolhcloud.com^
 ||wslog-global-dual.coolzcloud.com^
+||wslqob32asi.com^
 ||wslubggeuxqtj.online^
 ||wslvd3-x8ki-letl-twmt.n7.xano.io^
 ||wsmqulitsdanj.space^

@@ -1,11 +1,11 @@
 !
 ! Title: Anti-AdTracking Filter (Anti-AdBlock-Filter + AD-Tracking, merged)
 ! Description: 合并 Anti-AdBlock-Filter 与 AD-Tracking 两份常规过滤器，跨源去重并再次 lint，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261219.1518
-! Last modified: 2026-12-19T15:18:39Z
+! Version: 20261219.1929
+! Last modified: 2026-12-19T19:29:16Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 726557
+! Total count: 726561
 !
 @@#.banner%20ad.$image,domain=dokuo666.blog98.fc2.com
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
@@ -444544,6 +444544,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||apelih.rajapack.be^
 ||apelikecudbear.com^
 ||apenterprise.io^
+||apeorganics.com^
 ||apepticvolost.click^
 ||aper.zhfosenghtr.com^
 ||aperio.leicabiosystems.com^
@@ -455895,6 +455896,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||browse-privately.net/event/
 ||browsealoud.com/plus/scripts/$script
 ||browsec-promo.s3.eu-central-1.amazonaws.com/*.html$all
+||browsecasts.com^
 ||browsecoherentunrefined.com^
 ||browsekeeper.com^
 ||browsepantartful.com^
@@ -470807,6 +470809,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||darkartsyoga.com^
 ||darki.sokolovelaw.com^
 ||darklinear.net^
+||darkmeteor.com^
 ||darkmfbipedjt.space^
 ||darknessporn.com/prrls/
 ||darkpetalia.com^
@@ -478344,6 +478347,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||detaillog-global-dual.coolccloud.com^
 ||detaillog-global-dual.coolgcloud.com^
 ||detaillog-global-dual.coolhcloud.com^
+||detailmgr.com^
 ||detailroi.com^
 ||details.pella.com^
 ||detailsinspiration-data.com^
