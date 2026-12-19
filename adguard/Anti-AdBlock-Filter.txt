@@ -1,11 +1,11 @@
 !
 ! Title: Anti-AdBlock Filter (217heidai + anti-AD, merged)
 ! Description: 合并 217heidai AdBlock Filter 与 anti-AD for AdGuard，去重并剔除非法规则后适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261219.0059
-! Last modified: 2026-12-19T00:59:26Z
+! Version: 20261219.0948
+! Last modified: 2026-12-19T09:48:54Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 208966
+! Total count: 208970
 !
 @@#.banner%20ad.$image,domain=dokuo666.blog98.fc2.com
 @@$csp=worker-src 'none',domain=uptostream.com
@@ -40598,6 +40598,7 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||cdn.thejournal.ie/media/hpto/$image
 ||cdn.thejournal.ie/media/hpto/*skin*.png
 ||cdn.thelayoff.com/asc.thelayoff.js
+||cdn.thenewsbox.net/m/impression
 ||cdn.throatbulge.com^
 ||cdn.tiesraides.lv/app/viblast/*/lib/vast-client.js
 ||cdn.tiesraides.lv/app/viblast/*/videojs.vast.js
@@ -64693,6 +64694,7 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||hashnest.com^
 ||hashtloftman.com^
 ||hashvault.pro^
+||hashvault.pro^$third-party
 ||hashzone.io^
 ||hasslefree.redwingshoes.com^
 ||hastatesimnel.com^
@@ -80486,6 +80488,7 @@ zive.cz#@%#//scriptlet('ubo-aeld.js', 'beforeunload', '()')
 ||lugsomebibulus.click^
 ||luhbouguarwqh.site^
 ||luhmdpvtncllt.website^
+||luigisbox.tech^$third-party
 ||luimg.baidu.com^
 ||luizmatoso.com.br^
 ||lujaqg.e-blooming.com^
@@ -171244,6 +171247,7 @@ filtercams.com###bannerFC
 filthybritishporn.com##.bnnr
 fimfiction.net##.sponsor-reminder
 final-fantasy.cc#@#.ad_left
+finance.biggo.com##.AdSlot_container__FaFmg
 finance.eastmoney.com###ContentBody > p[style="text-align:center;"]:has(> a[href^="https://acttg.eastmoney.com/pub/"])
 finance.ettoday.net##.all_news_text1
 finance.ifeng.com###box_img
