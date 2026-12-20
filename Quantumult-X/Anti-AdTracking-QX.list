@@ -1,10 +1,10 @@
 #
 # Title: Anti-AdTracking-QX
 # Description: Quantumult X 去广告/追踪拦截清单：合并 anti-AD QX、AdBlock QX (217heidai)、ShadowWhisperer Tracking 与 AdGuard Spyware filter，去重并做父域压缩，策略统一 reject，适用于 [filter_remote]。
-# Last modified: 2026-12-20T15:33:02Z
+# Last modified: 2026-12-20T19:46:45Z
 # Update interval: 6 hours
 # Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-# Total count: 361866
+# Total count: 361870
 #
 host-suffix,0--d.com,reject
 host-suffix,0-0.fr,reject
@@ -55927,6 +55927,7 @@ host-suffix,bignutty.xyz,reject
 host-suffix,bigo.io,reject
 host-suffix,bigosearch.com,reject
 host-suffix,bigotcomet.com,reject
+host-suffix,bigpawdesigns.com,reject
 host-suffix,bigpenisguide.com,reject
 host-suffix,bigpicframing.com,reject
 host-suffix,bigpicture.io,reject
@@ -66834,6 +66835,7 @@ host-suffix,centertrust.xyz,reject
 host-suffix,centesmbarbola.com,reject
 host-suffix,centexlaw.com,reject
 host-suffix,centimetresnappeddock.com,reject
+host-suffix,centinelanalytica.com,reject
 host-suffix,centipede.davimug.com,reject
 host-suffix,centivoia.digital,reject
 host-suffix,centotag.io,reject
@@ -79032,6 +79034,7 @@ host-suffix,crypnovusaitech.com,reject
 host-suffix,crypotential.com,reject
 host-suffix,crypprosoftware.com,reject
 host-suffix,cryptaloot.pro,reject
+host-suffix,cryptcal.com,reject
 host-suffix,cryptdrive.com,reject
 host-suffix,crypticgenius.com,reject
 host-suffix,crypticrallye.com,reject
@@ -97417,6 +97420,7 @@ host-suffix,dragonia-mobile.fr,reject
 host-suffix,dragonia-slots.fr,reject
 host-suffix,dragoniacasino.fr,reject
 host-suffix,dragoniacasinos.fr,reject
+host-suffix,dragonlace.net,reject
 host-suffix,dragontamer.net,reject
 host-suffix,dragontechs.com,reject
 host-suffix,dragonvalehack.how2dll.info,reject

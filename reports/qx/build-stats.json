@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-20T15:32:56Z",
+  "generatedAt": "2026-12-20T19:46:38Z",
   "output": {
     "file": "Quantumult-X/Anti-AdTracking-QX.list",
     "raw": "https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/Quantumult-X/Anti-AdTracking-QX.list",
-    "total": 361866,
-    "bytes": 14302864,
+    "total": 361870,
+    "bytes": 14303008,
     "changed": true,
     "sortOrder": "type (host → host-suffix → host-keyword → ip-cidr → ip6-cidr → ip-asn → geoip → user-agent), then value"
   },
   "equation": {
-    "candidates": 649873,
+    "candidates": 649877,
     "duplicates": 274270,
     "whitelisted": 5,
     "compressed": 13732,
-    "final": 361866,
+    "final": 361870,
     "ok": true
   },
   "sources": {
@@ -86,7 +86,7 @@
     "src10": {
       "label": "AdGuard Spyware filter",
       "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/refs/heads/master/filters/filter_3_Spyware/filter.txt",
-      "lines": 553359,
+      "lines": 553363,
       "comments": 3975,
       "directives": 162,
       "directivesSeen": {
@@ -99,7 +99,7 @@
         "safari_cb_affinity": 2
       },
       "blank": 15,
-      "domains": 128806,
+      "domains": 128810,
       "exceptions": 12,
       "dropped": {
         "cosmetic": 873,
@@ -118,7 +118,7 @@
         "invalidDomain": "||logws*.ati-host.net^",
         "pathOrUrl": "||hentaitoon.tv/api/track"
       },
-      "contribution": 128806
+      "contribution": 128810
     }
   },
   "whitelist": {
@@ -149,6 +149,6 @@
     "hostSamples": []
   },
   "finalByType": {
-    "host-suffix": 361866
+    "host-suffix": 361870
   }
 }
