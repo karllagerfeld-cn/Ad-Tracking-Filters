@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261219.1928
-! Last modified: 2026-12-19T19:28:52Z
+! Version: 20261220.0021
+! Last modified: 2026-12-20T00:21:46Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 548620
+! Total count: 548622
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -421516,6 +421516,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bestboundary.com^
 ||bestbuy.com/bf?$ping
 ||bestbuy.com/~assets/bby/_js/ext/bbydyn/dyn_digital_gvp.js
+||bestcaradvice.com^
 ||bestchoice.citimarinestore.com^
 ||bestclimbers.net^
 ||bestcoffeemachine.net^
@@ -436338,6 +436339,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||delfi.lv^$cookie=dcid
 ||delicatecascade.com^
 ||deliciousducks.com^
+||deliciousrev.com^
 ||delishkitchen.tv/api/access_trackers
 ||deliver.oztam.com.au^
 ||deliver.ptgncdn.com^
