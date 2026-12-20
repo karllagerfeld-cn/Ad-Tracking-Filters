@@ -1,11 +1,11 @@
 !
 ! Title: Anti-AdTracking Filter (Anti-AdBlock-Filter + AD-Tracking, merged)
 ! Description: 合并 Anti-AdBlock-Filter 与 AD-Tracking 两份常规过滤器，跨源去重并再次 lint，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261220.1530
-! Last modified: 2026-12-20T15:30:31Z
+! Version: 20261220.1944
+! Last modified: 2026-12-20T19:44:57Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 730195
+! Total count: 730199
 !
 @@#.banner%20ad.$image,domain=dokuo666.blog98.fc2.com
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
@@ -454284,6 +454284,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bigmobileads.com^
 ||bignutty.xyz^
 ||bignutty.xyz^$third-party
+||bigpawdesigns.com^
 ||bigpicframing.com^
 ||bigpipes.co^
 ||bigpulpit.com^
@@ -461475,6 +461476,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||centerblog.net/a/in
 ||centerblog.net/stats.js
 ||centeredphosphate.com^
+||centinelanalytica.com^
 ||centipede.davimug.com^
 ||centoz.xyz^
 ||central-core-7.com^
@@ -468064,6 +468066,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cryoselarolla.com^
 ||cryp-o.online^$all
 ||cryptaloot.pro^
+||cryptcal.com^
 ||crypticgenius.com^
 ||crypticrallye.com^
 ||crypto-ads.net^
@@ -482501,6 +482504,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dragonflybirch.pro^
 ||dragonflypond.biz^
 ||dragonflyproblemsubway.com^
+||dragonlace.net^
 ||dragontamer.net^
 ||dragonthumbs.com/adcode.js
 ||dragstergibletshaded.com^

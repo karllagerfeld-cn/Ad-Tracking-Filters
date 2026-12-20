@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261220.0021
-! Last modified: 2026-12-20T00:21:46Z
+! Version: 20261220.1944
+! Last modified: 2026-12-20T19:44:36Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 548622
+! Total count: 548626
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -421977,6 +421977,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bigjoy.com.tr/api/analytics/
 ||bigjoy.com.tr/metrics/
 ||bigleapforward.org^
+||bigpawdesigns.com^
 ||bigpicframing.com^
 ||bigsauron.ru^$third-party
 ||bigstats.net^$third-party
@@ -425115,6 +425116,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cenpsn.creatework.jp^
 ||census-app.scorecardresearch.com^
 ||center.io^$third-party
+||centinelanalytica.com^
 ||centipede.davimug.com^
 ||central.onecommerceconsulting.com/analytics/
 ||central.pontebacan.pe^
@@ -428064,6 +428066,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||crykue.muckbootcompany.co.uk^
 ||cryo.socialblade.com^
 ||cryp-o.online^$all
+||cryptcal.com^
 ||crypticgenius.com^
 ||crypto-o.click^$all
 ||cryptonow.algomoneo.com^
@@ -437615,6 +437618,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dragon.strategyandsolidarity.com^
 ||dragonbats.com^
 ||dragonfly.jala-one.com^
+||dragonlace.net^
 ||dragontamer.net^
 ||drainpaste.com^
 ||dramajib.com^
