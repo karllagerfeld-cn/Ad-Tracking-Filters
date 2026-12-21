@@ -1,10 +1,10 @@
 #
 # Title: Anti-AdTracking-QX
 # Description: Quantumult X 去广告/追踪拦截清单：合并 anti-AD QX、AdBlock QX (217heidai)、ShadowWhisperer Tracking 与 AdGuard Spyware filter，去重并做父域压缩，策略统一 reject，适用于 [filter_remote]。
-# Last modified: 2026-12-20T19:46:45Z
+# Last modified: 2026-12-21T00:54:31Z
 # Update interval: 6 hours
 # Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-# Total count: 361870
+# Total count: 362031
 #
 host-suffix,0--d.com,reject
 host-suffix,0-0.fr,reject
@@ -779,6 +779,7 @@ host-suffix,1111bp.com,reject
 host-suffix,1111peruvianbistropinecrest.com,reject
 host-suffix,1113796082.revolutiontea.com,reject
 host-suffix,1117603827.blackroll.com,reject
+host-suffix,111obmen.top,reject
 host-suffix,111ol.com,reject
 host-suffix,1120.com.tw,reject
 host-suffix,1122750613.vitapur.me,reject
@@ -3057,6 +3058,7 @@ host-suffix,329329.com,reject
 host-suffix,32azzino777.net,reject
 host-suffix,32crash.com,reject
 host-suffix,32e1dff65ea4eb3627ed-f1ecc94c86a56d3e42e512fcfd192886.r6.cf1.rackcdn.com,reject
+host-suffix,32i45wr1r4v6qhrhyuxvkm7uz5xfu.cfd,reject
 host-suffix,32nk.com,reject
 host-suffix,32qc.fqw51yym395k97lx13t3xry5xeej9htr61n.cyou,reject
 host-suffix,32red-casino.fr,reject
@@ -3120,7 +3122,6 @@ host-suffix,3456740369.asket.com,reject
 host-suffix,3456trk.com,reject
 host-suffix,345ddz.com,reject
 host-suffix,345hc.com,reject
-host-suffix,346234-google.com,reject
 host-suffix,3471735334.realcheckstubs.com,reject
 host-suffix,3479925164.annaij.com,reject
 host-suffix,348wd7etbann.com,reject
@@ -4782,7 +4783,6 @@ host-suffix,609999.xyz,reject
 host-suffix,60aaf9c6.salamanderprocessing.pages.dev,reject
 host-suffix,60ah.com,reject
 host-suffix,60cxjeiyq.com,reject
-host-suffix,60millions-mag.fr,reject
 host-suffix,60sectech.com,reject
 host-suffix,60sk.ru,reject
 host-suffix,610ci4yu5.com,reject
@@ -5953,7 +5953,6 @@ host-suffix,8csgiuclxz.com,reject
 host-suffix,8d1uavww.xyz,reject
 host-suffix,8d3jrboxxy.com,reject
 host-suffix,8d4b.pandasuite.io,reject
-host-suffix,8d6.xyz,reject
 host-suffix,8df0c9a696.com,reject
 host-suffix,8digits.com,reject
 host-suffix,8dkfarln27.execute-api.us-east-2.amazonaws.com,reject
@@ -10682,6 +10681,7 @@ host-suffix,accordancetimeneedless.com,reject
 host-suffix,accordinglypoet.com,reject
 host-suffix,accordinglysaddleknew.com,reject
 host-suffix,accorinter.casa,reject
+host-suffix,account-g00gle-docsign-views.com,reject
 host-suffix,account-plus.fr,reject
 host-suffix,account-renew.fr,reject
 host-suffix,account-review.com,reject
@@ -11302,7 +11302,6 @@ host-suffix,activityravedisparity.com,reject
 host-suffix,activitystream.com,reject
 host-suffix,activityworry.com,reject
 host-suffix,activos.contacto.promerica.fi.cr,reject
-host-suffix,activshape-officiel.fr,reject
 host-suffix,activtrak.com,reject
 host-suffix,actnow.elimini.com,reject
 host-suffix,actnx.com,reject
@@ -20235,6 +20234,7 @@ host-suffix,agfcapital.digital,reject
 host-suffix,agfcapital.shop,reject
 host-suffix,agfcapitalsoftware.com,reject
 host-suffix,agfdjgyupbu.com,reject
+host-suffix,agfejaexljwga.site,reject
 host-suffix,agfhnmcbghwzp.online,reject
 host-suffix,agfsmfrtaalcj.space,reject
 host-suffix,aggalj.eloem.kr,reject
@@ -21800,6 +21800,7 @@ host-suffix,alchemmauls.com,reject
 host-suffix,alchemy-utl.com,reject
 host-suffix,alchemyaenergy.xyz,reject
 host-suffix,alchemyccinc.com,reject
+host-suffix,alchemyjewels.com,reject
 host-suffix,alchemymarketresearch.com,reject
 host-suffix,alchemymatchesconnections.com,reject
 host-suffix,alcinvestment.net,reject
@@ -23199,6 +23200,7 @@ host-suffix,ambassadorsecretion.com,reject
 host-suffix,ambassadorsilent.com,reject
 host-suffix,ambassyzeed.com,reject
 host-suffix,amber-margaretta-80.tiiny.site,reject
+host-suffix,amberacampbell.shop,reject
 host-suffix,ambercalledmethod.com,reject
 host-suffix,ambercancellingmiscalculate.com,reject
 host-suffix,ambercrow.com,reject
@@ -36641,7 +36643,6 @@ host-suffix,analytics.pixeljobs.cc,reject
 host-suffix,analytics.pixelparasol.com,reject
 host-suffix,analytics.pixelpoetry.dev,reject
 host-suffix,analytics.pixelproof.io,reject
-host-suffix,analytics.pixels.ai,reject
 host-suffix,analytics.pixelsvet.sk,reject
 host-suffix,analytics.pixeltricks.de,reject
 host-suffix,analytics.pixelxp.nl,reject
@@ -43237,6 +43238,7 @@ host-suffix,aovdjowexofgt.space,reject
 host-suffix,aowaat.elfadistrelec.fi,reject
 host-suffix,aowiifgsuhvxf.site,reject
 host-suffix,aowzxgzhijhoo.website,reject
+host-suffix,aoxsrfvveeota.online,reject
 host-suffix,aoxx69.net,reject
 host-suffix,aoyptpffgxcjy.website,reject
 host-suffix,aoyzivvtxwzev.online,reject
@@ -48328,6 +48330,7 @@ host-suffix,ashgrrwt.click,reject
 host-suffix,ashhgo.com,reject
 host-suffix,ashhha.prolonfmd.com,reject
 host-suffix,ashidanalytics.ir,reject
+host-suffix,ashilyrecipes.rest,reject
 host-suffix,ashiping.com,reject
 host-suffix,ashiq.creditrepaircloud.com,reject
 host-suffix,ashiq.fincalcplus.com,reject
@@ -49388,6 +49391,7 @@ host-suffix,ats.timepiecesusa.com,reject
 host-suffix,ats.wearesparro.com,reject
 host-suffix,ats.welfarepellegrini.it,reject
 host-suffix,atscale.com,reject
+host-suffix,atservineor.com,reject
 host-suffix,atsfi.de,reject
 host-suffix,atsg.me,reject
 host-suffix,atsm.propetslab.com,reject
@@ -49735,6 +49739,7 @@ host-suffix,aufef.juneandvie.com,reject
 host-suffix,aufladekarten24.de,reject
 host-suffix,auforau.com,reject
 host-suffix,aufp.io,reject
+host-suffix,augailou.com,reject
 host-suffix,augakwdximgsz.online,reject
 host-suffix,auger.pl,reject
 host-suffix,augjpylkuftku.online,reject
@@ -51968,6 +51973,7 @@ host-suffix,baitenthenaga.com,reject
 host-suffix,baitworm.com,reject
 host-suffix,baiwanchuangyi.com,reject
 host-suffix,baiwb.com,reject
+host-suffix,baiwei9.sbs,reject
 host-suffix,baiwv.com,reject
 host-suffix,baiwvs.bike-angebot.de,reject
 host-suffix,baixing.com,reject
@@ -52615,7 +52621,6 @@ host-suffix,bartekzukiewicz.pl,reject
 host-suffix,bartender.cc,reject
 host-suffix,bartenev.net,reject
 host-suffix,bartererfaxtingling.com,reject
-host-suffix,bartoncustomdesign.com,reject
 host-suffix,barutianalytics.com,reject
 host-suffix,barvicolayeron.com,reject
 host-suffix,barwinunvote.com,reject
@@ -53167,6 +53172,7 @@ host-suffix,bcorona.com,reject
 host-suffix,bcosg.livemomentous.com,reject
 host-suffix,bcovery.com,reject
 host-suffix,bcovkcoiefkdf.online,reject
+host-suffix,bcoxzgmeaivqu.website,reject
 host-suffix,bcp.clientemovil.com,reject
 host-suffix,bcp.futbolfinanciero.com.pe,reject
 host-suffix,bcpce.blenderseyewear.com,reject
@@ -54547,6 +54553,7 @@ host-suffix,bestpush.pconline.com.cn,reject
 host-suffix,bestreamwise.com,reject
 host-suffix,bestrelationsdigital.de,reject
 host-suffix,bestrevenuenetwork.com,reject
+host-suffix,bestsalestore.top,reject
 host-suffix,bestserials.com,reject
 host-suffix,bestshockers.com,reject
 host-suffix,bestshoesboot.com,reject
@@ -55164,6 +55171,7 @@ host-suffix,bgcllt.axa-direct-life.co.jp,reject
 host-suffix,bgconsulting.pl,reject
 host-suffix,bgcounter.com,reject
 host-suffix,bgdk.apotheken-umschau.de,reject
+host-suffix,bgdnxhy.shop,reject
 host-suffix,bgdra.leletny.com,reject
 host-suffix,bgdugbsdvpkcx.space,reject
 host-suffix,bgeneral-personas-web.web.app,reject
@@ -55955,6 +55963,7 @@ host-suffix,bigworldfashion.com,reject
 host-suffix,bigwww.com,reject
 host-suffix,bihogbawtvemq.site,reject
 host-suffix,bihunekus.com,reject
+host-suffix,biikozklqlnpp.online,reject
 host-suffix,bijaomnium.com,reject
 host-suffix,bijawhortle.top,reject
 host-suffix,bijgt.sbs,reject
@@ -56183,6 +56192,7 @@ host-suffix,bint.openapp.link,reject
 host-suffix,bintangnilaitama.click,reject
 host-suffix,bintelanalytics.mw,reject
 host-suffix,binterex-app.pro,reject
+host-suffix,binunodbnear.shop,reject
 host-suffix,binwfyodpaq.in,reject
 host-suffix,binxafdgelqxx.online,reject
 host-suffix,bio-age.ru,reject
@@ -56475,7 +56485,6 @@ host-suffix,biticonsbank.com,reject
 host-suffix,bitics.com,reject
 host-suffix,bitiiy.com,reject
 host-suffix,bitindexai.digital,reject
-host-suffix,bitindexprime.com,reject
 host-suffix,bitiplex.ai,reject
 host-suffix,bitiq-platform.pro,reject
 host-suffix,bitiq.app,reject
@@ -57376,6 +57385,7 @@ host-suffix,blotecardthumb.com,reject
 host-suffix,blousekudo.com,reject
 host-suffix,blowingwind.xyz,reject
 host-suffix,blownshortia.com,reject
+host-suffix,bloxlink.fyi,reject
 host-suffix,bloxplay.com,reject
 host-suffix,bloxreal.com,reject
 host-suffix,bloxstrap.org,reject
@@ -58275,6 +58285,7 @@ host-suffix,bokepindo13.name,reject
 host-suffix,bokepwa.enpunto.com.gt,reject
 host-suffix,bokewin.cn,reject
 host-suffix,bokhez.honestfund.kr,reject
+host-suffix,bokibugilubivo.com,reject
 host-suffix,bokoseosate.com,reject
 host-suffix,boksen.hauswunder.de,reject
 host-suffix,boksy.dir.onet.pl,reject
@@ -58344,6 +58355,7 @@ host-suffix,bollingpatties.com,reject
 host-suffix,bollixpapula.com,reject
 host-suffix,bollocksulfas.com,reject
 host-suffix,bollsflorae.com,reject
+host-suffix,bollyflix7.asia,reject
 host-suffix,bollyflix8.asia,reject
 host-suffix,bollyflix9.asia,reject
 host-suffix,bollyocean.com,reject
@@ -58438,6 +58450,7 @@ host-suffix,bonosbevvy.com,reject
 host-suffix,bonsai-garden.com,reject
 host-suffix,bonsaidahlia.com,reject
 host-suffix,bontech-zh.com,reject
+host-suffix,bontent.powvideo.net,reject
 host-suffix,bontermance-ai.org,reject
 host-suffix,bontermance-be.com,reject
 host-suffix,bontermance.com,reject
@@ -58714,6 +58727,7 @@ host-suffix,borzjournal.ru,reject
 host-suffix,borzoishyp.com,reject
 host-suffix,boscoinvestenza.shop,reject
 host-suffix,bosctrl32.com,reject
+host-suffix,boskhelper.cfd,reject
 host-suffix,boskodating.com,reject
 host-suffix,boslady.net,reject
 host-suffix,bosmafamily.nl,reject
@@ -60251,6 +60265,7 @@ host-suffix,brxdxu.ardennes-etape.nl,reject
 host-suffix,brxqlwrzcpcvx.website,reject
 host-suffix,brxuzgpjnykea.website,reject
 host-suffix,brxzvst.bond,reject
+host-suffix,bryanbrussell.shop,reject
 host-suffix,bryanyippie.com,reject
 host-suffix,brycys.24mx.se,reject
 host-suffix,brydge.fr,reject
@@ -60453,6 +60468,7 @@ host-suffix,btc-veldruno864.com,reject
 host-suffix,btc-veldruno864.pro,reject
 host-suffix,btc-vexilly.digital,reject
 host-suffix,btc21.org,reject
+host-suffix,btc2pay.icu,reject
 host-suffix,btc360.xyz,reject
 host-suffix,btc500luroth.cyou,reject
 host-suffix,btc600lurotix.digital,reject
@@ -60546,6 +60562,7 @@ host-suffix,btmail.di7.org,reject
 host-suffix,btmarketing.it,reject
 host-suffix,btmean.cardosystems.com,reject
 host-suffix,btmessage.com,reject
+host-suffix,btmfmxyaqusyv.site,reject
 host-suffix,btmly.balsamhill.ca,reject
 host-suffix,btn.createsend1.com,reject
 host-suffix,btn.listonic.com,reject
@@ -61695,6 +61712,7 @@ host-suffix,bysfnu.bodeboca.com,reject
 host-suffix,bysgp10.com,reject
 host-suffix,bysgp13.com,reject
 host-suffix,bysgp14.com,reject
+host-suffix,byshudcnefyfp.space,reject
 host-suffix,byside.com,reject
 host-suffix,bysomoa.com,reject
 host-suffix,byspellgappy.click,reject
@@ -64222,6 +64240,7 @@ host-suffix,carefulbasket.com,reject
 host-suffix,carefulcoffee.info,reject
 host-suffix,carefulcoffee.org,reject
 host-suffix,carefuldolls.com,reject
+host-suffix,carefulorchid.com,reject
 host-suffix,carefulpearl.com,reject
 host-suffix,carefultiger.com,reject
 host-suffix,carefulwater.com,reject
@@ -65639,6 +65658,7 @@ host-suffix,ccv.jiumishow.com,reject
 host-suffix,ccv.ybt999.com,reject
 host-suffix,ccvmhtybbbhir.website,reject
 host-suffix,ccvqwf.lonestarwesterndecor.com,reject
+host-suffix,ccvyaeinrfgbo.website,reject
 host-suffix,ccwdc.orveda.com,reject
 host-suffix,ccwqjgycmojrg.site,reject
 host-suffix,ccwtz.mindgrasp.ai,reject
@@ -68040,6 +68060,7 @@ host-suffix,chihiro.nostalgie.fr,reject
 host-suffix,chihuahuadoorstoppond.com,reject
 host-suffix,chikayo-dsp.shinobi.jp,reject
 host-suffix,chikepod.com,reject
+host-suffix,chikraighotoops.com,reject
 host-suffix,chikswhipsnkicks.net.anwalt.de,reject
 host-suffix,child.sec.miui.com,reject
 host-suffix,childbirth44.top,reject
@@ -68238,6 +68259,7 @@ host-suffix,chosendata.com,reject
 host-suffix,chotanito.com,reject
 host-suffix,choto.click,reject
 host-suffix,chotxoso.com,reject
+host-suffix,choulechakar.com,reject
 host-suffix,chovaytienhcm247.com,reject
 host-suffix,chovietnhat.com,reject
 host-suffix,chowingethnize.com,reject
@@ -70293,7 +70315,6 @@ host-suffix,clk.offershields.com,reject
 host-suffix,clk.omgt1.com,reject
 host-suffix,clk.omgt7.com,reject
 host-suffix,clk.onet.pl,reject
-host-suffix,clk.ourdream.ai,reject
 host-suffix,clk.performancearea.com,reject
 host-suffix,clk.press,reject
 host-suffix,clk.rratrack.com,reject
@@ -71866,6 +71887,7 @@ host-suffix,coalitionconcessionbecause.com,reject
 host-suffix,coalkitchen.com,reject
 host-suffix,coalmerchants.com,reject
 host-suffix,coalyelves.com,reject
+host-suffix,coaphumewy.net,reject
 host-suffix,coaqhbgliewbm.space,reject
 host-suffix,coarcteuclase.com,reject
 host-suffix,coarctlaxly.com,reject
@@ -72250,6 +72272,7 @@ host-suffix,coldongjiffies.click,reject
 host-suffix,coldpacific.com,reject
 host-suffix,coldwellbanker.net,reject
 host-suffix,coleastrehabilitation.com,reject
+host-suffix,coleenbbest.shop,reject
 host-suffix,colegioanchieta.org.br,reject
 host-suffix,colemaninsights.com,reject
 host-suffix,colemanmarkets.com,reject
@@ -73371,8 +73394,10 @@ host-suffix,comihon.com,reject
 host-suffix,comilar-efferiff.icu,reject
 host-suffix,comin.co,reject
 host-suffix,comineeis.vu,reject
+host-suffix,comisionfederaldeelectricidad.click,reject
 host-suffix,comitecamaqua.com,reject
 host-suffix,comitiumanalytics.com,reject
+host-suffix,comlindef.cyou,reject
 host-suffix,comlquina.com,reject
 host-suffix,comm.app.autohome.com.cn,reject
 host-suffix,comm.mallesons.com,reject
@@ -76375,7 +76400,6 @@ host-suffix,core.kasino-realz.cz,reject
 host-suffix,core.kasino-spinsy.cz,reject
 host-suffix,core.lamabet-cz.com,reject
 host-suffix,core.oceanspinkasino.cz,reject
-host-suffix,core.ourdream.ai,reject
 host-suffix,core.pmgacademy.com,reject
 host-suffix,core.rapidchargeback.com,reject
 host-suffix,core.receitaprevisivel.com,reject
@@ -77371,7 +77395,6 @@ host-suffix,covid-19cleanexperts.com,reject
 host-suffix,covid-19cleaningdisinfecting.com,reject
 host-suffix,covid-19consultation.com,reject
 host-suffix,covid-19creativity.com,reject
-host-suffix,covid-19kidz.com,reject
 host-suffix,covid-19learning.com,reject
 host-suffix,covid-19proof.com,reject
 host-suffix,covid-19sg.com,reject
@@ -77504,7 +77527,6 @@ host-suffix,covidandyossarian.com,reject
 host-suffix,covidant.com,reject
 host-suffix,covidarms.com,reject
 host-suffix,covidastrazeneca.com,reject
-host-suffix,covidbarriers.com,reject
 host-suffix,covidbeaters.com,reject
 host-suffix,covidbeer.com,reject
 host-suffix,covidbilling.com,reject
@@ -78182,7 +78204,6 @@ host-suffix,crafthenry.com,reject
 host-suffix,craftilypendantwhinny.com,reject
 host-suffix,craftingdata.com,reject
 host-suffix,craftkeys.com,reject
-host-suffix,craftmeadowly.com,reject
 host-suffix,craftpathary.top,reject
 host-suffix,craftsmanplus.com,reject
 host-suffix,crafttutorscrub.com,reject
@@ -78576,6 +78597,7 @@ host-suffix,crescivolta-it.net,reject
 host-suffix,crescivolta-official.net,reject
 host-suffix,cresciwolte.shop,reject
 host-suffix,cresfpho2ntesepapillo3.com,reject
+host-suffix,creshondabevans.shop,reject
 host-suffix,crest-sharemontary.com,reject
 host-suffix,cresta-ahorranza.net,reject
 host-suffix,cresta-ahorranza.pro,reject
@@ -78973,6 +78995,8 @@ host-suffix,cruiserx.net,reject
 host-suffix,cruisespage.com,reject
 host-suffix,cruisetourist.com,reject
 host-suffix,cruisingsmallship.com,reject
+host-suffix,cruitcast.com,reject
+host-suffix,crumbivora.com,reject
 host-suffix,crumblefilchactive.com,reject
 host-suffix,crumbs.robinhood.com,reject
 host-suffix,crumengoldy.com,reject
@@ -79128,6 +79152,7 @@ host-suffix,cryptotyc.care,reject
 host-suffix,cryptounity.net,reject
 host-suffix,cryptovolton-ai.org,reject
 host-suffix,cryptovoorchristenen.nl,reject
+host-suffix,cryptovortex.cfd,reject
 host-suffix,cryptovot.com,reject
 host-suffix,crystal-crossing.com,reject
 host-suffix,crystalapp.miguvideo.com,reject
@@ -80846,7 +80871,6 @@ host-suffix,cyan-ice-675590.framer.app,reject
 host-suffix,cyan92010.com,reject
 host-suffix,cyanidewakanda.com,reject
 host-suffix,cyanskycopiers.com,reject
-host-suffix,cyathijozy.shop,reject
 host-suffix,cyathuselogium.click,reject
 host-suffix,cybba.com,reject
 host-suffix,cybba.solutions,reject
@@ -83963,6 +83987,7 @@ host-suffix,dadzz.cn,reject
 host-suffix,dae19a0c6f.com,reject
 host-suffix,daede.cn,reject
 host-suffix,daeez.vince.com,reject
+host-suffix,daehaegroup.com,reject
 host-suffix,daejyre.com,reject
 host-suffix,daema.charleskeith.eu,reject
 host-suffix,daemonsxenian.com,reject
@@ -84222,6 +84247,7 @@ host-suffix,danhbaibk8.com,reject
 host-suffix,danhdeonline.top,reject
 host-suffix,daniel.bartenderlab.com,reject
 host-suffix,danielaandradecomunicacao.com.br,reject
+host-suffix,danielbbrown.shop,reject
 host-suffix,danielwellington.online,reject
 host-suffix,danilidi.ru,reject
 host-suffix,dankjbdw.xelvin.com,reject
@@ -92553,6 +92579,7 @@ host-suffix,dehua.ixinfan.com,reject
 host-suffix,dehudoz.com,reject
 host-suffix,dehusodm-plaos.com,reject
 host-suffix,dehvgmbchvkcm.online,reject
+host-suffix,deichmaonlinesro.shop,reject
 host-suffix,deichmaroonline.shop,reject
 host-suffix,deicidetwos.com,reject
 host-suffix,deiddv.besled.nl,reject
@@ -93131,6 +93158,7 @@ host-suffix,destefanisas.it,reject
 host-suffix,desteneer.com,reject
 host-suffix,destination.se,reject
 host-suffix,destinationdara.com,reject
+host-suffix,destinyabowser.shop,reject
 host-suffix,destock-apple.fr,reject
 host-suffix,destockoutlet.fr,reject
 host-suffix,destravabariatricaserver.naprati.ca,reject
@@ -94714,7 +94742,6 @@ host-suffix,dinetannery.com,reject
 host-suffix,dinexlurosolution.digital,reject
 host-suffix,dinexura-app.es,reject
 host-suffix,dinexuraia.com,reject
-host-suffix,ding-a-ling-tel.com,reject
 host-suffix,ding.cxzudwk.com,reject
 host-suffix,ding.wix.com,reject
 host-suffix,dingbu.bj.bcebos.com,reject
@@ -96325,6 +96352,7 @@ host-suffix,dochmiiresidue.com,reject
 host-suffix,docinddbqgawl.site,reject
 host-suffix,docitygummata.cfd,reject
 host-suffix,docj27ko03fnu.cloudfront.net,reject
+host-suffix,dockaround.com,reject
 host-suffix,dockdigestion.com,reject
 host-suffix,docker.onofficeom.com,reject
 host-suffix,dockerverse.com,reject
@@ -97472,6 +97500,7 @@ host-suffix,drbccw04ifva6.cloudfront.net,reject
 host-suffix,drbsliemurknv.website,reject
 host-suffix,drbstrack.com,reject
 host-suffix,drbtcjprbqkhj.site,reject
+host-suffix,drbwaqmjzeomt.site,reject
 host-suffix,drcnmb.liveoficial.com.br,reject
 host-suffix,drcoray.com,reject
 host-suffix,drct-match.com,reject
@@ -99157,6 +99186,7 @@ host-suffix,dvagh3p3rk8xj.cloudfront.net,reject
 host-suffix,dvaxut.golfgodsonline.com,reject
 host-suffix,dvb.pandora.xiaomi.com,reject
 host-suffix,dvbee3zterhof.cloudfront.net,reject
+host-suffix,dvblzvhbsdrwr.website,reject
 host-suffix,dvboost.almachryslerjeepdodgeram.com,reject
 host-suffix,dvboost.coylegmc.com,reject
 host-suffix,dvboost.hunterfordmarion.com,reject
@@ -101468,6 +101498,7 @@ host-suffix,ebbyvmrweoimo.space,reject
 host-suffix,ebc1.capifrance.fr,reject
 host-suffix,ebch.com,reject
 host-suffix,ebcontent.mcbankny.com,reject
+host-suffix,ebczllkrcslad.website,reject
 host-suffix,ebd.cda-hd.cc,reject
 host-suffix,ebd.cda-hd.co,reject
 host-suffix,ebdfedoyvojak.online,reject
@@ -104927,6 +104958,7 @@ host-suffix,empower.net,reject
 host-suffix,empowered-benefits-343015.framer.app,reject
 host-suffix,empowerlocal.co,reject
 host-suffix,empr.online,reject
+host-suffix,empresas-activaciones-key.com,reject
 host-suffix,empresasjuridica.kinghost.net,reject
 host-suffix,empresasrubel.cl,reject
 host-suffix,emprutt.online,reject
@@ -106525,6 +106557,7 @@ host-suffix,erstzwd.bond,reject
 host-suffix,erstzwd.sbs,reject
 host-suffix,ert.pengwenli.top,reject
 host-suffix,ert5.rmcsport.tv,reject
+host-suffix,ertgf.shop,reject
 host-suffix,ertko.annieandoak.com,reject
 host-suffix,ertopcu.com,reject
 host-suffix,ertravin-ki.com,reject
@@ -107508,8 +107541,11 @@ host-suffix,eunow4u.com,reject
 host-suffix,eunucniche.casa,reject
 host-suffix,eunucopia.stape.events,reject
 host-suffix,eunzi.beistravel.com,reject
+host-suffix,euolliido.shop,reject
 host-suffix,euomc.pcaskin.com,reject
 host-suffix,euooo.theadventurechallenge.com,reject
+host-suffix,euosaldl.shop,reject
+host-suffix,euosaled.shop,reject
 host-suffix,euotwhsrizcnj.site,reject
 host-suffix,eupha.felixfong227.me,reject
 host-suffix,euphoric-employ.pro,reject
@@ -108827,6 +108863,7 @@ host-suffix,exceltechguru.com,reject
 host-suffix,excelz.com,reject
 host-suffix,excentral-int.com,reject
 host-suffix,excentral.com,reject
+host-suffix,exceptional-sale.shop,reject
 host-suffix,exceptionless.io,reject
 host-suffix,exceptionlog.kugou.com,reject
 host-suffix,exceptions-na2.hubspot.com,reject
@@ -108879,6 +108916,7 @@ host-suffix,exchangead.com,reject
 host-suffix,exchangecash.de,reject
 host-suffix,exchangeclicksonline.com,reject
 host-suffix,exchangedetail.com,reject
+host-suffix,exchangeexpress.top,reject
 host-suffix,exchu.com,reject
 host-suffix,excidekombu.com,reject
 host-suffix,excitableminor.com,reject
@@ -108933,7 +108971,6 @@ host-suffix,execution-360-cicolusp.cxtrvl.com,reject
 host-suffix,execution-ci360.rai.it,reject
 host-suffix,execution-use.ci360.sas.com,reject
 host-suffix,executive.ae,reject
-host-suffix,executivebillard.com,reject
 host-suffix,execvision.io,reject
 host-suffix,exektw.fittijelo.com,reject
 host-suffix,exelate.com,reject
@@ -110183,6 +110220,7 @@ host-suffix,fairvesta.de,reject
 host-suffix,fairway.golfballplanet.com,reject
 host-suffix,fairygaze.com,reject
 host-suffix,fairytaleflame.com,reject
+host-suffix,faithakilkeary.shop,reject
 host-suffix,faithbreakthroughs.org,reject
 host-suffix,faithfulbondimery.com,reject
 host-suffix,faithfuldifficulty.com,reject
@@ -112100,6 +112138,7 @@ host-suffix,fhrl2018.com,reject
 host-suffix,fhrpqp.futfanatics.com.br,reject
 host-suffix,fhscq.arneclo.com,reject
 host-suffix,fhsgntrgjtioc.online,reject
+host-suffix,fhsl.top,reject
 host-suffix,fhslwakwmubsi.space,reject
 host-suffix,fhsmtrnsfnt.com,reject
 host-suffix,fhsy5atr.xyz,reject
@@ -112146,6 +112185,7 @@ host-suffix,fiatayqomjdnp.online,reject
 host-suffix,fiatgrabbed.com,reject
 host-suffix,fiawmk.empik.com,reject
 host-suffix,fiaxirsduhjqs.site,reject
+host-suffix,fibbedintines.com,reject
 host-suffix,fibcipouxvpsr.space,reject
 host-suffix,fibclrdoopiuv.online,reject
 host-suffix,fibendlesslydecoction.com,reject
@@ -113293,6 +113333,7 @@ host-suffix,first1.hega.au,reject
 host-suffix,firstbank.fmservice.com,reject
 host-suffix,firstblackphase.com,reject
 host-suffix,firstbook.top,reject
+host-suffix,firstbtc.sbs,reject
 host-suffix,firstclick.pro,reject
 host-suffix,firstcloudit.com,reject
 host-suffix,firstconsumers.com,reject
@@ -113380,6 +113421,7 @@ host-suffix,fisico1.com,reject
 host-suffix,fisico2.com,reject
 host-suffix,fisico3.com,reject
 host-suffix,fiskaqqjajwqv.website,reject
+host-suffix,fistedbecuiba.com,reject
 host-suffix,fistpoke.com,reject
 host-suffix,fit.bedrijfsfitnessnederland.nl,reject
 host-suffix,fit.fitelastix.nl,reject
@@ -116033,6 +116075,7 @@ host-suffix,frankefahrrad.de,reject
 host-suffix,franken-analytics.makeup.global,reject
 host-suffix,frankequitavorine.com,reject
 host-suffix,frankerreedits.com,reject
+host-suffix,frankiecari.shop,reject
 host-suffix,frankledgoranty.com,reject
 host-suffix,franklin-appliance.net,reject
 host-suffix,franklycommission.com,reject
@@ -117460,6 +117503,7 @@ host-suffix,fvfjod.markselectrical.co.uk,reject
 host-suffix,fvfxpkmo.icu,reject
 host-suffix,fvgmmeirdtuim.website,reject
 host-suffix,fvgnrpuiatgtj.online,reject
+host-suffix,fvgrxersqkeyp.site,reject
 host-suffix,fvgywvnchmqgy.site,reject
 host-suffix,fvhdt.jodilomask.com,reject
 host-suffix,fvibcxczgkhmd.website,reject
@@ -120101,6 +120145,7 @@ host-suffix,georama.com,reject
 host-suffix,geordieapojove.life,reject
 host-suffix,geordieizchak.cyou,reject
 host-suffix,georgefishermail.com,reject
+host-suffix,georgeglivingston.shop,reject
 host-suffix,georgeprah.com,reject
 host-suffix,georgexio.pro,reject
 host-suffix,georgianagarrisontired.com,reject
@@ -125109,6 +125154,7 @@ host-suffix,greenshot.fr,reject
 host-suffix,greenshot.org,reject
 host-suffix,greensy.eu,reject
 host-suffix,greentrafsa.com,reject
+host-suffix,greenvaleenergy.click,reject
 host-suffix,greenwall-monvex-pro-com.pages.dev,reject
 host-suffix,greenwall-monvex-pro.com,reject
 host-suffix,greenwatertechnology.in,reject
@@ -125267,6 +125313,7 @@ host-suffix,gronda.sytes.net,reject
 host-suffix,grondav2.sytes.net,reject
 host-suffix,gronex-zolo.pro,reject
 host-suffix,grookilteepsou.net,reject
+host-suffix,groorsoa.net,reject
 host-suffix,groove.eezyball.com,reject
 host-suffix,groove.jamriff.com,reject
 host-suffix,groovefagoting.shop,reject
@@ -125608,6 +125655,7 @@ host-suffix,gsmlfgysryhhm.online,reject
 host-suffix,gsmonitor.ru,reject
 host-suffix,gsmqez.xcite.com,reject
 host-suffix,gsmrfilvmjimy.site,reject
+host-suffix,gsmssfqhivsvp.website,reject
 host-suffix,gsmtop.net,reject
 host-suffix,gsmverstarker.at,reject
 host-suffix,gsna.lp.arunaurbanismo.com.br,reject
@@ -132663,6 +132711,7 @@ host-suffix,gwmtracking.com,reject
 host-suffix,gwngokhbfqybo.space,reject
 host-suffix,gwosdz-handel.de,reject
 host-suffix,gwoxhe.farmasius.com,reject
+host-suffix,gwqqrqqpupvvm.site,reject
 host-suffix,gwqtum.philips.de,reject
 host-suffix,gwqxtlx.tel.lv,reject
 host-suffix,gwropn.soelu.com,reject
@@ -132964,6 +133013,7 @@ host-suffix,gzqvd.cn,reject
 host-suffix,gzrlncudpybtf.site,reject
 host-suffix,gzsadlmy.cn,reject
 host-suffix,gzsanxiaomingshi.cn,reject
+host-suffix,gzselqjfidfow.site,reject
 host-suffix,gzsy12348.com,reject
 host-suffix,gztianfu.net,reject
 host-suffix,gztongchain.com,reject
@@ -133928,6 +133978,7 @@ host-suffix,hathomeynapoleon.com,reject
 host-suffix,hatitex.vn,reject
 host-suffix,hatmiso.net,reject
 host-suffix,hatoltd.com,reject
+host-suffix,hatrackneutralfrenzy.cyou,reject
 host-suffix,hatredspongetrustworthy.com,reject
 host-suffix,hatressstunk.com,reject
 host-suffix,hatrung.com.vn,reject
@@ -135145,6 +135196,7 @@ host-suffix,hexanesknubby.com,reject
 host-suffix,hexasoft.com.my,reject
 host-suffix,hexcan.com,reject
 host-suffix,hexinx.com,reject
+host-suffix,hexltentyos.com,reject
 host-suffix,hexogram.com,reject
 host-suffix,hexoic.ribsiuds.qpon,reject
 host-suffix,hexometer.com,reject
@@ -135272,6 +135324,7 @@ host-suffix,hfvura.noriel.ro,reject
 host-suffix,hfwsqihrrqhpf.online,reject
 host-suffix,hfykmfd1.com,reject
 host-suffix,hfyunaiqwrobn.site,reject
+host-suffix,hfzqa.vip,reject
 host-suffix,hfzwseqpoxzvi.online,reject
 host-suffix,hg-bikes.de,reject
 host-suffix,hg-bn.com,reject
@@ -135282,6 +135335,7 @@ host-suffix,hg-sg.ekatox.com,reject
 host-suffix,hg-us.ekatox.com,reject
 host-suffix,hg.holzgestein.com,reject
 host-suffix,hg0t6hnm.com,reject
+host-suffix,hg12u80o.top,reject
 host-suffix,hg237nbher.com,reject
 host-suffix,hg3.n5ilur6lljrufzbjgxvwhjrqgtc.cyou,reject
 host-suffix,hg417.bet,reject
@@ -135432,6 +135486,7 @@ host-suffix,hhqiglbfabbdf.space,reject
 host-suffix,hhqlb.shopmixology.com,reject
 host-suffix,hhr24qzehs.com,reject
 host-suffix,hhrbryqfizuzv.site,reject
+host-suffix,hhroyznxehzfjmv7p19e4ljl4.cfd,reject
 host-suffix,hhrpqxcdyauxs.online,reject
 host-suffix,hhrua.tomboyx.com,reject
 host-suffix,hhs1-sz7q4.com,reject
@@ -138979,6 +139034,7 @@ host-suffix,hytzp.cn,reject
 host-suffix,hyuj.gmxyorg.cn,reject
 host-suffix,hyunke.com,reject
 host-suffix,hyunolgvmtuoo.site,reject
+host-suffix,hyuugnjh.shop,reject
 host-suffix,hyv8k1bh86.com,reject
 host-suffix,hyv9me7oi765pxzuhy6.cyou,reject
 host-suffix,hyvelonai.com,reject
@@ -140457,6 +140513,7 @@ host-suffix,ifi-trk.informa.com,reject
 host-suffix,ifigent.com,reject
 host-suffix,ifilmovi.com,reject
 host-suffix,ifilmyonline.com.pl,reject
+host-suffix,ifjozxkophwco.website,reject
 host-suffix,ifknfqcfksyrb.space,reject
 host-suffix,ifkzro.llbean.co.jp,reject
 host-suffix,iflirts.com,reject
@@ -140492,6 +140549,7 @@ host-suffix,iframepay.com,reject
 host-suffix,iframes.pornprosnetwork.com,reject
 host-suffix,iframes.prettyincash.com,reject
 host-suffix,iframes.us,reject
+host-suffix,ifrbfvevvkumw.site,reject
 host-suffix,ifreecards.com,reject
 host-suffix,ifren.sevlaser.com,reject
 host-suffix,ifrus-eu.coloros.com,reject
@@ -142530,6 +142588,7 @@ host-suffix,imspixel.com,reject
 host-suffix,imt-ales.fr,reject
 host-suffix,imtarts.com,reject
 host-suffix,imtcnuqvkgarg.space,reject
+host-suffix,imtlqjkizkswx.site,reject
 host-suffix,imtmp.net,reject
 host-suffix,imtolken.biz,reject
 host-suffix,imtrace.org,reject
@@ -146001,6 +146060,7 @@ host-suffix,investissementssecuris.pro,reject
 host-suffix,investitsionnyy-kviz.com,reject
 host-suffix,investix.vu,reject
 host-suffix,investklar.digital,reject
+host-suffix,investme.click,reject
 host-suffix,investment-platform.click,reject
 host-suffix,investment-plattform.click,reject
 host-suffix,investment-program.com,reject
@@ -146029,6 +146089,7 @@ host-suffix,invexalia-gpt.net,reject
 host-suffix,invexgpt-shop.pages.dev,reject
 host-suffix,invexgpt-v9-engine.com,reject
 host-suffix,invexiuminvest.pro,reject
+host-suffix,invhckqnhdbci.online,reject
 host-suffix,invibes.com,reject
 host-suffix,invincibleacid.com,reject
 host-suffix,invisible-insights.com,reject
@@ -147567,6 +147628,7 @@ host-suffix,iupgjparbbtae.site,reject
 host-suffix,iupload4you.com,reject
 host-suffix,iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com,reject
 host-suffix,iuqerfsodp9ifjaposdfjhgosurijfaewrwergwff.com,reject
+host-suffix,iuqfxpoidtnui.online,reject
 host-suffix,iuqipsmm.laser4.de,reject
 host-suffix,iuqjd.alphapaw.com,reject
 host-suffix,iuqkrgvwqkoob.website,reject
@@ -147877,7 +147939,6 @@ host-suffix,iyexlhpephrif.site,reject
 host-suffix,iyfbodn.com,reject
 host-suffix,iyfipun.com,reject
 host-suffix,iyfmdh.com,reject
-host-suffix,iyfmj.com,reject
 host-suffix,iyfnjs.com,reject
 host-suffix,iyfnshm.com,reject
 host-suffix,iyfnzgb.com,reject
@@ -148277,6 +148338,7 @@ host-suffix,jaimi.oceandrip.au,reject
 host-suffix,jainstudy.org,reject
 host-suffix,jaiporukodaisa.com,reject
 host-suffix,jaipurescortsgirls.com,reject
+host-suffix,jaiuymeschri.shop,reject
 host-suffix,jajeweve.top,reject
 host-suffix,jajja.com,reject
 host-suffix,jajsigbzrpntp.website,reject
@@ -148909,6 +148971,7 @@ host-suffix,jeevanpunetha.com,reject
 host-suffix,jeeverett.net.mydays.de,reject
 host-suffix,jefbhujbrbfsq.site,reject
 host-suffix,jeff-trexler.com,reject
+host-suffix,jefferyacritchlow.shop,reject
 host-suffix,jefff.usalab.com,reject
 host-suffix,jeffor.com,reject
 host-suffix,jeffreysachs.center,reject
@@ -149152,6 +149215,7 @@ host-suffix,jfgvom.maatila.co.kr,reject
 host-suffix,jfhqxjmxuwtzd.online,reject
 host-suffix,jfiklgnbjnapo.site,reject
 host-suffix,jfilter.popxml.com,reject
+host-suffix,jfiorqwpim.de,reject
 host-suffix,jfjip.onceuponafarmorganics.com,reject
 host-suffix,jfjjkyifclsve.site,reject
 host-suffix,jfjle4g5l.com,reject
@@ -149428,6 +149492,7 @@ host-suffix,jieiiqsvalqto.site,reject
 host-suffix,jiejg.ifeng.com,reject
 host-suffix,jieku.com,reject
 host-suffix,jielou.net,reject
+host-suffix,jieqgtonpnxgvx.com,reject
 host-suffix,jieshengsz.com,reject
 host-suffix,jiesnybbvihbm.space,reject
 host-suffix,jiezoiq.cn,reject
@@ -150109,6 +150174,7 @@ host-suffix,johfzlcuzlzve.site,reject
 host-suffix,john.digitalbadi.com,reject
 host-suffix,john.johnmarzulloteam.com,reject
 host-suffix,johnbearross.com,reject
+host-suffix,johnbwallace.shop,reject
 host-suffix,johncalla.com,reject
 host-suffix,johnjavins.com,reject
 host-suffix,johnreinesch.com,reject
@@ -150327,6 +150393,7 @@ host-suffix,joshforjudge.com,reject
 host-suffix,joshi.org,reject
 host-suffix,joshpaintings.com,reject
 host-suffix,joshsee.com,reject
+host-suffix,joshuaagriffiths.shop,reject
 host-suffix,joshuaspoon.com,reject
 host-suffix,josip-stadler.org,reject
 host-suffix,josipr.com,reject
@@ -150345,6 +150412,7 @@ host-suffix,jothothsi.com,reject
 host-suffix,jothupdftjxhv.site,reject
 host-suffix,jotoxs.osnabruecker-jobanzeiger.de,reject
 host-suffix,jotterads.com,reject
+host-suffix,jottingfayence.rest,reject
 host-suffix,joturl.com,reject
 host-suffix,joudauhee.com,reject
 host-suffix,jouermafiacasino.fr,reject
@@ -150511,6 +150579,7 @@ host-suffix,jplspr.jackpot.com,reject
 host-suffix,jpluzr.autoc-one.jp,reject
 host-suffix,jpmfsuoxmftku.site,reject
 host-suffix,jpmnhg.everlane.com,reject
+host-suffix,jpmnuqjsvxaeu.online,reject
 host-suffix,jpmtaqtu.com,reject
 host-suffix,jpnebfqxdaatz.site,reject
 host-suffix,jpnhxthuxiplo.site,reject
@@ -151065,7 +151134,6 @@ host-suffix,jsrdn.com,reject
 host-suffix,jss.haoxyx.com,reject
 host-suffix,jss.ofit.com.ua,reject
 host-suffix,jssckcpqylmzc.site,reject
-host-suffix,jssdk.bokibugilubivo.com,reject
 host-suffix,jssdk.ciwylywyvycazo.com,reject
 host-suffix,jssdk.gukimibapasifu.com,reject
 host-suffix,jssdk.gydimymecolydy.com,reject
@@ -151794,6 +151862,7 @@ host-suffix,jydfwu.gastrodomus.it,reject
 host-suffix,jyekwgudnajsai.com,reject
 host-suffix,jyfadwv.com,reject
 host-suffix,jyfght.cn,reject
+host-suffix,jyfokynyguhama.com,reject
 host-suffix,jyfyrcnskjjhy.space,reject
 host-suffix,jygdb.com,reject
 host-suffix,jygfle.milaowen.com,reject
@@ -152047,6 +152116,7 @@ host-suffix,k15eyex4iy6rulx3.cyou,reject
 host-suffix,k16e9b.com,reject
 host-suffix,k16qbmbpj5luxo54we.cyou,reject
 host-suffix,k1capital.net.au,reject
+host-suffix,k1eei389elkn5vjhm8ln.rest,reject
 host-suffix,k1nd-talk.com,reject
 host-suffix,k1nm7c66rh4fgh.cfd,reject
 host-suffix,k1sxmz.one,reject
@@ -152721,6 +152791,7 @@ host-suffix,kbqgv.ruffwear.co.uk,reject
 host-suffix,kbqtbd.littlehipstar.com,reject
 host-suffix,kbr23k89xz.com,reject
 host-suffix,kbrdynuogwuxm.site,reject
+host-suffix,kbrlanhakespy.site,reject
 host-suffix,kbrukfxoyumpf.online,reject
 host-suffix,kbset.henneverpackung.de,reject
 host-suffix,kbskitchen1.screenconnect.com,reject
@@ -153735,6 +153806,7 @@ host-suffix,kiluckdombeya.click,reject
 host-suffix,kim.lfhnkp.com,reject
 host-suffix,kimbcmprbzjed.online,reject
 host-suffix,kimberlite.io,reject
+host-suffix,kimberlymend.shop,reject
 host-suffix,kimbocrottle.com,reject
 host-suffix,kimbopolska.pl,reject
 host-suffix,kimevfuhzquno.website,reject
@@ -154871,7 +154943,6 @@ host-suffix,koekje.smaakverkenners.nl,reject
 host-suffix,koekje.theport.nl,reject
 host-suffix,koekje.valenciadeventer.nl,reject
 host-suffix,koenig.gusskoenig.de,reject
-host-suffix,koenighaus-infrarot.de,reject
 host-suffix,koeqs.sliquid.com,reject
 host-suffix,koeyo.com,reject
 host-suffix,kofeprlolftwb.online,reject
@@ -158710,6 +158781,7 @@ host-suffix,letgt.foriawellness.com,reject
 host-suffix,lethalwhosis.com,reject
 host-suffix,lethargyplatingsatin.com,reject
 host-suffix,lethe.co,reject
+host-suffix,leticiarodri.shop,reject
 host-suffix,letitbit-porno.com,reject
 host-suffix,letitnews.com,reject
 host-suffix,letitredir.com,reject
@@ -170884,6 +170956,7 @@ host-suffix,lornextrade.click,reject
 host-suffix,loroschico.cfd,reject
 host-suffix,loroveltopiramira.digital,reject
 host-suffix,lorrascalt.casa,reject
+host-suffix,lorrygirted.com,reject
 host-suffix,lorryurban.com,reject
 host-suffix,lorventorassium.digital,reject
 host-suffix,lorviatero.click,reject
@@ -170977,6 +171050,7 @@ host-suffix,louis-360.com,reject
 host-suffix,louisaprocedureegoism.com,reject
 host-suffix,louiseselung.com,reject
 host-suffix,louloubet-casino.fr,reject
+host-suffix,loulouly.net,reject
 host-suffix,loumax.resamatic.fr,reject
 host-suffix,loungebots.com,reject
 host-suffix,loungedcabrie.com,reject
@@ -171558,6 +171632,7 @@ host-suffix,lqtrk.com,reject
 host-suffix,lqtxaxvnpa.com,reject
 host-suffix,lqucsvdkjzioq.site,reject
 host-suffix,lqudxquypbsvl.online,reject
+host-suffix,lqukunpcegkfy.website,reject
 host-suffix,lqvdz.torani.com,reject
 host-suffix,lqvfkk.sosyopix.com,reject
 host-suffix,lqvwbekhsnpfb.space,reject
@@ -171765,7 +171840,6 @@ host-suffix,ltam2.secureforms.mcafee.com,reject
 host-suffix,ltarebldw.com,reject
 host-suffix,ltassrv.com.s3.amazonaws.com,reject
 host-suffix,ltbbjzwmdavdny.com,reject
-host-suffix,ltbgirights.xyz,reject
 host-suffix,ltbhrzlkgbscn.website,reject
 host-suffix,ltbockl9zivumiikjm3nq4r7geuqcvk.cfd,reject
 host-suffix,ltbvd.xsuit.com,reject
@@ -172355,6 +172429,7 @@ host-suffix,lunubetsfr.fr,reject
 host-suffix,lunviryoxan-shop.pages.dev,reject
 host-suffix,lunygdgezgtnh.site,reject
 host-suffix,luoakoasm.com,reject
+host-suffix,luodahb.com,reject
 host-suffix,luodiye01.cn,reject
 host-suffix,luolitang.com,reject
 host-suffix,luomanzhubao.cn,reject
@@ -172574,6 +172649,7 @@ host-suffix,lvrc.jp,reject
 host-suffix,lvsats.gardner-white.com,reject
 host-suffix,lvscpsmrt.com,reject
 host-suffix,lvspsn-test-sb1.net.mydays.de,reject
+host-suffix,lvsqckalshorv.space,reject
 host-suffix,lvsyaa.souqstore.com.br,reject
 host-suffix,lvtezhupqcvtq.site,reject
 host-suffix,lvturbo.com,reject
@@ -194370,6 +194446,7 @@ host-suffix,mfifgbwxafrbq.site,reject
 host-suffix,mfilterit.net,reject
 host-suffix,mfiomoaa.com,reject
 host-suffix,mfiyumsqrojut.site,reject
+host-suffix,mfjdkpezhsft.com,reject
 host-suffix,mfjhkyeptwiop.site,reject
 host-suffix,mfjoxsbmnxssq.online,reject
 host-suffix,mfkn.71mxc6.cn,reject
@@ -194648,6 +194725,7 @@ host-suffix,mi1pbnrk8d.com,reject
 host-suffix,mi2zs39i1.com,reject
 host-suffix,mi76ers.nba.com,reject
 host-suffix,mi82ltk3veb7.com,reject
+host-suffix,miaadelvecchio.shop,reject
 host-suffix,miadates.com,reject
 host-suffix,mialbj6.com,reject
 host-suffix,miam4.cn,reject
@@ -194683,6 +194761,7 @@ host-suffix,michaelrichan.com,reject
 host-suffix,michelebunch.com,reject
 host-suffix,michelegianetti.com,reject
 host-suffix,michelkosalan.com,reject
+host-suffix,michellemcde.shop,reject
 host-suffix,michiganfirstcreditunion.fmservice.com,reject
 host-suffix,michiganrobotflower.com,reject
 host-suffix,michingdopster.cyou,reject
@@ -200884,6 +200963,7 @@ host-suffix,mockingfish.com,reject
 host-suffix,mocnamienownica.com,reject
 host-suffix,mocnofondrecht.com,reject
 host-suffix,mocnykrok.top,reject
+host-suffix,mocoanbohoraperoral.cyou,reject
 host-suffix,mocoinsight.com,reject
 host-suffix,mocqmhwjcouzb.space,reject
 host-suffix,mod.leftnewsex.com,reject
@@ -201523,6 +201603,7 @@ host-suffix,mookie1.com,reject
 host-suffix,moolahmedia.com,reject
 host-suffix,moolveericed.com,reject
 host-suffix,moomenog.com,reject
+host-suffix,moomooi.top,reject
 host-suffix,moon-bet.fr,reject
 host-suffix,moon.addonforge.com,reject
 host-suffix,moon.ibytecdn.cn,reject
@@ -202033,6 +202114,7 @@ host-suffix,mparivahan-nxtgen10.org,reject
 host-suffix,mparivahanchallan0001.duckdns.org,reject
 host-suffix,mparivahangovt.org,reject
 host-suffix,mparivahannextgenm.org,reject
+host-suffix,mparivahannxtgen-mm.net,reject
 host-suffix,mparivahannxtgen.org,reject
 host-suffix,mparticle.com,reject
 host-suffix,mparticle.map.fastly.net,reject
@@ -202066,6 +202148,7 @@ host-suffix,mpc2-prod-26-is5qnl632q-uc.a.run.app,reject
 host-suffix,mpc2-prod-27-is5qnl632q-uk.a.run.app,reject
 host-suffix,mpc2-prod-28-is5qnl632q-ue.a.run.app,reject
 host-suffix,mpc2-prod-29-is5qnl632q-uc.a.run.app,reject
+host-suffix,mpcmierkjgpis.online,reject
 host-suffix,mpcsbtbipqzfa.space,reject
 host-suffix,mpctech.com,reject
 host-suffix,mpctrak.com,reject
@@ -202283,6 +202366,7 @@ host-suffix,mrbasic.com,reject
 host-suffix,mrbikes.de,reject
 host-suffix,mrbonus.com,reject
 host-suffix,mrc.romeo.com,reject
+host-suffix,mrcdoisjdgmjk.site,reject
 host-suffix,mrcru.abbottlyon.com,reject
 host-suffix,mrcuqjfaneqvv.space,reject
 host-suffix,mrdaoa.tonerpartner.cz,reject
@@ -206233,6 +206317,7 @@ host-suffix,net-integration.net,reject
 host-suffix,net-metrics.wildlifestudios.com,reject
 host-suffix,net-radar.com,reject
 host-suffix,net-rowdex.com,reject
+host-suffix,net-teaser.com,reject
 host-suffix,net-tribe.jp,reject
 host-suffix,net.24-ads.com,reject
 host-suffix,net.asambeauty.com,reject
@@ -206503,7 +206588,6 @@ host-suffix,neuraledge-ai.org,reject
 host-suffix,neuralforgesoftware-shop.pages.dev,reject
 host-suffix,neuralink-ai.live,reject
 host-suffix,neuralstockspayout.click,reject
-host-suffix,neuralsyntax.blog,reject
 host-suffix,neuratradeai.digital,reject
 host-suffix,neuravela.es,reject
 host-suffix,neuravela.org,reject
@@ -208301,6 +208385,7 @@ host-suffix,nmjtuifpbwtsi.site,reject
 host-suffix,nmkehi.msccrociere.it,reject
 host-suffix,nmkli.com,reject
 host-suffix,nmkoy.cyou,reject
+host-suffix,nmlastcallonlineus.com,reject
 host-suffix,nmlcg.signsonthecheap.com,reject
 host-suffix,nmliza.pakuten.pl,reject
 host-suffix,nmlsdfybzuqta.space,reject
@@ -209300,6 +209385,7 @@ host-suffix,nqacsh.men24.dk,reject
 host-suffix,nqacsh.odense24.dk,reject
 host-suffix,nqacsh.vejle24.dk,reject
 host-suffix,nqacsh.viborg24.dk,reject
+host-suffix,nqafceojyguew.website,reject
 host-suffix,nqanzwfrenvjw.online,reject
 host-suffix,nqcbgz.cocopanda.se,reject
 host-suffix,nqcrm.peacocks.co.uk,reject
@@ -210123,6 +210209,7 @@ host-suffix,nwbpsg.amso.pl,reject
 host-suffix,nwcqt.bellabubear.com,reject
 host-suffix,nwcrzarmm.com,reject
 host-suffix,nwdjmbqeebpzn.site,reject
+host-suffix,nwdknqxufibrh.site,reject
 host-suffix,nwdsgvmnaklvf.site,reject
 host-suffix,nwejs.alcryp.com,reject
 host-suffix,nwejs.myzcoffice.com,reject
@@ -210728,6 +210815,7 @@ host-suffix,oapxpwezfcdla.site,reject
 host-suffix,oar.smu.edu.sg,reject
 host-suffix,oar2dddpk2.sydensferiehuse.dk,reject
 host-suffix,oardilin.com,reject
+host-suffix,oarlopdirndls.click,reject
 host-suffix,oas.benchmark.fr,reject
 host-suffix,oas.dn.se,reject
 host-suffix,oas.repubblica.it,reject
@@ -210882,6 +210970,7 @@ host-suffix,objsoftware.com,reject
 host-suffix,objxnsqjqcdsf.online,reject
 host-suffix,obkom.net.ua,reject
 host-suffix,oblaklhawlce.in,reject
+host-suffix,oblatastabdrawly.cyou,reject
 host-suffix,oblbafahuvebz.online,reject
 host-suffix,obligationdemolishleap.com,reject
 host-suffix,obligationdrummersculpture.com,reject
@@ -210897,6 +210986,7 @@ host-suffix,obljulpi.in,reject
 host-suffix,oblong-punch.com,reject
 host-suffix,oblong-recover.pro,reject
 host-suffix,obm.onlineburmesemarket.com,reject
+host-suffix,obmenmoney.icu,reject
 host-suffix,obnqf.trollcoclothing.com,reject
 host-suffix,obnqleyl.aadieghito.com,reject
 host-suffix,obnrap.neimanmarcus.com,reject
@@ -211660,6 +211750,7 @@ host-suffix,offie-wps.com.cn,reject
 host-suffix,offline-adv.oray.com,reject
 host-suffix,offline.toc.shopeemobile.com,reject
 host-suffix,offlinehbpl.hbpl.co.uk,reject
+host-suffix,offmantiner.com,reject
 host-suffix,offpytbxvzqhq.site,reject
 host-suffix,offsetorthodoxsilk.com,reject
 host-suffix,offshoreassets.com,reject
@@ -211992,6 +212083,7 @@ host-suffix,oikckw.scarosso.com,reject
 host-suffix,oikwky.wa-jp.com,reject
 host-suffix,oil.axelspringer.com,reject
 host-suffix,oilandgas.opentext.com,reject
+host-suffix,oilcvdkizprfv.online,reject
 host-suffix,oililyjennet.click,reject
 host-suffix,oillessration.com,reject
 host-suffix,oilprofitengine.digital,reject
@@ -215454,7 +215546,9 @@ host-suffix,ouraidream.com,reject
 host-suffix,ouraltis.de,reject
 host-suffix,ouraxgpmmjzvb.website,reject
 host-suffix,ourblogthing.com,reject
+host-suffix,ourc62.com,reject
 host-suffix,ourdnpptyeedn.website,reject
+host-suffix,ourdream.ai,reject
 host-suffix,ourdreamersai.com,reject
 host-suffix,ourdreamersai1.com,reject
 host-suffix,ourdreamersai10.com,reject
@@ -215934,6 +216028,7 @@ host-suffix,oxford-biochron.com,reject
 host-suffix,oxfordnewstoday.com,reject
 host-suffix,oxfudbdouvcfl.online,reject
 host-suffix,oxgfheakkam.in,reject
+host-suffix,oxglffodehfoh.online,reject
 host-suffix,oxglmhurhbrbl.online,reject
 host-suffix,oxgyjm.livinterior.com.br,reject
 host-suffix,oxi23.cn,reject
@@ -217455,6 +217550,7 @@ host-suffix,pappagallu.onefootball.com,reject
 host-suffix,papperlapapp-seminare.de,reject
 host-suffix,paps.binary-person.dev,reject
 host-suffix,papsy.net,reject
+host-suffix,papulaeapamapwr.cyou,reject
 host-suffix,papxhwugruatm.space,reject
 host-suffix,papy-logs.ceit.be,reject
 host-suffix,papyal.s3rv.me,reject
@@ -218541,6 +218637,7 @@ host-suffix,patuv.aroma360.no,reject
 host-suffix,patwyavweuxzx.space,reject
 host-suffix,patxtuurvbivm.space,reject
 host-suffix,paul62.net.mydays.de,reject
+host-suffix,paulakpeters.shop,reject
 host-suffix,paularavanelli.com.br,reject
 host-suffix,paulastroid.com,reject
 host-suffix,paulds-umami.netlify.app,reject
@@ -219262,6 +219359,7 @@ host-suffix,pedagojiokulu.com,reject
 host-suffix,pedaldudes.com,reject
 host-suffix,pedalfreunde.de,reject
 host-suffix,pedanteropish.cfd,reject
+host-suffix,pedeehopestrops.cyou,reject
 host-suffix,pedestrian.jp,reject
 host-suffix,pedf.cuni.futurebooks.cz,reject
 host-suffix,pediatrist53.com,reject
@@ -220498,6 +220596,7 @@ host-suffix,photosubscribe.com,reject
 host-suffix,photovault.pics,reject
 host-suffix,photovault.store,reject
 host-suffix,photozoomchina.com,reject
+host-suffix,phoultelsi.net,reject
 host-suffix,phow238wzh.com,reject
 host-suffix,php.djfindr.com,reject
 host-suffix,php.panasiaticsolutions.com,reject
@@ -226317,6 +226416,7 @@ host-suffix,pixelriverforge.com,reject
 host-suffix,pixels-1.ingbank.com.tr,reject
 host-suffix,pixels-cache.icelandair.com,reject
 host-suffix,pixels.afcdn.com,reject
+host-suffix,pixels.ai,reject
 host-suffix,pixels.api.snagajob.com,reject
 host-suffix,pixels.argusplatform.com,reject
 host-suffix,pixels.asia,reject
@@ -226815,6 +226915,7 @@ host-suffix,pla.wigglepixel.nl,reject
 host-suffix,pla3.com,reject
 host-suffix,placardrepentanceshoes.com,reject
 host-suffix,place-za-towar.cfd,reject
+host-suffix,placeantetrousviol.cyou,reject
 host-suffix,placebonusextra.com,reject
 host-suffix,placebubble.gimbal.com,reject
 host-suffix,placecast.net,reject
@@ -230445,7 +230546,6 @@ host-suffix,pows-of-japan.net,reject
 host-suffix,powsnbzvggnpk.site,reject
 host-suffix,powtertriaryl.com,reject
 host-suffix,powv1deo.cc,reject
-host-suffix,powvideo.net,reject
 host-suffix,powzers.lol,reject
 host-suffix,poxedtigress.com,reject
 host-suffix,poxorfdldbzdr.online,reject
@@ -233129,6 +233229,7 @@ host-suffix,pt6v.cn,reject
 host-suffix,pta.wcm.pl,reject
 host-suffix,ptadsrv.de,reject
 host-suffix,ptaeq.ergopouch.co.uk,reject
+host-suffix,ptaixout.net,reject
 host-suffix,ptakeemsaifegro.net,reject
 host-suffix,ptalribs.xyz,reject
 host-suffix,ptapjmp.com,reject
@@ -233787,6 +233888,7 @@ host-suffix,punosy.com,reject
 host-suffix,punotours.com.pe,reject
 host-suffix,punova.digital,reject
 host-suffix,punterpunkahs.cfd,reject
+host-suffix,puntisthoblike.rest,reject
 host-suffix,puntosadoc.comunicaciones.puntosadoc.com,reject
 host-suffix,puny-version.com,reject
 host-suffix,punyauang.xyz,reject
@@ -235049,6 +235151,7 @@ host-suffix,qcvf.ifeng.com,reject
 host-suffix,qcvfwfpkszgvm.site,reject
 host-suffix,qcvji.aliceandolivia.com,reject
 host-suffix,qcwhyhayjcxra.online,reject
+host-suffix,qcwimyirmvpj.com,reject
 host-suffix,qcwvmdi.com,reject
 host-suffix,qcxpoulxosxnf.site,reject
 host-suffix,qcyfngmkrhcmg.website,reject
@@ -235180,6 +235283,15 @@ host-suffix,qeoa.hawbfa.com,reject
 host-suffix,qepcdyswlsodj.space,reject
 host-suffix,qepeerkeskxhn.site,reject
 host-suffix,qepolax.com,reject
+host-suffix,qer623.top,reject
+host-suffix,qer6ken.top,reject
+host-suffix,qer714.top,reject
+host-suffix,qer97aa.top,reject
+host-suffix,qerettc.top,reject
+host-suffix,qergm22.top,reject
+host-suffix,qergz.top,reject
+host-suffix,qerkf.top,reject
+host-suffix,qeroq.top,reject
 host-suffix,qerpks.rollei.de,reject
 host-suffix,qerra.site,reject
 host-suffix,qerusgreyt.com,reject
@@ -235189,6 +235301,7 @@ host-suffix,qervoswapatm-au.com,reject
 host-suffix,qervoswapatm-au.net,reject
 host-suffix,qervoswapatm.net,reject
 host-suffix,qervoswapatm.pro,reject
+host-suffix,qerwg.top,reject
 host-suffix,qeryz.com,reject
 host-suffix,qeshpghxerbyb.site,reject
 host-suffix,qetljvwdjaxetdvh.com,reject
@@ -236125,6 +236238,7 @@ host-suffix,qpwk-2.com,reject
 host-suffix,qpwoei2.com,reject
 host-suffix,qpwvcc.wedding.mynavi.jp,reject
 host-suffix,qpxjkjdazqmhc.online,reject
+host-suffix,qpywbpoworamu.site,reject
 host-suffix,qpzatnzop.com,reject
 host-suffix,qpzlrn.obio.ro,reject
 host-suffix,qpzmi.grandecosmetics.com,reject
@@ -236592,7 +236706,6 @@ host-suffix,quangcao.tuoitre.vn,reject
 host-suffix,quangcaococcoc.vn,reject
 host-suffix,quangcaodantri.vn,reject
 host-suffix,quangnamquetoi.weebly.com,reject
-host-suffix,quanimo.pro,reject
 host-suffix,quanliyouxi.cn,reject
 host-suffix,quanlygiadinh.com,reject
 host-suffix,quanmama.com,reject
@@ -237578,7 +237691,6 @@ host-suffix,r.nl.super-sparfuechse.com,reject
 host-suffix,r.ogment.ai,reject
 host-suffix,r.onmyway.com,reject
 host-suffix,r.openai.com,reject
-host-suffix,r.ourdream.ai,reject
 host-suffix,r.partner.badoo.ru,reject
 host-suffix,r.phhhoto.com,reject
 host-suffix,r.pixgold.com,reject
@@ -238080,6 +238192,7 @@ host-suffix,rakutenmarketing.com,reject
 host-suffix,rakutenready.com,reject
 host-suffix,rakutora-kyapitaru.org,reject
 host-suffix,rakutorakyapitaru.net,reject
+host-suffix,rakuview.trade,reject
 host-suffix,rakxjt4c.ru,reject
 host-suffix,raldevorn-ai.it,reject
 host-suffix,raldevorn-es.online,reject
@@ -238121,6 +238234,7 @@ host-suffix,rammassanimoso.click,reject
 host-suffix,rammishruinous.com,reject
 host-suffix,ramolizia.com,reject
 host-suffix,ramolizio.com,reject
+host-suffix,ramonkgonzal.shop,reject
 host-suffix,ramp.city,reject
 host-suffix,ramp.purch.com,reject
 host-suffix,rampanalytics.org,reject
@@ -238612,8 +238726,10 @@ host-suffix,rbx.harryanddavid.com,reject
 host-suffix,rbx.potatoparcel.com,reject
 host-suffix,rbxboost.gg,reject
 host-suffix,rbxfree.com,reject
+host-suffix,rbxlock.pro,reject
 host-suffix,rbxnexus.pro,reject
 host-suffix,rbxo.net,reject
+host-suffix,rbxtool.lat,reject
 host-suffix,rbzwxevjjkjjc.site,reject
 host-suffix,rc.bt.ilsemedia.nl,reject
 host-suffix,rc.dxsvr.com,reject
@@ -238962,7 +239078,6 @@ host-suffix,readnotify.com,reject
 host-suffix,readone.ru,reject
 host-suffix,readourminds.com,reject
 host-suffix,readpeak.com,reject
-host-suffix,readquillow.com,reject
 host-suffix,readserv.com,reject
 host-suffix,readserver.cachefly.net,reject
 host-suffix,readserver.net,reject
@@ -241934,6 +242049,7 @@ host-suffix,rid.rainbd.com,reject
 host-suffix,rid.waizbd.com,reject
 host-suffix,rid3481.org,reject
 host-suffix,ridcaajin.com,reject
+host-suffix,riddenepigaea.cyou,reject
 host-suffix,riddenlernaea.com,reject
 host-suffix,ridder.co,reject
 host-suffix,riddlemestary.pro,reject
@@ -242190,6 +242306,7 @@ host-suffix,risqugirsh.com,reject
 host-suffix,ristek.link,reject
 host-suffix,ristorantepascia.it,reject
 host-suffix,ritebcsl.com,reject
+host-suffix,riten-lease.com,reject
 host-suffix,riteszygaena.com,reject
 host-suffix,ritfbtbqnmvxw.space,reject
 host-suffix,ritgfq8zqe7vqxw86.me3fj71i3f39b4h.cyou,reject
@@ -243134,6 +243251,7 @@ host-suffix,romperspardesi.com,reject
 host-suffix,romsns.com,reject
 host-suffix,romtg.bbvibe.co,reject
 host-suffix,romulti.me,reject
+host-suffix,romulti.net,reject
 host-suffix,romwdc1mv.com,reject
 host-suffix,ron.si,reject
 host-suffix,ronakhome.com,reject
@@ -243240,6 +243358,7 @@ host-suffix,rosa.floresya.co,reject
 host-suffix,rosa.rosaselvagemoficial.com.br,reject
 host-suffix,rosaliediiodid.com,reject
 host-suffix,rosalieeve.pl,reject
+host-suffix,rosaliocruz.shop,reject
 host-suffix,rosaluvio.net,reject
 host-suffix,rosalynmummer.click,reject
 host-suffix,rosarfoder.casa,reject
@@ -243257,6 +243376,7 @@ host-suffix,roselip-fetish.com,reject
 host-suffix,rosesforus.com,reject
 host-suffix,rosetpurins.com,reject
 host-suffix,rosetta.prod.ps.bild.de,reject
+host-suffix,roshade-download.icu,reject
 host-suffix,roshy.live,reject
 host-suffix,roskair.com,reject
 host-suffix,roslandackman.com,reject
@@ -253449,6 +253569,7 @@ host-suffix,servedby.trackandfieldnews.com,reject
 host-suffix,servedby.walaplusadserver.com,reject
 host-suffix,servedbyadbutler.com,reject
 host-suffix,servedbysmart.com,reject
+host-suffix,servedite.cyou,reject
 host-suffix,servegtm.debiloidelanches.com,reject
 host-suffix,servehemsusan.com,reject
 host-suffix,serveipqs.com,reject
@@ -258481,6 +258602,7 @@ host-suffix,settings.reviewers.digital,reject
 host-suffix,settingsfd-geo.trafficmanager.net,reject
 host-suffix,settingsppup.com,reject
 host-suffix,settlecruise.org,reject
+host-suffix,settledchagrinpass.com,reject
 host-suffix,settleddisembarkinborn.com,reject
 host-suffix,settlementdomain.com,reject
 host-suffix,settlementlaying.com,reject
@@ -264561,6 +264683,7 @@ host-suffix,shipsmotorw.xyz,reject
 host-suffix,shipsonwheels.com,reject
 host-suffix,shirem.com,reject
 host-suffix,shirmpy.adobe.fanatics.com,reject
+host-suffix,shirrakiwanis.cfd,reject
 host-suffix,shirtbladder.com,reject
 host-suffix,shirtplatitude.com,reject
 host-suffix,shirts.onno.com,reject
@@ -265495,6 +265618,7 @@ host-suffix,silveryielode.store,reject
 host-suffix,silverzinshaven.store,reject
 host-suffix,silvets.pl,reject
 host-suffix,silvia.up.railway.app,reject
+host-suffix,silvinomvaladez.shop,reject
 host-suffix,silwm.com,reject
 host-suffix,sim.usebotanex.com,reject
 host-suffix,sima.justanswer.com,reject
@@ -276219,6 +276343,7 @@ host-suffix,srhwazpvlyxua.online,reject
 host-suffix,srilanka.no,reject
 host-suffix,srimepickk.shop,reject
 host-suffix,srimzivocntgw.site,reject
+host-suffix,srinsbolqpahk.online,reject
 host-suffix,srjgxxazkopdh.space,reject
 host-suffix,srjkl.alloyapparel.com,reject
 host-suffix,srjplj.jacquie.co.nz,reject
@@ -308486,6 +308611,7 @@ host-suffix,stw4c9hx.com,reject
 host-suffix,stwg.wishup.gifts,reject
 host-suffix,stx.startax.it,reject
 host-suffix,sty.proxies.vision,reject
+host-suffix,styciuujyltcm.space,reject
 host-suffix,styld-by.com,reject
 host-suffix,style.lighthouseink.de,reject
 host-suffix,style.onvz.nl,reject
@@ -313712,6 +313838,7 @@ host-suffix,tagmanager1.citicards.com,reject
 host-suffix,tagmanager1.citiretailservices.com,reject
 host-suffix,tagmngrs.com,reject
 host-suffix,tagmwu.thalia.at,reject
+host-suffix,tagocecmqsjch.site,reject
 host-suffix,tagon.co,reject
 host-suffix,tagourounakia.openapp.link,reject
 host-suffix,tagpgilpafcpf.online,reject
@@ -317933,6 +318060,7 @@ host-suffix,thedominiontradegpt.net,reject
 host-suffix,thedp.exhalewell.com,reject
 host-suffix,theecsinc.com,reject
 host-suffix,theedgepoker.com,reject
+host-suffix,theeghumoaps.com,reject
 host-suffix,theelitemarketai.org,reject
 host-suffix,theeptoah.com,reject
 host-suffix,theetheks.com,reject
@@ -318373,6 +318501,7 @@ host-suffix,thm.v.me,reject
 host-suffix,thm.visa.com,reject
 host-suffix,thm12.visa.com,reject
 host-suffix,thndrctsho.com,reject
+host-suffix,thnpyvablhpmo.space,reject
 host-suffix,thoeqljwjfmnt.site,reject
 host-suffix,thohd.shelf-co.com,reject
 host-suffix,thoidai.ongruotgaloithep.com,reject
@@ -318696,6 +318825,7 @@ host-suffix,tidysprite.com,reject
 host-suffix,tidytomato.com,reject
 host-suffix,tidytrail.com,reject
 host-suffix,tie-inc.com,reject
+host-suffix,tieboydesired.click,reject
 host-suffix,tiectkogarecs.space,reject
 host-suffix,tiedexceed.com,reject
 host-suffix,tiedot.avoin.systems,reject
@@ -320682,6 +320812,7 @@ host-suffix,tonngmhhvemqr.space,reject
 host-suffix,tonnn.com,reject
 host-suffix,tonsquare-dapp.vercel.app,reject
 host-suffix,tonsvewbbofzi.site,reject
+host-suffix,tontent.powvideo.net,reject
 host-suffix,tontine.ai,reject
 host-suffix,tontrinevengre.com,reject
 host-suffix,tonuacolgybnx.online,reject
@@ -320886,6 +321017,7 @@ host-suffix,topforall.com,reject
 host-suffix,topg.jp,reject
 host-suffix,topgamesites.net,reject
 host-suffix,topgate.shop,reject
+host-suffix,topglas.shop,reject
 host-suffix,topgoroscope.ru,reject
 host-suffix,topguidance.cortelec-pt.com,reject
 host-suffix,topgurudeals.com,reject
@@ -328538,6 +328670,7 @@ host-suffix,tradesired-engine.digital,reject
 host-suffix,tradesired-se.com,reject
 host-suffix,tradesmart24.pl,reject
 host-suffix,tradesoul.cn,reject
+host-suffix,tradespark72-ai-system.com,reject
 host-suffix,tradeswell.com,reject
 host-suffix,tradetooth.com,reject
 host-suffix,tradetracker.be,reject
@@ -329553,6 +329686,7 @@ host-suffix,trevian.digital,reject
 host-suffix,treviason.com,reject
 host-suffix,trevispygmy.com,reject
 host-suffix,trevsautomotive.com,reject
+host-suffix,trevunaly.com,reject
 host-suffix,trewos.com,reject
 host-suffix,trex.media,reject
 host-suffix,trexonvia.com,reject
@@ -331553,6 +331687,7 @@ host-suffix,tryrewave-ss.zavydeals.com,reject
 host-suffix,trysera.com,reject
 host-suffix,trysnowteethwhitening.com,reject
 host-suffix,trysorelle.com,reject
+host-suffix,trystanaslattery.shop,reject
 host-suffix,trystpage.com,reject
 host-suffix,trysystechone.com,reject
 host-suffix,trytada.com,reject
@@ -332619,6 +332754,7 @@ host-suffix,tvnnumvfmrshrn.com,reject
 host-suffix,tvnqr.budgecovers.com,reject
 host-suffix,tvnwoj7ji9f5qe8v3bcl.cfd,reject
 host-suffix,tvnwpj.utensileriaonline.it,reject
+host-suffix,tvnxmdn4.click,reject
 host-suffix,tvo-logchk.txn.jp,reject
 host-suffix,tvoy-startup.ru,reject
 host-suffix,tvp.tv,reject
@@ -336775,6 +336911,7 @@ host-suffix,unodepurreic.rest,reject
 host-suffix,unoldluridly.com,reject
 host-suffix,unostal-steel-stories.lovable.app,reject
 host-suffix,unpackstaleintended.com,reject
+host-suffix,unpbe.com,reject
 host-suffix,unpedvitri.casa,reject
 host-suffix,unpiningpbrowbeat.buzz,reject
 host-suffix,unpjmm.mangatori.fr,reject
@@ -337375,6 +337512,7 @@ host-suffix,uqsbqklhkdyuf.website,reject
 host-suffix,uqtj2rwff92lw51if.cyou,reject
 host-suffix,uqtslulxiarcu.website,reject
 host-suffix,uqtwyajmw.com,reject
+host-suffix,uqumssrtiwavo.website,reject
 host-suffix,uquuusorusfnd.site,reject
 host-suffix,uqwaeymuxdghe.website,reject
 host-suffix,uqwalfgltohug.com,reject
@@ -339099,6 +339237,7 @@ host-suffix,uxqzcu.raunt.com,reject
 host-suffix,uxrwxlja.com,reject
 host-suffix,uxsniff.com,reject
 host-suffix,uxsyynwodf.com,reject
+host-suffix,uxtcosmsdhpby.site,reject
 host-suffix,uxtjjycjpxixv.site,reject
 host-suffix,uxtjkhjlfhdgytytufyiguoq-k6turdgfh2gtzytu34ti.teemill.com,reject
 host-suffix,uxtlrah.com,reject
@@ -339621,6 +339760,7 @@ host-suffix,vaieit.seabags.com,reject
 host-suffix,vaihdantos.com,reject
 host-suffix,vaiivciv.telemetry.connect.us-east-1.amazonaws.com,reject
 host-suffix,vaikijie.net,reject
+host-suffix,vaimucuvikuwu.net,reject
 host-suffix,vain-cause.pro,reject
 host-suffix,vainanalyst.com,reject
 host-suffix,vainfulkmole.com,reject
@@ -340595,6 +340735,7 @@ host-suffix,vehemencepoint.com,reject
 host-suffix,vehiclecleaned.com,reject
 host-suffix,vehlo-analytics-708071331.us-east-2.elb.amazonaws.com,reject
 host-suffix,veiko.loremark.app,reject
+host-suffix,veilavtdutkpn.online,reject
 host-suffix,veilimportantly.com,reject
 host-suffix,veille-referencement.com,reject
 host-suffix,veilleursdupaysage.fr,reject
@@ -341514,6 +341655,7 @@ host-suffix,vid2play.com,reject
 host-suffix,vid4u.org,reject
 host-suffix,vida.ontraport.com,reject
 host-suffix,vidads.gr,reject
+host-suffix,vidakcornel.shop,reject
 host-suffix,vidalak.com,reject
 host-suffix,vidalytics.com,reject
 host-suffix,vidamsag.postr.hu,reject
@@ -341543,7 +341685,6 @@ host-suffix,video-api-gl.heytapmobile.com,reject
 host-suffix,video-api-in.heytapmobile.com,reject
 host-suffix,video-api-ru.heytapmobile.com,reject
 host-suffix,video-dsp.pddpic.com,reject
-host-suffix,video-intel.pixels.ai,reject
 host-suffix,video-loads.com,reject
 host-suffix,video-markt.com,reject
 host-suffix,video-play.ru,reject
@@ -341559,7 +341700,6 @@ host-suffix,video.funnelbox.com,reject
 host-suffix,video.kts.g.mi.com,reject
 host-suffix,video.lilymetodoblue.com.br,reject
 host-suffix,video.market.xiaomi.com,reject
-host-suffix,video.pixels.ai,reject
 host-suffix,video.streamtape.com,reject
 host-suffix,video.upqzfile.com,reject
 host-suffix,video.verintsystemsinc.com,reject
@@ -341908,6 +342048,7 @@ host-suffix,villanazaret.es,reject
 host-suffix,villani.uxo.group,reject
 host-suffix,villasmbuva.co.mz,reject
 host-suffix,villena.shop,reject
+host-suffix,villeroy.shop,reject
 host-suffix,villeroys.shop,reject
 host-suffix,villowkapitwic.pro,reject
 host-suffix,vilmexo.digital,reject
@@ -343240,6 +343381,7 @@ host-suffix,vodfilm.pl,reject
 host-suffix,vodfilmy.tumblr.com,reject
 host-suffix,vodfix.pl,reject
 host-suffix,vodflix.tv,reject
+host-suffix,vodkalauncher.com,reject
 host-suffix,vodkin.pl,reject
 host-suffix,vodlife.pl,reject
 host-suffix,vodlist.com,reject
@@ -343449,6 +343591,7 @@ host-suffix,vorrei.ideaprofumi.it,reject
 host-suffix,vortalisero-es.net,reject
 host-suffix,vortaliswert.pro,reject
 host-suffix,vortax.app,reject
+host-suffix,vortdeals.shop,reject
 host-suffix,vortex-dual.hulu.com,reject
 host-suffix,vortex.data.glbdns2.microsoft.com,reject
 host-suffix,vortex.hulu.com,reject
@@ -345195,6 +345338,7 @@ host-suffix,wambledrabbits.com,reject
 host-suffix,wamcash.com,reject
 host-suffix,wamqahkis.in,reject
 host-suffix,wamto.ietec.de,reject
+host-suffix,wamzuzzka.de,reject
 host-suffix,wan.360.cn,reject
 host-suffix,wan.douyu.com,reject
 host-suffix,wan.kbdmp.com,reject
@@ -345330,6 +345474,7 @@ host-suffix,warmeholze.de,reject
 host-suffix,warmerfut.com,reject
 host-suffix,warmersleptbanter.com,reject
 host-suffix,warmflag.me,reject
+host-suffix,warmflag.pro,reject
 host-suffix,warmingoperatingstool.com,reject
 host-suffix,warmingpod-ss.olladeals.com,reject
 host-suffix,warmly.ai,reject
@@ -349789,6 +349934,7 @@ host-suffix,wonkierboca.com,reject
 host-suffix,wonnerdirging.com,reject
 host-suffix,wonoddgiris.com,reject
 host-suffix,wonprises.com,reject
+host-suffix,wontent.powvideo.net,reject
 host-suffix,wonvlbctthsve.online,reject
 host-suffix,wonwg.com,reject
 host-suffix,woobi.com,reject
@@ -350162,6 +350308,7 @@ host-suffix,wpjzg.boynemountain.com,reject
 host-suffix,wpkfbo.mycook.es,reject
 host-suffix,wpkfti.1300k.com,reject
 host-suffix,wpkmgeuco-zone.cnstrc.com,reject
+host-suffix,wplata.lat,reject
 host-suffix,wplfigefidhrmw.com,reject
 host-suffix,wplgowfnbwuiz.site,reject
 host-suffix,wploqscswmwfj.site,reject
@@ -350828,6 +350975,7 @@ host-suffix,wuujae.com,reject
 host-suffix,wuuslqecygzmf.site,reject
 host-suffix,wuvohuogao.store,reject
 host-suffix,wuvudpywmvqoo.online,reject
+host-suffix,wuvvgqylevsbd.space,reject
 host-suffix,wuvvpfgbqlfxy.site,reject
 host-suffix,wuwogyfkwifph.site,reject
 host-suffix,wuwwgsrvcekbv.online,reject
@@ -352351,6 +352499,7 @@ host-suffix,wx79yk1t.xyz,reject
 host-suffix,wxa79ef55c1a84e284.wx.ckjr001.com,reject
 host-suffix,wxaaqr.plusdental.de,reject
 host-suffix,wxabfbrldodcvx.com,reject
+host-suffix,wxadfolpmacya.site,reject
 host-suffix,wxadserve.xyz,reject
 host-suffix,wxaintpcos.wxqcloud.qq.com.cn,reject
 host-suffix,wxas.ejwmc.cn,reject
@@ -353330,6 +353479,7 @@ host-suffix,xgtxdf.saihok.jp,reject
 host-suffix,xgupczseyx.com,reject
 host-suffix,xgv6nvb3htofxib39zooggyl7h.cfd,reject
 host-suffix,xgvenv.farmatodo.com.co,reject
+host-suffix,xgvgfmivavdwh.space,reject
 host-suffix,xgvgjcesdrssk.site,reject
 host-suffix,xgvgjgleltbsi.online,reject
 host-suffix,xgwhfyaavzpyp.space,reject
@@ -353638,6 +353788,7 @@ host-suffix,xjbxpx.supermenu.com.pl,reject
 host-suffix,xjcaxizqgdgbv.online,reject
 host-suffix,xjdfubwlgothk.site,reject
 host-suffix,xjdpdhcajtvtk.online,reject
+host-suffix,xjffitcfbxaqg.space,reject
 host-suffix,xjfjsqbyajuwg.space,reject
 host-suffix,xjfult.rifle.com.co,reject
 host-suffix,xjg.gzprglwonc8351oby.cyou,reject
@@ -354970,6 +355121,7 @@ host-suffix,xoagbk.mobilhome-express.fr,reject
 host-suffix,xoalt.com,reject
 host-suffix,xoanonpacking.com,reject
 host-suffix,xoaveubcbdpld.com,reject
+host-suffix,xobdfruxxwaoi.space,reject
 host-suffix,xobjdr.casall.com,reject
 host-suffix,xobytn.vvsochbad.se,reject
 host-suffix,xodexz.distance.pl,reject
@@ -355387,6 +355539,7 @@ host-suffix,xstfn.lafayette148ny.com,reject
 host-suffix,xsthwvgygulfk.space,reject
 host-suffix,xstts.cc,reject
 host-suffix,xsu.cc,reject
+host-suffix,xsvjtstgjkwui.website,reject
 host-suffix,xsvtzgislrwlj.site,reject
 host-suffix,xswayxfyi.com,reject
 host-suffix,xsweb.pxuns.com,reject
@@ -356302,6 +356455,7 @@ host-suffix,yanmysipmhlgg.space,reject
 host-suffix,yannqrnohpakv.space,reject
 host-suffix,yanpoly.com,reject
 host-suffix,yanqxflrey.com,reject
+host-suffix,yaobmen.sbs,reject
 host-suffix,yaoeoownhrjxe.space,reject
 host-suffix,yaolu.mh.163.com,reject
 host-suffix,yaolu.yuedu.163.com,reject
@@ -356482,9 +356636,11 @@ host-suffix,yckdlkkejbcus.website,reject
 host-suffix,yckzwrlrapwbk.site,reject
 host-suffix,yclgl.beachbound.com,reject
 host-suffix,yclmw.com,reject
+host-suffix,ycmdbhvwupgkt.space,reject
 host-suffix,ycmedia.cn,reject
 host-suffix,ycmkdxtgkbigq.space,reject
 host-suffix,ycmuhjrt.ukboost.com,reject
+host-suffix,ycnr91cg7cottpwqcug.rest,reject
 host-suffix,ycnvuhcrdomqz.space,reject
 host-suffix,yconjokbaohsm.online,reject
 host-suffix,ycoxikgxkmddm.online,reject
@@ -357965,6 +358121,7 @@ host-suffix,yqtwaijdussajr.com,reject
 host-suffix,yquhti.manole.com.br,reject
 host-suffix,yquqoj.com,reject
 host-suffix,yqvayig.top,reject
+host-suffix,yqvfvhathvgdb.website,reject
 host-suffix,yqwmvnvbhotkw.site,reject
 host-suffix,yqwueei.icu,reject
 host-suffix,yqwyl4um.79jnlyxcrotqe9k54kx5gq.cyou,reject
@@ -360800,6 +360957,7 @@ host-suffix,zonizmostr.store,reject
 host-suffix,zonjdpdkswtna.online,reject
 host-suffix,zononi.com,reject
 host-suffix,zonst.com,reject
+host-suffix,zontent.powvideo.net,reject
 host-suffix,zontera.com,reject
 host-suffix,zontime.com,reject
 host-suffix,zonureataunto.qpon,reject
@@ -360811,6 +360969,7 @@ host-suffix,zoologicalmanufacture.com,reject
 host-suffix,zoologyfibre.com,reject
 host-suffix,zoom.zshu.net,reject
 host-suffix,zoomanalytics.co,reject
+host-suffix,zoomcalls.live,reject
 host-suffix,zoomcflhjpiou.site,reject
 host-suffix,zoomd.com,reject
 host-suffix,zoomdv241sbc.net.mydays.de,reject
@@ -360914,6 +361073,7 @@ host-suffix,zowiedead.com,reject
 host-suffix,zowiejump.com,reject
 host-suffix,zowjwdmzntmyn.online,reject
 host-suffix,zowovkes.farveland-butikken.dk,reject
+host-suffix,zowpbctekuecb.website,reject
 host-suffix,zowralr.cn,reject
 host-suffix,zoxyxrmbk.com,reject
 host-suffix,zoylow.shop,reject
@@ -361358,6 +361518,7 @@ host-suffix,zugedrpjyzgim.space,reject
 host-suffix,zugo.com,reject
 host-suffix,zuhatyylyfy.pro,reject
 host-suffix,zuhauseklima.shop,reject
+host-suffix,zuhempih.com,reject
 host-suffix,zuhityfzxjhan.website,reject
 host-suffix,zuhrn4xjhyq5wm.cyou,reject
 host-suffix,zuidpnenuegax.site,reject
