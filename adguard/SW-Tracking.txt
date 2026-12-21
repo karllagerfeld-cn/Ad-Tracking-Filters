@@ -1,9 +1,9 @@
 !
 ! Title: ShadowWhisperer Tracking DNS Filter
 ! Description: 由 ShadowWhisperer BlockLists RAW/Tracking 裸域名清单转换，经 hostlist-compiler 校验压缩，适配 AdGuard for Windows DNS 过滤器编辑器
-! Last modified: 2026-12-19T19:29:00Z
+! Last modified: 2026-12-21T22:49:21Z
 ! Expires: 6 hours
-! Total count: 132640
+! Total count: 132639
 !
 ||000.bar^
 ||01009.wikihoster.de^
@@ -23368,7 +23368,6 @@
 ||carteiro.altashabilidadesesuperdotacao.com^
 ||cartkitten.com^
 ||cartlytics.co^
-||carto.com^
 ||cartodb.com^
 ||cartrocket.com^
 ||carts.guru^

@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261221.1126
-! Last modified: 2026-12-21T11:26:57Z
+! Version: 20261221.2249
+! Last modified: 2026-12-21T22:49:16Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 548636
+! Total count: 548645
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -422504,6 +422504,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||boersennews.de/js/lib/BnPageTracker.js
 ||boewzj.meiji-jisho.com^
 ||bogcig.blockofgear.com^
+||bogusreality.com^
 ||bohee.med-gesund.de^
 ||boil.toshibavarmepumper.no^
 ||boiledegglabs.com^
@@ -424470,6 +424471,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cauldronfest.com^
 ||causecherry.com^
 ||causecherry.com^$third-party
+||causeguru.com^
 ||cautiouscherries.com^
 ||cautiouscrate.com^
 ||cautiouscredit.com^
@@ -437126,6 +437128,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||discovery.newspic.kr^
 ||discreetfield.com^
 ||discreetquarter.com^
+||discusfishinfo.com^
 ||dismas.novusordowatch.org^
 ||disney.net.mydays.de^
 ||dispatcher.upmc.uc.cn^
@@ -441793,6 +441796,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||exhibit.ubmamevents.com^
 ||exhibition.edm.globalsources.com^
 ||exhibitsneeze.com^
+||existholistic.com^
 ||exitbee.com^$third-party
 ||exitblocked.com^
 ||exitmonitor.com^$third-party
@@ -442783,6 +442787,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||finance.siemens-info.com^
 ||finance.stockwire.de^
 ||financefear.com^
+||financepunch.com^
 ||financialeducation-info.uchicago.edu^
 ||financialservices.nada.org^
 ||financialservices.teranet.ca^
@@ -443069,6 +443074,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||five.zesminakter.com^
 ||five.zunezbd.com^
 ||fivebigbooms.cashed.gg^
+||fivebits.net^
 ||fiveplusthree.com^
 ||fivesidedsquare.com^
 ||fivlr.goodsolutions.tech^
@@ -444545,6 +444551,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||g123.jp/stats?
 ||g1be.swisslife-direct.fr^
 ||g2.com/activity/events
+||g4blin.ru^
 ||g5hvff5.chatwerk.de^
 ||g650.delcotimes.com^
 ||g986.themorningsun.com^
@@ -489892,6 +489899,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||rmcje.remedymeds.com^
 ||rmdvca.belvilla.de^
 ||rmdwf.franciskurkdjian.com^
+||rmetrics.ru^
 ||rmfah.guudies.co^
 ||rmffg.tadibrothers.com^
 ||rmguf.joesjeans.com^
@@ -547948,6 +547956,7 @@ careermap.co.uk#%#//scriptlet("set-constant", "trackEvent", "noopFunc")
 carparts.com,kupibilet.ru#%#//scriptlet('set-local-storage-item', 'optimizely-vuid', '$remove$')
 cartune.me#?#.contents-inner > div > div#taboola-alternating-thumbnails-a:upward(1)
 cbssports.com##.taboola-recommends
+cbssports.com#%#//scriptlet('ubo-rmnt', 'script', 'loadAdmiralScript')
 cbssports.com,gbatemp.net,news.com.au,pcworld.com,usatoday.com#%#//scriptlet('ubo-set', 'admiral', 'noopFunc')
 cdnperf.com#%#//scriptlet('prevent-element-src-loading', 'script', 'cdn.perfops.net/rom3/rom3.min.js')
 cerbahealthcare.it#%#//scriptlet('set-constant', 'pa', 'emptyObj')
