@@ -1,11 +1,11 @@
 !
 ! Title: Anti-AdBlock Filter (217heidai + anti-AD, merged)
 ! Description: 合并 217heidai AdBlock Filter 与 anti-AD for AdGuard，去重并剔除非法规则后适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261221.0052
-! Last modified: 2026-12-21T00:52:38Z
+! Version: 20261221.1126
+! Last modified: 2026-12-21T11:26:38Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 209813
+! Total count: 209814
 !
 @@#.banner%20ad.$image,domain=dokuo666.blog98.fc2.com
 @@$csp=worker-src 'none',domain=uptostream.com
@@ -167439,6 +167439,7 @@ dailymail.com##.watermark
 dailymail.com##li:has(> [position^="mpu_puff"])
 dailymemphian.com###offer-wrapper
 dailymotion.com##.dmp_VideoView-ad-slot
+dailymotion.com##[class*="WatchingDiscoveryDesktop__adSection___"]
 dailymotion.com##div[class^="AdWatchingRight__container"]
 dailymotion.com##div[class^="DisplayAd"]
 dailymotion.com##div[class^="NewWatchingDiscovery__adSection"]

@@ -1,11 +1,11 @@
 !
 ! Title: Anti-AdTracking Filter (Anti-AdBlock-Filter + AD-Tracking, merged)
 ! Description: 合并 Anti-AdBlock-Filter 与 AD-Tracking 两份常规过滤器，跨源去重并再次 lint，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261221.0053
-! Last modified: 2026-12-21T00:53:14Z
+! Version: 20261221.1127
+! Last modified: 2026-12-21T11:27:19Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 730198
+! Total count: 730208
 !
 @@#.banner%20ad.$image,domain=dokuo666.blog98.fc2.com
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
@@ -444380,6 +444380,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||analytics.tv189.cn^
 ||analytics.tver.jp^
 ||analytics.twitter.com/*/adsct?
+||analytics.twitter.com/measurement/personalization_id_sync
 ||analytics.twitter.com^
 ||analytics.typesite.io^
 ||analytics.ubports.com^
@@ -465116,6 +465117,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||collector.power.dk^
 ||collector.power.fi^
 ||collector.prod.expedia.com^
+||collector.pulse-internal-pre.schibsted.io^
 ||collector.quillbot.com^
 ||collector.quizzop.com^
 ||collector.reelevant.com^
@@ -468828,6 +468830,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cupis-lady-dreampartner.com^
 ||cuplikenominee.com^
 ||cupoabie.net^
+||cuppadoodle.com^
 ||cupqkf.laimprentacg.com^
 ||cupra.euroshop.com.pe^
 ||cuprumbenet.com^
@@ -478513,6 +478516,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dc.reiseversicherung.de^
 ||dc.repsol.com^
 ||dc.repsol.es^
+||dc.schibsted.io^
 ||dc.services.visualstudio.com/*/track
 ||dc.stenaline.co.uk^
 ||dc.stenaline.com^
@@ -484748,6 +484752,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||e.heimat.style^
 ||e.hf355.cn^
 ||e.hgrqp.com^
+||e.higgsfield.ai^
 ||e.hissq.com^
 ||e.hjiec.com^
 ||e.hjryl.com^
@@ -628861,6 +628866,9 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tenaciousd.zeeprime.com.br^
 ||tenant-content.apm.appfolio-analytics.com^
 ||tenantrip.com^
+||tenbizt.com/w3v.gif?
+||tenbizt.com/w3v?
+||tenbizt.com/wp-content/mu-plugins/pvc-fast/count.php
 ||tencableplug.com^$popup
 ||tencent.com/confighub/ads/
 ||tencent.com/developer/api/common/getAds
@@ -657114,6 +657122,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||yoursolution.electrified.averydennison.com^
 ||yoursolution.tapes.averydennison.com^
 ||yoursports.stream/watch/now.php
+||yoursurprise.de^$cookie=ysp_uuid
 ||yourupload.com/jwe?
 ||yourwebbars.com^
 ||youseasky.com^
@@ -687172,6 +687181,7 @@ dailymail.com##.watermark
 dailymail.com##li:has(> [position^="mpu_puff"])
 dailymemphian.com###offer-wrapper
 dailymotion.com##.dmp_VideoView-ad-slot
+dailymotion.com##[class*="WatchingDiscoveryDesktop__adSection___"]
 dailymotion.com##div[class^="AdWatchingRight__container"]
 dailymotion.com##div[class^="DisplayAd"]
 dailymotion.com##div[class^="NewWatchingDiscovery__adSection"]

@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261221.0052
-! Last modified: 2026-12-21T00:52:54Z
+! Version: 20261221.1126
+! Last modified: 2026-12-21T11:26:57Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 548627
+! Total count: 548636
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -416909,6 +416909,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||analytics.tv-kast.nl^
 ||analytics.tver.jp^
 ||analytics.twitter.com/*/adsct?
+||analytics.twitter.com/measurement/personalization_id_sync
 ||analytics.typesite.io^
 ||analytics.ubports.com^
 ||analytics.ubs.com^
@@ -426689,6 +426690,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||collector.power.dk^
 ||collector.power.fi^
 ||collector.prod.expedia.com^
+||collector.pulse-internal-pre.schibsted.io^
 ||collector.quizzop.com^
 ||collector.reelevant.com^
 ||collector.retailcrm.pro^
@@ -428516,6 +428518,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cunle.calliesbiscuits.com^
 ||cupcbn.otrium.de^
 ||cuphk.ecsportsusa.com^
+||cuppadoodle.com^
 ||cupqkf.laimprentacg.com^
 ||cupra.euroshop.com.pe^
 ||cups.republicoftea.com^
@@ -436087,6 +436090,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dc.reiseversicherung.de^
 ||dc.repsol.com^
 ||dc.repsol.es^
+||dc.schibsted.io^
 ||dc.services.visualstudio.com/*/track
 ||dc.stenaline.co.uk^
 ||dc.stenaline.com^
@@ -438522,6 +438526,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||e.gettyimages.nl^
 ||e.gettyimages.pt^
 ||e.heimat.style^
+||e.higgsfield.ai^
 ||e.homeenergyatlas.com^
 ||e.houses-for-sale.co.il^
 ||e.incomestories.org^
@@ -531684,6 +531689,9 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||temu.com^$cookie=_ttc
 ||tenaciousd.zeeprime.com.br^
 ||tenant-content.apm.appfolio-analytics.com^
+||tenbizt.com/w3v.gif?
+||tenbizt.com/w3v?
+||tenbizt.com/wp-content/mu-plugins/pvc-fast/count.php
 ||tencentcs.com/structuredlog?
 ||tend-table.com/cgi-bin/WebLog.dll
 ||tendertest.com^
@@ -546615,6 +546623,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||yourporscheimg.nabooda-auto.com^
 ||yoursolution.electrified.averydennison.com^
 ||yoursolution.tapes.averydennison.com^
+||yoursurprise.de^$cookie=ysp_uuid
 ||youseasky.com^
 ||yousuf.deshify.com^
 ||yousuf.solfafurnishers.com^
