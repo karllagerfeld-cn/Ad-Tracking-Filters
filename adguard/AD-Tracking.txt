@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261222.1057
-! Last modified: 2026-12-22T10:57:34Z
+! Version: 20261222.2113
+! Last modified: 2026-12-22T21:13:08Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 548650
+! Total count: 548662
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -420509,6 +420509,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||auto-ping.com^$third-party
 ||auto.boostpouchco.com^
 ||autoaffiliatenetwork.com^$third-party
+||autoanew.com^
 ||autoappearancetraining.com^
 ||autoaudience.com^$third-party
 ||autoblog.com/.api/admiral
@@ -420543,6 +420544,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||automotive.kangan.edu.au^
 ||autonews.ru/redir/stat/
 ||autonotizen.de/user/*/js/galocal.js
+||autoowns.com^
 ||autoscout24.de/ArticleList/CustomLogging
 ||autoscout24.net/unifiedtracking/analytics.js
 ||autoteile24.de/*_tracking.js
@@ -443154,6 +443156,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||flacasp0.tranquilpinnacle.com^
 ||flag.lab.amplitude.com^$third-party
 ||flagcounter.com^$third-party
+||flagsflyforever.com^
 ||flakyfeast.com^
 ||flameuncle.com^
 ||flamingo.abihome.de^
@@ -455932,6 +455935,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||incentivesnetwork.net^$third-party
 ||includemodal.global.ssl.fastly.net/sp.js
 ||inco.clinicaincorpus.com.br^
+||incogni.com/fpomup/
 ||incognia.com/web/events/
 ||income.lplnow.com^
 ||incomehippo.com^
@@ -471870,6 +471874,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||matomo.21stcenturyskills.eu^
 ||matomo.22kf.com^
 ||matomo.3dpcs.eu^
+||matomo.5element.by^
 ||matomo.5sinnekaffee.de^
 ||matomo.77bombaystreet.de^
 ||matomo.7creative.eu^
@@ -487586,6 +487591,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||px.dynamicyield.com^
 ||px.gfycat.com^
 ||px.mountain.com^
+||px.srvcs.tumblr.com^
 ||px.staticfiles.at^$third-party
 ||px.ucweb.com^
 ||px.wpk.quark.cn^
@@ -507263,6 +507269,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||snalytics.travelinsurance.ca^
 ||snanews.de/js/sw/analytics.js
 ||snap-api.arkoselabs.com/metrics/
+||snap.licdn.com^
 ||snap.vintagephotolab.com^
 ||snapcapi.yallatoys.com^
 ||snapchat.com/report-metrics/
@@ -508380,6 +508387,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||sqforo.darienzocollezioni.it^
 ||sqgvl.naoskingdom.com^
 ||sqhlta.rockdenim.no^
+||sqm.telemetry.microsoft.com^
 ||sqmazf.workamajig.com^
 ||sqmtbdof.cocunat.com^
 ||sqolwzbx.almainvest.bg^
@@ -531723,6 +531731,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tepshared.tep.test.ajo.adobe.com^
 ||tepwxt.bonescoffee.com^
 ||teqeft.allegromedical.com^
+||ter-jrnl-na.vidaahub.com^
 ||terabox.app/api/analytics?
 ||terabox.app/nodeapi/reporterror?*HTMLScriptElement
 ||terabox.app/sse/events?
@@ -535736,6 +535745,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tracker-api.my.com^
 ||tracker-beam.aktuality.sk^
 ||tracker-dot-optimeeze.appspot.com^
+||tracker-ec-force.com^
 ||tracker-proxy.getmimo.com^
 ||tracker-rec.smart-bdash.com^
 ||tracker-v4.gamedock.io^
@@ -535903,6 +535913,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tracking-sst.clicksafety.com^
 ||tracking-uat.veritas.com^
 ||tracking-v*.a.run.app^
+||tracking-vss.vidaahub.com^
 ||tracking-widget.fillr.com^
 ||tracking-www.yourtourguidetours.com^
 ||tracking.*.miui.com^
@@ -544496,6 +544507,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||wikihow.com/*?events=
 ||wikihow.com/ev/
 ||wikihow.com/x/collect
+||wikily.gg/*/api/event
 ||wikiquotations.com^
 ||wikiwhatwhere.com^
 ||wilacrepark.com^
