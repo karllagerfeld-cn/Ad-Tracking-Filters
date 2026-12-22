@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261221.2249
-! Last modified: 2026-12-21T22:49:16Z
+! Version: 20261222.1057
+! Last modified: 2026-12-22T10:57:34Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 548645
+! Total count: 548650
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -421097,6 +421097,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bannerave.com^
 ||banopz.superkancl.cz^
 ||banstat.nadavi.net^
+||banyanweb.com^
 ||baotintuc.vn/scripts/log.js
 ||bapi-*.moengage.com^
 ||baptisttop1000.com^$third-party
@@ -422266,6 +422267,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bloom.dainely.com^
 ||bloombergbusiness.com/horizon/track
 ||bloomsend.com^
+||bloomsfair.com^
 ||bloxd.io/social/analytics/
 ||blozoo.info/js/inouttool/
 ||blozoo.info/js/ranktool/
@@ -422581,6 +422583,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||boost.govertical.ch^
 ||boost.klientboost.com^
 ||boostbehavior.com^
+||boosterfunnel.com^
 ||boostog.net/visitor/
 ||bootbarn.com/on/demandware.store/Sites-bootbarn_us-Site/default/GoogleTagManagerServer-GetDataLayer
 ||boqjm.wyndhamhotels.com^
@@ -425120,7 +425123,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cenpsn.creatework.jp^
 ||census-app.scorecardresearch.com^
 ||center.io^$third-party
-||centinelanalytica.com^
 ||centipede.davimug.com^
 ||central.onecommerceconsulting.com/analytics/
 ||central.pontebacan.pe^
@@ -426859,6 +426861,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||community.pikminbloom.com/*/vanillaanalytics$script
 ||community.rottne.com^
 ||community.theta360.guide/assets/google-universal-analytics-v4
+||commzen.com^
 ||company-target.com^$third-party
 ||compare-static.climate-data.org/tag.js
 ||compare-static.flightconnections.com/tag.js
@@ -439453,6 +439456,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||education.greatbatch.com^
 ||education.leads360.com^
 ||education.velocify.com^
+||educationbyte.com^
 ||educationcar.com^
 ||educationconnection.com^$cookie=_CampaignTrackID
 ||eduki.com^$cookie=track_sid
@@ -453812,6 +453816,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||hippojump.com^
 ||hirmatrix.hu^$third-party
 ||his.v4company.com^
+||hisarhospital.com/fdyr/
 ||hisdc.shakerandspoon.com^
 ||hisifsrn.bindiatelier.com^
 ||hisrz.roamans.com^
