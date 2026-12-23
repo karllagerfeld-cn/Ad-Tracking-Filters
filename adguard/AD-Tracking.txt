@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261223.1106
-! Last modified: 2026-12-23T11:06:42Z
+! Version: 20261223.2100
+! Last modified: 2026-12-23T21:00:41Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 548669
+! Total count: 548685
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -417543,6 +417543,9 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||api.almahinstituto.com.br^
 ||api.almatorcedor.com.br^
 ||api.almatricolor.com.br^
+||api.alphasquare.co.kr/alphaquest/v1/alphaquests/visits|
+||api.alphasquare.co.kr/insight/v1/posts/increase-view-count|
+||api.alphasquare.co.kr/unleash/proxy/client/metrics|
 ||api.alpinefunded.com^
 ||api.altocalcados.com.br^
 ||api.alvestrader.com^
@@ -420546,6 +420549,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||automotive.kangan.edu.au^
 ||autonews.ru/redir/stat/
 ||autonotizen.de/user/*/js/galocal.js
+||autoooze.com^
 ||autoowns.com^
 ||autoscout24.de/ArticleList/CustomLogging
 ||autoscout24.net/unifiedtracking/analytics.js
@@ -441807,6 +441811,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||exhibition.edm.globalsources.com^
 ||exhibitsneeze.com^
 ||existholistic.com^
+||existingwell.com^
 ||exitbee.com^$third-party
 ||exitblocked.com^
 ||exitmonitor.com^$third-party
@@ -441917,6 +441922,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||extralocker.com^
 ||extramilefloorcare.ericksonbuilt.com^
 ||extramonies.com^
+||extrataco.com^
 ||extrawatch.com^$third-party
 ||extreme-dm.com^$third-party
 ||extreme-ip-lookup.com^$third-party
@@ -442712,6 +442718,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fibqxe.lagrandeepicerie.com^
 ||fibroid-gtm.dominionvascularspecialist.com^
 ||fibvg.mathishome.com^
+||fictioncoop.com^
 ||fidelity.activate.ensighten.com^
 ||fidri.hireagogetter.com^
 ||fie.alldent-zahnzentrum-dresden.de^
@@ -443318,6 +443325,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fly.studia-online.pl^
 ||flyflightstar.com^
 ||flyingfish.whoisrepresented.org^
+||flyrighttees.com^
 ||flystranger.com^
 ||flysupercars.com^
 ||flyyoung.net^
@@ -443558,6 +443566,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||forpci3.siege-corp.com^
 ||fortbeach.com^
 ||forter.com^$third-party
+||forthsocial.com^
 ||fortnitechat.site^$all
 ||fortunatemark.com^
 ||fortune.com/api/recommendations/feedback/view/
@@ -444062,6 +444071,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||friendbuy.com^$third-party
 ||friendlycrayon.com^
 ||friendlyfold.com^
+||friendlylook.com^
 ||friends2follow.com/f2fi.php^
 ||frihcl.jothencosmetics.com^
 ||fritq.thatasset.com^
@@ -444744,6 +444754,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||garn.garnspecialisten.dk^
 ||garn.garnspecialisten.se^
 ||garn.garnspesialisten.no^
+||garterbox.com^
 ||gary.altsuperstore.com^
 ||gas-sensing.spec-sensors.com^
 ||gas.adsdomaintracking.com^
@@ -445672,6 +445683,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||globalbunjang.com/scripts/*_pixel.js
 ||globalbunjang.com/scripts/google_tag_manager.js
 ||globalcommunications.sc.com^
+||globalgloss.com^
 ||globalorders.net^
 ||globalservices.conde.digital^
 ||globalsiteanalytics.com^
@@ -486869,6 +486881,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||prlog.ru/images/counter/$third-party
 ||prmtch.com^
 ||prmuemtg.kruuse.com^
+||prmutv.co^$third-party
 ||prnetwork.de^$third-party
 ||prnx.net^$third-party
 ||prnzxf.glamira.se^
@@ -487601,6 +487614,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||px.srvcs.tumblr.com^
 ||px.staticfiles.at^$third-party
 ||px.ucweb.com^
+||px.washingtonpost.com^
 ||px.wpk.quark.cn^
 ||px.za.zaloapp.com^$third-party
 ||pxaction.com^$third-party
@@ -490346,6 +490360,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||rt.healthchoices4seniors.com^
 ||rt.healthttpure.online^
 ||rt.healthvswzkitchen.online^
+||rt.hwupgrade.it^
 ||rt.improvetechlife.com^
 ||rt.jbnaturals.com^
 ||rt.jizzy.app^
@@ -544787,6 +544802,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||workforce-optimization.insperity.com^
 ||workforcetrends.advancedtech.com^
 ||workhorsefunds.com^
+||workingeagle.com^
 ||workoperation.com^
 ||workplace.ricoh.co.uk^
 ||workplace.ricoh.de^
