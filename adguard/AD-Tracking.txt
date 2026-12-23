@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261222.2113
-! Last modified: 2026-12-22T21:13:08Z
+! Version: 20261223.0155
+! Last modified: 2026-12-23T01:55:51Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 548662
+! Total count: 548665
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -420515,6 +420515,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||autoblog.com/.api/admiral
 ||autocarinsurance.eurasc.org^
 ||autodoc.dk/securegtm/
+||autoeffort.com^
 ||autoguide.com/api/posts/*/impressions
 ||autoid.com^$third-party
 ||autoimmunity.thermo.com^
@@ -424725,7 +424726,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cdn.deporvillage.com/tracking-library/
 ||cdn.deviceinf.com^
 ||cdn.dfsdk.com^
-||cdn.diginetica.net^
+||cdn.diginetica.net/fingerprint/
 ||cdn.dminorschool.com^
 ||cdn.dopc.cz/gen/detect.png
 ||cdn.dsmcdn.com/frontend/web/production/dom-event-tracker-
@@ -426314,6 +426315,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cognito-identity.*.amazonaws.com^$domain=qr.finedinemenu.com
 ||cogxmr.travelplanet.pl^
 ||cohbjtqd.parfium.bg^
+||cohesivemind.com^
 ||cohfp.chairish.com^
 ||cohorts.boardenhance.com^
 ||coikujte.g-heat.com^
@@ -437431,6 +437433,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dogbedscentral.com^$redirect=noopjs,script
 ||dogcollarfavourbluff.com^
 ||doggy.digitalninjas.com^
+||doghunter.net^
 ||dogo.intel.cn^
 ||dogo.intel.co.jp^
 ||dogo.intel.co.kr^
@@ -547936,7 +547939,7 @@ billboard.com,deadline.com,goldderby.com,hollywoodreporter.com,nj.com,robbreport
 biologianet.com#%#//scriptlet('set-constant', 'UOLPD', 'emptyObj')
 biologianet.com#%#//scriptlet('set-constant', 'UOLPD.dataLayer', 'emptyObj')
 biologianet.com#%#//scriptlet('set-constant', '__configuredDFPTags', 'emptyObj')
-birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com#%#//scriptlet('ubo-abort-current-inline-script', 'setTimeout', 'succeedscene.com')
+birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,tasteofhome.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com#%#//scriptlet('ubo-abort-current-inline-script', 'setTimeout', 'succeedscene.com')
 bitdefender.com#$#body[style="opacity: 0;"] { opacity: 1 !important; }
 bizjournals.com##.c1-ad-sticky
 blog.fc2.com#?#.side-menu > div.sidebar-style > script[src^="//counter1.fc2.com/"]:upward(2)
