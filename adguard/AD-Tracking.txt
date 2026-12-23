@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261223.0155
-! Last modified: 2026-12-23T01:55:51Z
+! Version: 20261223.1106
+! Last modified: 2026-12-23T11:06:42Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 548665
+! Total count: 548669
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -2870,6 +2870,7 @@ $domain=nzherald.co.nz,permissions=geolocation=()
 &sst.sw_exp=
 &tag_exp=*&e=gtm.
 *$cookie=/^__ddg/,domain=premierzal.ru|gipfel.ru|karofilm.ru
+*$redirect-rule=nooptext,xmlhttprequest,domain=shokz.co.kr
 -adrevenue.appsflyersdk.com^
 -ajax.php?action=ajax-hits-counter-
 -applog*.fqnovel.com^
@@ -454810,6 +454811,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||iazwzp.lyst.com^
 ||ib-ibi.com^$third-party
 ||ib.snssdk.com^
+||ibaotv.com/xhs/c.js^
 ||ibbmfq.decameron.com^
 ||ibbmly.moneymetals.com^
 ||ibclick.stream^$third-party
@@ -480887,6 +480889,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||netratings.com^$third-party
 ||netstats.dk^$third-party
 ||netsurfconsult.com^
+||nettavisen.no^$cookie=amedia:fpbid
+||nettavisen.no^$cookie=amedia:visitid
 ||nettg.pl/store-view/api/track-page-view
 ||nettokom-lp.information.nettokom.de^
 ||netupdater.info^$third-party
