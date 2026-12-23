@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-23T01:57:08Z",
+  "generatedAt": "2026-12-23T11:09:20Z",
   "output": {
     "file": "Quantumult-X/Anti-AdTracking-QX.list",
     "raw": "https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/Quantumult-X/Anti-AdTracking-QX.list",
-    "total": 361998,
-    "bytes": 14307842,
+    "total": 362103,
+    "bytes": 14311894,
     "changed": true,
     "sortOrder": "type (host → host-suffix → host-keyword → ip-cidr → ip6-cidr → ip-asn → geoip → user-agent), then value"
   },
   "equation": {
-    "candidates": 649527,
-    "duplicates": 273807,
+    "candidates": 649657,
+    "duplicates": 273832,
     "whitelisted": 5,
     "compressed": 13717,
-    "final": 361998,
+    "final": 362103,
     "ok": true
   },
   "sources": {
@@ -37,10 +37,10 @@
     "src8": {
       "label": "AdBlock QX (217heidai)",
       "url": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockqx.conf",
-      "lines": 281396,
+      "lines": 281526,
       "comments": 9,
       "blank": 1,
-      "parsed": 281282,
+      "parsed": 281412,
       "invalid": 104,
       "invalidReasons": [
         {
@@ -59,7 +59,7 @@
           "sample": "host-suffix,fb_servpub-a.akamaihd.net,reject"
         }
       ],
-      "contribution": 281282
+      "contribution": 281412
     },
     "src9": {
       "label": "ShadowWhisperer Tracking (bare domain list)",
@@ -86,12 +86,12 @@
     "src10": {
       "label": "AdGuard Spyware filter",
       "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/refs/heads/master/filters/filter_3_Spyware/filter.txt",
-      "lines": 553404,
-      "comments": 3977,
-      "directives": 162,
+      "lines": 553413,
+      "comments": 3980,
+      "directives": 164,
       "directivesSeen": {
-        "if": 77,
-        "endif": 77,
+        "if": 78,
+        "endif": 78,
         "else": 2,
         "##": 1,
         "################": 1,
@@ -104,9 +104,9 @@
       "dropped": {
         "cosmetic": 874,
         "regex": 758,
-        "pathOrUrl": 5641,
-        "scopedModifiers": 6317,
-        "unsupportedSyntax": 406562,
+        "pathOrUrl": 5642,
+        "scopedModifiers": 6319,
+        "unsupportedSyntax": 406563,
         "invalidDomain": 247,
         "publicSuffix": 0
       },
@@ -133,7 +133,7 @@
     ]
   },
   "dedupe": {
-    "duplicates": 273807
+    "duplicates": 273832
   },
   "compression": {
     "suffixRemoved": 13717,
@@ -149,6 +149,6 @@
     "hostSamples": []
   },
   "finalByType": {
-    "host-suffix": 361998
+    "host-suffix": 362103
   }
 }
