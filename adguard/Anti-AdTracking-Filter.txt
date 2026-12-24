@@ -1,11 +1,11 @@
 !
 ! Title: Anti-AdTracking Filter (Anti-AdBlock-Filter + AD-Tracking, merged)
 ! Description: 合并 Anti-AdBlock-Filter 与 AD-Tracking 两份常规过滤器，跨源去重并再次 lint，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261224.0210
-! Last modified: 2026-12-24T02:10:26Z
+! Version: 20261224.1108
+! Last modified: 2026-12-24T11:08:27Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 728513
+! Total count: 728530
 !
 @@#.banner%20ad.$image,domain=dokuo666.blog98.fc2.com
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
@@ -11525,6 +11525,7 @@
 @@||sstats.omahasteaks.com/b/ss/
 @@||st-*.dynamicyield.com/spa/json?sec=$domain=platekompaniet.no
 @@||st-*.dynamicyield.com/st*&inHead=true&id=*&jsession=*scriptVersion=*&noConsent=
+@@||st-*.dynamicyield.com/st/$domain=platekompaniet.no
 @@||st-*.dynamicyield.com/st?$script,domain=easytoys.pl|easytoys.nl|easytoys.be|easytoys.es|easytoys.it
 @@||st-*.dynamicyield.com/st?sec=$domain=platekompaniet.no
 @@||st-eu.dynamicyield.com/st$domain=amorelie.de
@@ -13087,6 +13088,7 @@
 @@||webzjac.reg.*.com^$stealth=referrer,domain=passport.youdao.com
 @@||webzjcaptcha.reg.*.com/api/$stealth=referrer,domain=passport.youdao.com
 @@||weeab*.xyz^$stealth=referrer|ip,domain=japaneseasmr.com
+@@||wegame.com.cn/helper/$generichide
 @@||wehellas.gr^$generichide
 @@||weibo.com/api/weipan/getAds
 @@||weibo.com/share/share.php$generichide
@@ -15848,7 +15850,7 @@ $~third-party,xmlhttprequest,script,redirect-rule=nooptext,domain=zertalious.xyz
 /^https:\/\/[a-z0-9]+\.[a-z0-9]+\.[a-z]{2,3}:\d{1,6}\/[a-z]{1,3}\/\d+\?is_not=/$all
 /^https:\/\/[a-z0-9]+\.[a-z0-9]+\.[a-z]{2,3}:\d{1,6}\/bug\?i=\d+$/
 /^https:\/\/[a-z0-9]+\.[a-z0-9]+\.cfd\/\?[a-z]+=[a-zA-Z0-9+/=:_-]+$/$third-party,all,match-case
-/^https:\/\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]+\.[a-z]+\.[a-z]+\/.+\.m?js/$script,~third-party,domain=fcportables.com|filecatchers.com
+/^https:\/\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]+\.[a-z]+\.[a-z]+\//$script,~third-party,domain=fcportables.com|filecatchers.com
 /^https:\/\/[a-z]+\.com\/embed\/[a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9]\.js\?_=/$script,match-case
 /^https:\/\/[a-z]+\.com\/embed\/[a-f0-9]{32}\.js\?_=/$script,~third-party,match-case
 /^https:\/\/[a-z][a-z]+\.[a-z][a-z][a-z][a-z][a-z][a-z][a-z][a-z][a-z][a-z]+\.com\/[a-zA-Z0-9][a-zA-Z0-9][a-zA-Z0-9][a-zA-Z0-9][a-zA-Z0-9][a-zA-Z0-9][a-zA-Z0-9][a-zA-Z0-9][a-zA-Z0-9][a-zA-Z0-9]+\/[a-zA-Z][a-zA-Z][a-zA-Z][a-zA-Z][a-zA-Z]+$/$script,third-party,match-case,domain=yugenanime.tv
@@ -16555,6 +16557,7 @@ $~third-party,xmlhttprequest,script,redirect-rule=nooptext,domain=zertalious.xyz
 /analytics/clientlibs/sitecatalyst/tracking.
 /analytics/collect?
 /analytics/comscore.js
+/analytics/data-collector.
 /analytics/dist/analytics.min.js
 /analytics/embed/*
 /analytics/event$domain=~app.diagrams.net
@@ -449011,6 +449014,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||assets.velantimilano.com^
 ||assets.versus.io/js/prebid-
 ||assets.vidora.com/*/validate?api_key=
+||assets.voyado.com/jsfiles/analytics_*.min.js
 ||assets.vspatelier.com^
 ||assets.vspatelier.de^
 ||assets.webinfcdn.net/img/sponsored.gif
@@ -454300,6 +454304,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||blog.count.ly/_/batch
 ||blog.firstminutejournal.com^
 ||blog.germanos.gr/core/*/statistics.php
+||blog.hatena.ne.jp/api/log?
 ||blog.independentupdates.com^
 ||blog.insightledgerjournal.com^
 ||blog.institutorudolph.com.br^
@@ -462144,6 +462149,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||classicfern.com^
 ||classicgames.me/ads/*.html
 ||classicnotebook.com^
+||classicrank.com/api/hi?
+||classicrank.com/assets/cr-analytics.js^
 ||classicraven.com^
 ||classicsubdivide.com^
 ||classictoast.com^
@@ -465227,6 +465234,9 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||consistspouchrowan.com^
 ||conso.gransnet.com^
 ||console-telemetry.oci.oraclecloud.com^
+||console.api.aws/telemetry/
+||console.aws.a2z.com/telemetry/
+||console.aws.amazon.com/panoramaroute|
 ||console.data4.net^
 ||console.deno.com/_fresh/js/*/Posthog.js
 ||console.images.stockfeelgroup.com/ads/
@@ -469961,6 +469971,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||d2byenqwec055q.cloudfront.net^
 ||d2byrpuyl3x3q4.cloudfront.net^
 ||d2c-lp.mobilefirst.digital^
+||d2c.aws.amazon.com^
 ||d2c.dr-wack.com^
 ||d2c.ne.jp^
 ||d2c.ne.jp^$third-party
@@ -492475,6 +492486,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||finance.stockwire.de^
 ||financeads.net/tb.php$third-party
 ||financefear.com^
+||financegrab.com^
 ||financemasterpro.com/prebid-mup/
 ||financemonk.net^$replace=/'https:\/\/tpc\.googlesyndication.com\/simgad\/[\s\S]*?'/'https:\/\/assets-7pb\.pages\.dev\/img\/logoo\.png'/
 ||financepunch.com^
@@ -493671,6 +493683,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||focusameneducation.com^
 ||focuscat.com^
 ||focusednative.pro^
+||focusedrider.com^
 ||focusfitwear.com^
 ||focyjtkeuypya.online^
 ||fodgfip.fr^
@@ -508597,6 +508610,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||hashnest.com^
 ||hashtloftman.com^
 ||hashvault.pro^
+||hashvault.pro^$third-party
 ||hashzone.io^
 ||hasib.passionpicks.com.bd^
 ||hasj23h.adblock360.com^
@@ -536505,8 +536519,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||log.rutube.ru^
 ||log.scanqrcodedesign.live^
 ||log.seekda.com^
-||log.shortbread.analytics.console.aws.a2z.com^
 ||log.shortbread.aws.dev^
+||log.shortbread.console.api.aws^
 ||log.shufoo.net^
 ||log.sina.cn^
 ||log.smartclearpro.com^
@@ -536717,6 +536731,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||logoshejishi.com^
 ||logperf.vnexpress.net^
 ||logql.yahoo.co.jp^
+||logr-in.com^$third-party
 ||logr-ingest.com^
 ||logrcv.adseyeservice.com^
 ||logrcv.yunxish.com^
@@ -551063,7 +551078,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mis.ig.com/tracking/
 ||mis.maisonsoksi.com^
 ||misaglam.com^
-||misc-api.feathermc.com/*/ads/ad_units?
 ||misc.api.snaptube.app^
 ||misc.in.duokanbox.com^
 ||misc.pandora.xiaomi.com^
@@ -552320,6 +552334,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||monitoring.medizinbedarf.eu^
 ||monitoring.paw-wow.de^
 ||monitoring.rottne.com^
+||monitoring.senpai.house^
 ||monitoring.youronlinechoices.com^
 ||monitoringservice.co^
 ||monitus.net^
@@ -554878,7 +554893,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||nanopolixpro-ss.dealshopa.com^
 ||nanopress.it/lab.js
 ||nanostatistics.net/api/event^
-||nanostatistics.net/static/npw2.js
 ||nanostats.nanopress.it^
 ||naoforge.net.jumia.com.ng^
 ||naompjamdbsum.site^
@@ -556487,7 +556501,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||nhentai.com/r34games.gif
 ||nhentai.net/api/_/popunder?$popup
 ||nhentai.to/ads/
-||nhentai.to/js/combined.*.js?
 ||nhfducsgiunac.website^
 ||nhfkuabmtisjt.online^
 ||nhgbdjs.com^
@@ -561347,7 +561360,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||optistats.ovh^
 ||optiyield.opti-digital.com^
 ||optkit.com^
-||optmn.cloud/hb/
 ||optmnstr.com^
 ||optmstr.com^
 ||optnmnstr.com^
@@ -562899,6 +562911,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pa.alyverx.com^
 ||pa.belantis.de^
 ||pa.bellewaerde.be^
+||pa.cdn.uis.awsstatic.com^
 ||pa.centrefrance.com.cdn.cloudflare.net^
 ||pa.centrefrance.com^
 ||pa.cfelicio.com^
@@ -563402,6 +563415,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pannahazes.com^
 ||panneltrepak.com^
 ||panodewexyxibo.com^
+||panorama.console.api.aws/panoramaroute|
 ||panorama.wixapps.net^
 ||panoramicplane.com^
 ||panpan.org/js/google
@@ -568384,9 +568398,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||powsnbzvggnpk.site^
 ||powtertriaryl.com^
 ||powvibeo.*/ben/$subdocument,~third-party
-||powvideo.net/bon/exonat.html
-||powvideo.net/bun/$important
-||powvideo.net/js/pu*/pu*.min.js?v=
 ||poxedtigress.com^
 ||poxiao.com/template/default/images/12345.js
 ||poxorfdldbzdr.online^
@@ -591852,6 +591863,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||short.afgruppen.no^
 ||short.bitchute.com^$popup
 ||short.isdev.info^
+||shortbread.analytics.console.aws.a2z.com^
 ||shortcutacheless.com^
 ||shortcutentranceacross.com^
 ||shortener.np6.com^
@@ -598751,6 +598763,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||snack-media.com^
 ||snack.foodboom.ua^
 ||snacklink.co/js/web-script.js
+||snackmittens.com^
 ||snacksalive.com^
 ||snacktoken.com^
 ||snacktools.net/bannersnack/$domain=~bannersnack.dev
@@ -600530,6 +600543,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||spicycopy.com^
 ||spicycopy.pro^
 ||spicyframes.com^
+||spicyprints.com^
 ||spider-mich.com^
 ||spider-mich.com^$third-party
 ||spider-tracker.xiaohongshu.com^
@@ -617826,6 +617840,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||static.shop-apotheke.com/media/js/shopmonitor3.js
 ||static.shopmy.us/Affiliates/sms_aff_clicktrack.js
 ||static.site24x7rum.jp/beacon/
+||static.slatecdn.net/mixpanel/
 ||static.smi2.net^
 ||static.snapmobile.asia^
 ||static.solarwinds.com/referrer-cookie.js
@@ -630602,6 +630617,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tools.ricoh.ie^
 ||tools.ricoh.no^
 ||tools.rottne.com^
+||tools.shortbread.panorama.console.api.aws^
 ||tools.velpa.pl^
 ||toolshare.com.tr^
 ||toolslib.net/assets/custom/img/4d5/mb_leaderboard_buy.jpg
@@ -640937,7 +640953,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||umami-statistik-seven.vercel.app^
 ||umami-theta-three-24.vercel.app^
 ||umami-wispy-dream-8048.fly.dev^
-||umami.$domain=~umami.is|~umami.recipes
+||umami.$domain=~umami.is|~umami.recipes|~umami.software
 ||umami.*/script.js|$script
 ||umami.6gcloud.net^
 ||umami.aaxe.net^
@@ -707412,10 +707428,11 @@ nhentai.net#%#//scriptlet("prevent-window-open")
 nhentai.net#%#//scriptlet('set-constant', 'N_BetterJsPop.object', 'emptyObj')
 nhentai.net#%#//scriptlet('set-constant', '_n_app.popunder', 'null')
 nhentai.to###content
-nhentai.to##.container > .sw-card:has(> a[rel*="sponsored"])
+nhentai.to##.gal-slot-b
 nhentai.to##.hdr-slot-m
 nhentai.to##.site-content > a[target="_blank"] > img
 nhentai.to##.site-content:has(> a[target="_blank"]:only-child > img)
+nhentai.to##.sw-card:has(> a[rel~="sponsored"])
 nhentai.to##a[target="_blank"]#nb-band
 nhentai.to#%#//scriptlet('prevent-addEventListener', 'DOMContentLoaded', 'adsbygoogle')
 nhentai.to,boyfriend.tv,mirrored.to,strmup.*,mega4upload.com#%#//scriptlet('prevent-addEventListener', 'click', 'window.open')
@@ -711757,8 +711774,6 @@ powerleagueprodigy.com#@#ins.adsbygoogle[data-ad-slot]
 poweroutage.us##.cta-inline
 powerpyx.com##.code-block-14
 powiatowa.info#?#.jm-title-wrap > .jm-title:contains(/^REKLAMA$/)
-powvideo.net###keepFloatin
-powvideo.net##iframe[src^="//wontent.powvideo.net/apw.hh"]
 powvideo.net,streamplay.to,uxstyle.com###overlay
 powwideo.*,povvldeo.*,pouvideo.*,povwideo.*,powv1deo.*#%#//scriptlet("prevent-window-open")
 powwideo.*,powcloud.*,powstream.*,povvldeo.*,steampiay.cc,pouvideo.cc###oly
@@ -719819,6 +719834,8 @@ thecambabes.com##.head_ifr
 thecambabes.com##.navigation > ul.primary > li > a:not([href*="thecambabes.com/"])
 thecambabes.com#?#.main-content > div.content:has(> div.box > iframe[src*="sexedchat.com/"])
 thecambabes.com,celebsroulette.com,heroero.com,thebestshemalevideos.com##.block-video > .table > .opt
+thecanadianpressnews.ca#?#.tnt-content-width-container.emphasis-h3:contains(Sponsored Content)
+thecanadianpressnews.ca#?#.tnt-content-width-container.emphasis-h3:has-text(Sponsored Content)
 thecanary.co###canaryInTextAd1
 thecanary.co##.in-content-ad
 thecatcity.com##.article-page__ad-block

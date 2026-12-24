@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261224.0210
-! Last modified: 2026-12-24T02:10:03Z
+! Version: 20261224.1108
+! Last modified: 2026-12-24T11:08:03Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 548686
+! Total count: 548704
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -2052,6 +2052,7 @@
 @@||sstats.omahasteaks.com/b/ss/
 @@||st-*.dynamicyield.com/spa/json?sec=$domain=platekompaniet.no
 @@||st-*.dynamicyield.com/st*&inHead=true&id=*&jsession=*scriptVersion=*&noConsent=
+@@||st-*.dynamicyield.com/st/$domain=platekompaniet.no
 @@||st-*.dynamicyield.com/st?$script,domain=easytoys.pl|easytoys.nl|easytoys.be|easytoys.es|easytoys.it
 @@||st-*.dynamicyield.com/st?sec=$domain=platekompaniet.no
 @@||st-eu.dynamicyield.com/st$domain=amorelie.de
@@ -420106,6 +420107,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||assets.velantimilano.com^
 ||assets.versus.io/js/prebid-
 ||assets.vidora.com/*/validate?api_key=
+||assets.voyado.com/jsfiles/analytics_*.min.js
 ||assets.vspatelier.com^
 ||assets.vspatelier.de^
 ||assets.wonderluck1.cz^
@@ -422240,6 +422242,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||blog.count.ly/_/batch
 ||blog.firstminutejournal.com^
 ||blog.germanos.gr/core/*/statistics.php
+||blog.hatena.ne.jp/api/log?
 ||blog.independentupdates.com^
 ||blog.insightledgerjournal.com^
 ||blog.institutorudolph.com.br^
@@ -425667,6 +425670,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||classdojo.com/logs/
 ||classic.comunio.de/external/ct^
 ||classicnotebook.com^
+||classicrank.com/api/hi?
+||classicrank.com/assets/cr-analytics.js^
 ||classify-app-in.allawnos.com^
 ||classy-online.jp/wp-content/plugins/wp-associate-post-r2/js/click-tracking.js
 ||claudio.pkfinder.ch^
@@ -427232,6 +427237,9 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||consentag.eu^$third-party
 ||consents.ajobootcampvlab1.netbuildertraining.com^
 ||console-telemetry.oci.oraclecloud.com^
+||console.api.aws/telemetry/
+||console.aws.a2z.com/telemetry/
+||console.aws.amazon.com/panoramaroute|
 ||console.data4.net^
 ||console.rottne.com^
 ||console.undiaenlausj.com^
@@ -429615,6 +429623,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||d27s92d8z1yatv.cloudfront.net/js/jquery.jw.analitycs.js
 ||d28082025.entrelogik.com.br^
 ||d2c-lp.mobilefirst.digital^
+||d2c.aws.amazon.com^
 ||d2c.dr-wack.com^
 ||d2c.ne.jp^$third-party
 ||d2c7xlmseob604.cloudfront.net/tracker.min.js
@@ -442804,6 +442813,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||finance.siemens-info.com^
 ||finance.stockwire.de^
 ||financefear.com^
+||financegrab.com^
 ||financepunch.com^
 ||financialeducation-info.uchicago.edu^
 ||financialservices.nada.org^
@@ -443405,6 +443415,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||foco.veteranodaspromos.com.br^
 ||focus.biggsuccess.com^
 ||focus.met.vgwort.de^
+||focusedrider.com^
 ||focusfitwear.com^
 ||foffz.cameraintelligence.com^
 ||fogrm.macduggal.com^
@@ -468584,8 +468595,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||log.rmp.rakuten.co.jp^
 ||log.rutube.ru^
 ||log.scanqrcodedesign.live^
-||log.shortbread.analytics.console.aws.a2z.com^
 ||log.shortbread.aws.dev^
+||log.shortbread.console.api.aws^
 ||log.shufoo.net^
 ||log.sina.cn^
 ||log.smartclearpro.com^
@@ -479313,6 +479324,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||monitoring.medizinbedarf.eu^
 ||monitoring.paw-wow.de^
 ||monitoring.rottne.com^
+||monitoring.senpai.house^
 ||monitoring.youronlinechoices.com^
 ||monitus.net^$third-party
 ||monkey.colinjohnston.com^
@@ -483956,6 +483968,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pa.alyverx.com^
 ||pa.belantis.de^
 ||pa.bellewaerde.be^
+||pa.cdn.uis.awsstatic.com^
 ||pa.centrefrance.com.cdn.cloudflare.net^
 ||pa.centrefrance.com^
 ||pa.cfelicio.com^
@@ -484217,6 +484230,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pangrg.debeugelknaller.nl^
 ||panickypancake.com^
 ||panjabis.panjabihat.com^
+||panorama.console.api.aws/panoramaroute|
 ||panorama.wixapps.net^
 ||panoramicplane.com^
 ||panther.codyhatfield.me^
@@ -501628,6 +501642,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||shops.lids.ca^
 ||shopserver.glamourladyshop.com^
 ||shopserver.prfernandobranco.com^
+||shortbread.analytics.console.aws.a2z.com^
 ||shortener.np6.com^
 ||shovon.zelonii.com^
 ||show.afrobeatstotheworld.com^
@@ -507271,6 +507286,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||sn.www.flooringtoolsonline.co.uk^
 ||sn.www.tejalchopra.com^
 ||snack.foodboom.ua^
+||snackmittens.com^
 ||snacksalive.com^
 ||snacktoken.com^
 ||snakenecklace.com^
@@ -508194,6 +508210,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||spicevikings.com^
 ||spicy.timeflic.com^
 ||spicyframes.com^
+||spicyprints.com^
 ||spider-mich.com^$third-party
 ||spider-tracker.xiaohongshu.com^
 ||spider.capricciocolumbus.org^
@@ -533041,6 +533058,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||tools.ricoh.ie^
 ||tools.ricoh.no^
 ||tools.rottne.com^
+||tools.shortbread.panorama.console.api.aws^
 ||tools.velpa.pl^
 ||toorl.sheex.com^
 ||top-bloggers.com^$third-party
@@ -540203,7 +540221,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||umami-statistik-seven.vercel.app^
 ||umami-theta-three-24.vercel.app^
 ||umami-wispy-dream-8048.fly.dev^
-||umami.$domain=~umami.is|~umami.recipes
+||umami.$domain=~umami.is|~umami.recipes|~umami.software
 ||umami.6gcloud.net^
 ||umami.aaxe.net^
 ||umami.abrahamvillafigueroa.com^
