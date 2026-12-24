@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T21:01:06Z",
+  "checkedAt": "2026-12-24T02:10:28Z",
   "products": {
     "Anti-AdBlock-Filter.txt": {
       "file": "adguard/Anti-AdBlock-Filter.txt",
@@ -35,35 +35,35 @@
         {
           "name": "total count header",
           "ok": true,
-          "detail": "header=208004, actual=208004"
+          "detail": "header=208031, actual=208031"
         },
         {
           "name": "deterministic order (exception → network → cosmetic, lexicographic)",
           "ok": true,
-          "detail": "208004 rules in canonical order"
+          "detail": "208031 rules in canonical order"
         },
         {
           "name": "stats equation (candidates - duplicates - invalid = final)",
           "ok": true,
-          "detail": "208061 - 8 - 49 = 208004 / stats.total=208004 / equation.final=208004"
+          "detail": "208088 - 8 - 49 = 208031 / stats.total=208031 / equation.final=208031"
         },
         {
           "name": "stats total == actual rules in file",
           "ok": true,
-          "detail": "build=208004, file=208004"
+          "detail": "build=208031, file=208031"
         }
       ],
       "warnings": [],
       "header": {
         "Title": "Anti-AdBlock Filter (217heidai + anti-AD, merged)",
         "Description": "合并 217heidai AdBlock Filter 与 anti-AD for AdGuard，去重并剔除非法规则后适配 AdGuard for Windows 过滤器编辑器",
-        "Version": "20261223.2100",
-        "Last modified": "2026-12-23T21:00:21Z",
+        "Version": "20261224.0209",
+        "Last modified": "2026-12-24T02:09:43Z",
         "Expires": "6 hours",
         "Homepage": "https://github.com/karllagerfeld-cn/Ad-Tracking-Filters",
-        "Total count": "208004"
+        "Total count": "208031"
       },
-      "rules": 208004,
+      "rules": 208031,
       "syntaxErrors": [],
       "duplicates": 0,
       "lint": {
@@ -82,7 +82,7 @@
         {
           "name": "non-empty",
           "ok": true,
-          "detail": "307274 rules (min 5000)"
+          "detail": "307355 rules (min 5000)"
         },
         {
           "name": "no element-hiding rules",
@@ -127,33 +127,33 @@
         {
           "name": "total count header",
           "ok": true,
-          "detail": "header=307274, actual=307274"
+          "detail": "header=307355, actual=307355"
         },
         {
           "name": "deterministic order (exception → network → cosmetic, lexicographic)",
           "ok": true,
-          "detail": "307274 rules in canonical order"
+          "detail": "307355 rules in canonical order"
         },
         {
           "name": "stats equation (candidates - duplicates - invalid = final)",
           "ok": true,
-          "detail": "382006 - 72682 - 2050 = 307274 / stats.total=307274 / equation.final=307274"
+          "detail": "382087 - 72682 - 2050 = 307355 / stats.total=307355 / equation.final=307355"
         },
         {
           "name": "stats total == actual rules in file",
           "ok": true,
-          "detail": "build=307274, file=307274"
+          "detail": "build=307355, file=307355"
         }
       ],
       "warnings": [],
       "header": {
         "Title": "Anti-AD DNS Filter (217heidai + anti-AD, merged)",
         "Description": "合并 217heidai AdBlock DNS 与 anti-AD easylist，经 hostlist-compiler 清洗压缩，适配 AdGuard for Windows DNS 过滤器编辑器",
-        "Last modified": "2026-12-23T21:00:47Z",
+        "Last modified": "2026-12-24T02:10:08Z",
         "Expires": "6 hours",
-        "Total count": "307274"
+        "Total count": "307355"
       },
-      "rules": 307274,
+      "rules": 307355,
       "duplicates": 0,
       "samples": {
         "cosmetic": [],
@@ -206,35 +206,35 @@
         {
           "name": "total count header",
           "ok": true,
-          "detail": "header=548685, actual=548685"
+          "detail": "header=548686, actual=548686"
         },
         {
           "name": "deterministic order (exception → network → cosmetic, lexicographic)",
           "ok": true,
-          "detail": "548685 rules in canonical order"
+          "detail": "548686 rules in canonical order"
         },
         {
           "name": "stats equation (candidates - duplicates - invalid = final)",
           "ok": true,
-          "detail": "548868 - 176 - 7 = 548685 / stats.total=548685 / equation.final=548685"
+          "detail": "548869 - 176 - 7 = 548686 / stats.total=548686 / equation.final=548686"
         },
         {
           "name": "stats total == actual rules in file",
           "ok": true,
-          "detail": "build=548685, file=548685"
+          "detail": "build=548686, file=548686"
         }
       ],
       "warnings": [],
       "header": {
         "Title": "AD Tracking Filter (AdGuard Spyware filter, converted)",
         "Description": "由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器",
-        "Version": "20261223.2100",
-        "Last modified": "2026-12-23T21:00:41Z",
+        "Version": "20261224.0210",
+        "Last modified": "2026-12-24T02:10:03Z",
         "Expires": "6 hours",
         "Homepage": "https://github.com/karllagerfeld-cn/Ad-Tracking-Filters",
-        "Total count": "548685"
+        "Total count": "548686"
       },
-      "rules": 548685,
+      "rules": 548686,
       "syntaxErrors": [],
       "duplicates": 0,
       "lint": {
@@ -352,7 +352,7 @@
         {
           "name": "non-empty",
           "ok": true,
-          "detail": "361939 rules (min 100000)"
+          "detail": "362020 rules (min 100000)"
         },
         {
           "name": "no element-hiding rules",
@@ -397,33 +397,33 @@
         {
           "name": "total count header",
           "ok": true,
-          "detail": "header=361939, actual=361939"
+          "detail": "header=362020, actual=362020"
         },
         {
           "name": "deterministic order (exception → network → cosmetic, lexicographic)",
           "ok": true,
-          "detail": "361939 rules in canonical order"
+          "detail": "362020 rules in canonical order"
         },
         {
           "name": "stats equation (candidates - duplicates - invalid = final)",
           "ok": true,
-          "detail": "516846 - 142877 - 12030 = 361939 / stats.total=361939 / equation.final=361939"
+          "detail": "516927 - 142877 - 12030 = 362020 / stats.total=362020 / equation.final=362020"
         },
         {
           "name": "stats total == actual rules in file",
           "ok": true,
-          "detail": "build=361939, file=361939"
+          "detail": "build=362020, file=362020"
         }
       ],
       "warnings": [],
       "header": {
         "Title": "Anti-AdTracking DNS Filter (Anti-Adblock-Dns + SW-Tracking, merged)",
         "Description": "合并 Anti-Adblock-Dns 与 SW-Tracking 两份 DNS 过滤器，跨源去重并做父域压缩，适配 AdGuard for Windows DNS 过滤器编辑器",
-        "Last modified": "2026-12-23T21:00:57Z",
+        "Last modified": "2026-12-24T02:10:18Z",
         "Expires": "6 hours",
-        "Total count": "361939"
+        "Total count": "362020"
       },
-      "rules": 361939,
+      "rules": 362020,
       "duplicates": 0,
       "samples": {
         "cosmetic": [],
@@ -476,35 +476,35 @@
         {
           "name": "total count header",
           "ok": true,
-          "detail": "header=728485, actual=728485"
+          "detail": "header=728513, actual=728513"
         },
         {
           "name": "deterministic order (exception → network → cosmetic, lexicographic)",
           "ok": true,
-          "detail": "728485 rules in canonical order"
+          "detail": "728513 rules in canonical order"
         },
         {
           "name": "stats equation (candidates - duplicates - invalid = final)",
           "ok": true,
-          "detail": "756689 - 28204 - 0 = 728485 / stats.total=728485 / equation.final=728485"
+          "detail": "756717 - 28204 - 0 = 728513 / stats.total=728513 / equation.final=728513"
         },
         {
           "name": "stats total == actual rules in file",
           "ok": true,
-          "detail": "build=728485, file=728485"
+          "detail": "build=728513, file=728513"
         }
       ],
       "warnings": [],
       "header": {
         "Title": "Anti-AdTracking Filter (Anti-AdBlock-Filter + AD-Tracking, merged)",
         "Description": "合并 Anti-AdBlock-Filter 与 AD-Tracking 两份常规过滤器，跨源去重并再次 lint，适配 AdGuard for Windows 过滤器编辑器",
-        "Version": "20261223.2101",
-        "Last modified": "2026-12-23T21:01:05Z",
+        "Version": "20261224.0210",
+        "Last modified": "2026-12-24T02:10:26Z",
         "Expires": "6 hours",
         "Homepage": "https://github.com/karllagerfeld-cn/Ad-Tracking-Filters",
-        "Total count": "728485"
+        "Total count": "728513"
       },
-      "rules": 728485,
+      "rules": 728513,
       "syntaxErrors": [],
       "duplicates": 0,
       "lint": {
