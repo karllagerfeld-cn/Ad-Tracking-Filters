@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261224.1108
-! Last modified: 2026-12-24T11:08:03Z
+! Version: 20261224.2059
+! Last modified: 2026-12-24T20:59:23Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 548704
+! Total count: 548715
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -417600,6 +417600,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||api.atelierafapicolotto.com.br^
 ||api.atlassian.com/metal/ingest
 ||api.atmosvere.eu/api/*/traffic/*/collect-update
+||api.atomicmail.io/v*/nudges/visit
+||api.atomicmail.io/v*/users/analytics/
 ||api.atrax.com.br^
 ||api.atriadedoconstrutor.com.br^
 ||api.auchan.fr/tracking/
@@ -444085,6 +444087,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||friendlylook.com^
 ||friends2follow.com/f2fi.php^
 ||frihcl.jothencosmetics.com^
+||friskyfever.com^
 ||fritq.thatasset.com^
 ||friwft.vox.pl^
 ||frkdu.minibardelivery.com^
@@ -444259,6 +444262,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||functionalfeather.com^
 ||functions.raabkarcher.de^
 ||fund.eloqua.org^
+||fundguidebook.com^
 ||fundraising.centuryresources.com^
 ||fundraising.vogelschutz-komitee.de^
 ||funil.webjasper.com.br^
@@ -444269,6 +444273,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||funneld.com^$third-party
 ||funny.grupomontalvao.com.br^
 ||funny.shopvalley.fr^
+||funnyhobby.com^
 ||funoverbored.com^
 ||funoverflow.com^
 ||funsdata.com^
@@ -470029,6 +470034,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||manomano.de^$cookie=mm_visitor_id
 ||manoramaonline.com/acd/api/*/authorize/json?brand=*&ev_sid=
 ||manrm.greencompassglobal.com^
+||mansempire.com^
 ||manufacturing.autodeskcommunications.com^
 ||manus-analytics.com^
 ||manychat.com/analytics/event
@@ -481163,6 +481169,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||next.rikunabi.com/rnc/contents/pub/common/js/I2A.js
 ||nextclick.pl^$third-party
 ||nextech.sk/site/visitStore/
+||nextfemale.com^
 ||nextjscms-sgtm-staging.1800gotjunk.com^
 ||nextjscms-sgtm.1800gotjunk.com^
 ||nextsmarty.com^
@@ -486461,6 +486468,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pos.baidu.com^
 ||posgrados-unisabana-edu-co-1207474081.p04.elqsandbox.com^
 ||posgrados.unisabana.edu.co^
+||poshtubs.com^
 ||positional-bucket.com^
 ||positional.ai^
 ||positiva.limpacrm.com.br^
@@ -490108,6 +490116,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||rota.joaoescalante.com.br^
 ||roterfaden.naehmaschinen.com^
 ||roterfaden.naehwelt-flach.de^
+||rotproof.com^
 ||rottenray.com^
 ||rotunda.ncsl.org^
 ||rou.video/js/yd.js
@@ -501655,6 +501664,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||show.revico.jp/providejs/revico_tracking.js
 ||show.revico.jp/providejs/tagmanager.js
 ||show.tissueworld.com^
+||showntour.com^
 ||shows.anticipate-event.com^
 ||shows.anticipate-london.com^
 ||showsteel.com^
@@ -542666,6 +542676,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||voicendata.com/static/js/*_gtag_publisher.js
 ||voicepins.com^
 ||voicewinds.com^
+||voidcolor.com^
 ||voidgoo.com^
 ||voipytecnologia.net.mydays.de^
 ||voiqe.nursinghomeabusecenter.com^
