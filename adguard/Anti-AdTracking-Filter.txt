@@ -1,11 +1,11 @@
 !
 ! Title: Anti-AdTracking Filter (Anti-AdBlock-Filter + AD-Tracking, merged)
 ! Description: 合并 Anti-AdBlock-Filter 与 AD-Tracking 两份常规过滤器，跨源去重并再次 lint，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261225.0204
-! Last modified: 2026-12-25T02:04:21Z
+! Version: 20261225.1117
+! Last modified: 2026-12-25T11:17:26Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 731331
+! Total count: 731341
 !
 @@#.banner%20ad.$image,domain=dokuo666.blog98.fc2.com
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
@@ -4151,6 +4151,7 @@
 @@||dcode.fr^$generichide
 @@||dd.auspost.com.au/tags.js$script,~third-party
 @@||dd.blackhawknetwork.com.first-party-js.datadome.co^$domain=redeem.rewardlink.com
+@@||dd.blackhawknetwork.com/tags.js$script,domain=kegsteakhouse.cashstar.com
 @@||dd.goflink.com.first-party-js.datadome.co^$domain=goflink.com
 @@||dd.jaycar.com.au.first-party-js.datadome.co^$script,third-party,domain=jaycar.com.au
 @@||dd.qa.moneygram.com.first-party-js.datadome.co^$script,xmlhttprequest,domain=moneygram.com
@@ -12465,7 +12466,7 @@
 @@||t.huv.kr/thumb_crop_resize.php$stealth=referrer
 @@||t.propbn.com/redirect/?spot_id=$domain=proporn.com
 @@||t2.hulu.com/*/adinteraction^$domain=player.hulu.com
-@@||t24yedekyayin36.xyz/*.jpg$stealth=referrer,domain=taraftarium24bjk41.com
+@@||t24yedekyayin36.xyz/*.jpg$stealth=referrer,domain=taraftarium24bjk43.com
 @@||t7z.cupid.iqiyi.com/mixer$domain=iqiyi.com
 @@||tab.gladly.io/newtab/|$document,subdocument
 @@||tab.gladly.io/newtab/|$document,subdocument,badfilter
@@ -496545,6 +496546,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fullerton-app.hotdoc.com.au^
 ||fullfoetus.com^
 ||fulllab.com.br^
+||fullpeek.com^
 ||fullrestore.net^
 ||fullscreen.nz/v1/tracking/$domain=threenow.co.nz
 ||fullstacknir.com^
@@ -496592,6 +496594,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fundraiseup.com^
 ||fundraising.centuryresources.com^
 ||fundraising.vogelschutz-komitee.de^
+||fundsrevealed.com^
 ||fundsruffianfollows.com^
 ||funeraltimes.com/databaseimages/adv_
 ||funeraltimes.com/images/Banner-ad
@@ -498643,7 +498646,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||georgianagarrisontired.com^
 ||georgianamortalemployed.com^
 ||georiot.com^
-||georiot.com^$third-party
 ||geoservice.curse.com^
 ||geosvc.globalmailer.com^
 ||geotags.refinery89.com^
@@ -502747,6 +502749,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gtagmax.stape.dev^
 ||gtags.net^
 ||gtagstape.myyogateacher.com^
+||gtahub.st/_r/api/track|
 ||gtapbudizfedw.site^
 ||gtbdhr.com^
 ||gtbihltbcdngv.online^
@@ -567847,6 +567850,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pix.telekom-dienste.de^
 ||pix.telekom.com^
 ||pix.telekom.de^
+||pix11.com/CvbtpUrj/init.js
 ||pix2.services.tvn.pl^
 ||pixabay.com/static/img/publisher/*_ad_
 ||pixabay.com^$cookie=anonymous_user_id
@@ -570786,6 +570790,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||privy.com^
 ||privymktg.com^
 ||privymktg.com^$third-party
+||privyrecords.com^
 ||prizingupfurl.com^
 ||prjjk.braincare-usa.com^
 ||prjlikkwstrkl.website^
@@ -576350,6 +576355,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||reddwarf.till-sanders.de^
 ||redeamazoniaazul.org^
 ||redeemcontagiontransmitted.com^
+||redefinethe.net^
 ||redexecs.com^
 ||redfast.com/ping/
 ||redfastlabs.com^
@@ -583467,6 +583473,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||screen13.com/publishers/
 ||screen13.com^
 ||screen13.com^$image
+||screenandhire.com^
 ||screenhurtfuldelicatessen.com^
 ||screenov.site^$popup
 ||screenphotos.com^
@@ -624215,6 +624222,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||summer.meblemakarowski.pl^
 ||summerhamster.com^
 ||summerobject.com^
+||summerroofer.com^
 ||summertisaridicu.org^
 ||summit.edm.globalsources.com^
 ||summit.ubm-licensing.com^
@@ -692325,7 +692333,6 @@ fapeza.com#$#.superberb { display: none !important; }
 fapfolder.club##.global-promo-banner
 fapfolder.club##.hbanner
 fapfolder.club##a[href^="https://adsbrothermonnk"]
-fapfolder.club##a[href^="https://adsbrothermonnk.lat/"]
 fapfolder.club##a[href^="https://undress.cc/"]
 fapfolder.club##a[href^="https://www.kc4xmp9o.com/"]
 fapgoat.com##.col-asside > .asside-thumb[data-live]
@@ -695525,6 +695532,8 @@ geenius.ee##div[class^="ad-geenius-"]
 geenius.ee#%#//scriptlet("set-constant", "advanced_ads_ready", "noopFunc")
 geinoukame.com##.ninja-recommend-block + br
 geinoukame.com##.ninja-recommend-block + hr
+geiriadur.ac.uk#%#//scriptlet('set-constant', 'get_fingerprint', 'noopFunc')
+geiriadur.ac.uk#%#//scriptlet('trusted-set-constant', 'fingerprint', '{"md5hash":"00000000000000000000000000000000"}')
 gekso.xyz#?#.content > div.grid > div.item:has(> div.oi > iframe[src^="//a.realsrv.com/"])
 gelbooru.com##.footerAd
 gelbooru.com##.footerAd2
@@ -696823,6 +696832,7 @@ gtaforums.com##div[style^="text-align: center; margin: 0px 0px 10px;"]
 gtagarage.com##.ads-playwire-container-250h
 gtagarage.com##.loonybin td > div[style="height: 90px; text-align: center; margin: 10px 0px;"]
 gtagarage.com##div[class^="ads-playwire-container-"]
+gtahub.st##.gt-prose
 gtainside.com#?#.col-lg-4 > .bar_container > .bar_headline:contains(/^Advertising$/):upward(1)
 gtainside.com#?#.container > .col-sm-6:has(> .box_grey.ad)
 gtainside.com#?#.container > .row > .col-sm-6:has(> .box_grey.ad)

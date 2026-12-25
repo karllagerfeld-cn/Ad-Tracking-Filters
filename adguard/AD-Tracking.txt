@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261224.2059
-! Last modified: 2026-12-24T20:59:23Z
+! Version: 20261225.1117
+! Last modified: 2026-12-25T11:17:03Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 548715
+! Total count: 548723
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -444243,6 +444243,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fulcvivy.bernies.store^
 ||fulcvivy.trybernie.com^
 ||full-count.jp/ssc.min.js
+||fullpeek.com^
 ||fullrestore.net^
 ||fullstory.com/s/fs.js^
 ||fullstory.com^$third-party
@@ -444265,6 +444266,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||fundguidebook.com^
 ||fundraising.centuryresources.com^
 ||fundraising.vogelschutz-komitee.de^
+||fundsrevealed.com^
 ||funil.webjasper.com.br^
 ||funkpit.com^
 ||funnel.olivegroveoundle.co.uk^
@@ -445116,7 +445118,6 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||geoloc*.geostats.ovh^
 ||geoloc*.geovisite.ovh^
 ||geoplugin.net^
-||georiot.com^$third-party
 ||geoservice.curse.com^
 ||geosvc.globalmailer.com^
 ||geotags.refinery89.com^
@@ -447059,6 +447060,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||gtagisnofun.stape.events^
 ||gtagmax.stape.dev^
 ||gtagstape.myyogateacher.com^
+||gtahub.st/_r/api/track|
 ||gtbpy.jennikayne.com^
 ||gtbvre.vapza.com.br^
 ||gtcntr.enamya.me^
@@ -486895,6 +486897,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||privateclient.hubinternational.com^
 ||privatestats.whatsapp.net^
 ||privymktg.com^$third-party
+||privyrecords.com^
 ||prjjk.braincare-usa.com^
 ||prkhda.ezakaz.ru^
 ||prktrf.fashionfriends.ch^
@@ -489029,6 +489032,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||redditmedia.com/gtm?id=
 ||redditstatic.com/ads/pixel.js
 ||reddwarf.till-sanders.de^
+||redefinethe.net^
 ||redexecs.com^
 ||redfast.com/ping/
 ||redirect.prod.experiment.routing.cloudfront.aws.a2z.com/x.png
@@ -493012,6 +493016,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||screechingfurniture.com^
 ||screechingstocking.com^
 ||screechingstove.com^
+||screenandhire.com^
 ||screenphotos.com^
 ||screenrant.com/strpixel.png
 ||screensaversplanet.com/js/analytics.js
@@ -528020,6 +528025,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||summary.bookoffonline.co.jp^
 ||summer.meblemakarowski.pl^
 ||summerobject.com^
+||summerroofer.com^
 ||summit.edm.globalsources.com^
 ||summit.ubm-licensing.com^
 ||sumo.com/api/event/
@@ -548191,6 +548197,8 @@ gala.com#%#//scriptlet('set-local-storage-item', '_gal1', '$remove$')
 gazetadopovo.com.br##section[class^="pianoRecommender"]
 geinoukame.com##.ninja-recommend-block + br
 geinoukame.com##.ninja-recommend-block + hr
+geiriadur.ac.uk#%#//scriptlet('set-constant', 'get_fingerprint', 'noopFunc')
+geiriadur.ac.uk#%#//scriptlet('trusted-set-constant', 'fingerprint', '{"md5hash":"00000000000000000000000000000000"}')
 gendai.media#?#.elementSectionHeadingsWithSuffix:has(+ div[id^="taboola-below-article-thumbnails-gendai_biz-desktop"])
 getmatch.ru#%#//scriptlet('set-local-storage-item', 'ca_landing_anon_id', '$remove$')
 giga.chat#%#//scriptlet('set-local-storage-item', '/DEVICE_ID/', '$remove$')
