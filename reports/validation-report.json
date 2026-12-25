@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T11:17:27Z",
+  "checkedAt": "2026-12-25T21:02:53Z",
   "products": {
     "Anti-AdBlock-Filter.txt": {
       "file": "adguard/Anti-AdBlock-Filter.txt",
@@ -20,7 +20,7 @@
         {
           "name": "aglint (AdGuard syntax)",
           "ok": true,
-          "detail": "errors=0, fatal=0, warnings=1, allowed-false-positives=4"
+          "detail": "errors=0, fatal=0, warnings=0, allowed-false-positives=4"
         },
         {
           "name": "duplicates",
@@ -35,41 +35,41 @@
         {
           "name": "total count header",
           "ok": true,
-          "detail": "header=210883, actual=210883"
+          "detail": "header=208055, actual=208055"
         },
         {
           "name": "deterministic order (exception → network → cosmetic, lexicographic)",
           "ok": true,
-          "detail": "210883 rules in canonical order"
+          "detail": "208055 rules in canonical order"
         },
         {
           "name": "stats equation (candidates - duplicates - invalid = final)",
           "ok": true,
-          "detail": "210941 - 8 - 50 = 210883 / stats.total=210883 / equation.final=210883"
+          "detail": "208113 - 8 - 50 = 208055 / stats.total=208055 / equation.final=208055"
         },
         {
           "name": "stats total == actual rules in file",
           "ok": true,
-          "detail": "build=210883, file=210883"
+          "detail": "build=208055, file=208055"
         }
       ],
       "warnings": [],
       "header": {
         "Title": "Anti-AdBlock Filter (217heidai + anti-AD, merged)",
         "Description": "合并 217heidai AdBlock Filter 与 anti-AD for AdGuard，去重并剔除非法规则后适配 AdGuard for Windows 过滤器编辑器",
-        "Version": "20261225.1116",
-        "Last modified": "2026-12-25T11:16:42Z",
+        "Version": "20261225.2102",
+        "Last modified": "2026-12-25T21:02:26Z",
         "Expires": "6 hours",
         "Homepage": "https://github.com/karllagerfeld-cn/Ad-Tracking-Filters",
-        "Total count": "210883"
+        "Total count": "208055"
       },
-      "rules": 210883,
+      "rules": 208055,
       "syntaxErrors": [],
       "duplicates": 0,
       "lint": {
         "errorCount": 0,
         "fatalErrorCount": 0,
-        "warningCount": 1
+        "warningCount": 0
       },
       "ok": true
     },
@@ -206,35 +206,35 @@
         {
           "name": "total count header",
           "ok": true,
-          "detail": "header=548723, actual=548723"
+          "detail": "header=547899, actual=547899"
         },
         {
           "name": "deterministic order (exception → network → cosmetic, lexicographic)",
           "ok": true,
-          "detail": "548723 rules in canonical order"
+          "detail": "547899 rules in canonical order"
         },
         {
           "name": "stats equation (candidates - duplicates - invalid = final)",
           "ok": true,
-          "detail": "548906 - 176 - 7 = 548723 / stats.total=548723 / equation.final=548723"
+          "detail": "548080 - 174 - 7 = 547899 / stats.total=547899 / equation.final=547899"
         },
         {
           "name": "stats total == actual rules in file",
           "ok": true,
-          "detail": "build=548723, file=548723"
+          "detail": "build=547899, file=547899"
         }
       ],
       "warnings": [],
       "header": {
         "Title": "AD Tracking Filter (AdGuard Spyware filter, converted)",
         "Description": "由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器",
-        "Version": "20261225.1117",
-        "Last modified": "2026-12-25T11:17:03Z",
+        "Version": "20261225.2102",
+        "Last modified": "2026-12-25T21:02:37Z",
         "Expires": "6 hours",
         "Homepage": "https://github.com/karllagerfeld-cn/Ad-Tracking-Filters",
-        "Total count": "548723"
+        "Total count": "547899"
       },
-      "rules": 548723,
+      "rules": 547899,
       "syntaxErrors": [],
       "duplicates": 0,
       "lint": {
@@ -461,7 +461,7 @@
         {
           "name": "aglint (AdGuard syntax)",
           "ok": true,
-          "detail": "errors=0, fatal=0, warnings=1, allowed-false-positives=10"
+          "detail": "errors=0, fatal=0, warnings=0, allowed-false-positives=10"
         },
         {
           "name": "duplicates",
@@ -476,41 +476,41 @@
         {
           "name": "total count header",
           "ok": true,
-          "detail": "header=731341, actual=731341"
+          "detail": "header=727870, actual=727870"
         },
         {
           "name": "deterministic order (exception → network → cosmetic, lexicographic)",
           "ok": true,
-          "detail": "731341 rules in canonical order"
+          "detail": "727870 rules in canonical order"
         },
         {
           "name": "stats equation (candidates - duplicates - invalid = final)",
           "ok": true,
-          "detail": "759606 - 28265 - 0 = 731341 / stats.total=731341 / equation.final=731341"
+          "detail": "755954 - 28084 - 0 = 727870 / stats.total=727870 / equation.final=727870"
         },
         {
           "name": "stats total == actual rules in file",
           "ok": true,
-          "detail": "build=731341, file=731341"
+          "detail": "build=727870, file=727870"
         }
       ],
       "warnings": [],
       "header": {
         "Title": "Anti-AdTracking Filter (Anti-AdBlock-Filter + AD-Tracking, merged)",
         "Description": "合并 Anti-AdBlock-Filter 与 AD-Tracking 两份常规过滤器，跨源去重并再次 lint，适配 AdGuard for Windows 过滤器编辑器",
-        "Version": "20261225.1117",
-        "Last modified": "2026-12-25T11:17:26Z",
+        "Version": "20261225.2102",
+        "Last modified": "2026-12-25T21:02:52Z",
         "Expires": "6 hours",
         "Homepage": "https://github.com/karllagerfeld-cn/Ad-Tracking-Filters",
-        "Total count": "731341"
+        "Total count": "727870"
       },
-      "rules": 731341,
+      "rules": 727870,
       "syntaxErrors": [],
       "duplicates": 0,
       "lint": {
         "errorCount": 0,
         "fatalErrorCount": 0,
-        "warningCount": 1
+        "warningCount": 0
       },
       "ok": true
     }
