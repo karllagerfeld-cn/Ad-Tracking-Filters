@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261225.2102
-! Last modified: 2026-12-25T21:02:37Z
+! Version: 20261226.0158
+! Last modified: 2026-12-26T01:58:49Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 547899
+! Total count: 547901
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -453295,6 +453295,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||hey.tanqueo.com^
 ||heyaxr.fashiondays.bg^
 ||heycomputers.com^
+||heycrate.com^
 ||heyhotshots.com^
 ||heymatic.com^$third-party
 ||heyss.azopy.com.au^
@@ -536867,6 +536868,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||trail.thomsonreuters.in^
 ||trailhead.malt.org^
 ||trailheadapp.com^$third-party
+||trailsec.com^
 ||train.jtryonconsulting.com^
 ||training.hager.co.uk^
 ||training.hager.com^
