@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261226.1046
-! Last modified: 2026-12-26T10:46:48Z
+! Version: 20261226.1952
+! Last modified: 2026-12-26T19:52:31Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 547904
+! Total count: 547912
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -413994,6 +413994,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||ahaber.com.tr^$cookie=VideoSessionId
 ||ahachi.dietnavi.com^
 ||ahachi.dreamdenki.jp^
+||ahaphim.com^
 ||ahasde.megafood.com^
 ||ahatm12od.top^
 ||ahbyjm.fiever.com.br^
@@ -420103,6 +420104,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||assinatura.marketingbmg.bancobmg.com.br^
 ||assist.jdlighting.com.au^
 ||assistancetrack.changehealthcare.com^
+||assistingauto.com^
 ||association.locktonaffinity.net^
 ||assoctrac.com^$third-party
 ||asssyy.icook.hk^
@@ -421117,6 +421119,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||batcave.biz/p/script.js
 ||batchlogging*-eu.truecaller.com^
 ||batchlogging*-noneu.truecaller.com^
+||bathchannel.com
+||bathchannel.com^
 ||batmobile.com.tw^$third-party
 ||bats.video.yahoo.com^
 ||batsavcdn.ksmobile.net^
@@ -454480,6 +454484,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||icboasol.legendarylootlocker.com^
 ||icclient.rottne.com^
 ||icdtet.sportnetit.com^
+||icebinder.com^
 ||icecat.biz/stats/scripts/live-stats.js
 ||iceglamk.aoworkwear.dk^
 ||iceglamk.aoworkwear.se^
@@ -460021,6 +460026,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||laser.pelanbali.com^
 ||laserstat.com^$third-party
 ||lashoko-ss.checkoutera.com^
+||lashparlor.com^
 ||lasicka.chranimeprirodu.cz^
 ||lasicka.hnutiduha.cz^
 ||lasioy.lafarmaciaonline.com^
@@ -469534,6 +469540,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||manaus2026.ondec.com.br^
 ||manauslidera2026.ondec.com.br^
 ||manchestereveningnews.co.uk^$cookie=TM_ga_clientId
+||mandalafairy.com^
 ||mandc.pwc.no^
 ||mandibula.resettfitness.com.br^
 ||mandrill.castingcollective.net^
@@ -479966,6 +479973,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||naruk.saintluciferspice.com^
 ||narwhal.bounty.studio^
 ||nas.adpinfo.com^
+||nasubi-no-oniwa.com/daitai/measure.js
 ||natal.portoalegreencantada.com.br^
 ||natasha.bulkbookstore.com^
 ||nate.com/stat/
