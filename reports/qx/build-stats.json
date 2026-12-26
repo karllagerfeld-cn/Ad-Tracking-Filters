@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-25T21:06:00Z",
+  "generatedAt": "2026-12-26T02:00:39Z",
   "output": {
     "file": "Quantumult-X/Anti-AdTracking-QX.list",
     "raw": "https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/Quantumult-X/Anti-AdTracking-QX.list",
-    "total": 363794,
-    "bytes": 14376753,
+    "total": 363956,
+    "bytes": 14382215,
     "changed": true,
     "sortOrder": "type (host → host-suffix → host-keyword → ip-cidr → ip6-cidr → ip-asn → geoip → user-agent), then value"
   },
   "equation": {
-    "candidates": 651522,
-    "duplicates": 273981,
+    "candidates": 652471,
+    "duplicates": 274766,
     "whitelisted": 5,
-    "compressed": 13742,
-    "final": 363794,
+    "compressed": 13744,
+    "final": 363956,
     "ok": true
   },
   "sources": {
     "src7": {
       "label": "anti-AD for Quantumult X (privacy-protection-tools)",
       "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-quanx.txt",
-      "lines": 104586,
+      "lines": 105435,
       "comments": 4,
       "blank": 1,
-      "parsed": 104578,
+      "parsed": 105427,
       "invalid": 3,
       "invalidReasons": [
         {
@@ -32,15 +32,15 @@
           "sample": "host-suffix,0emm.com,reject"
         }
       ],
-      "contribution": 104578
+      "contribution": 105427
     },
     "src8": {
       "label": "AdBlock QX (217heidai)",
       "url": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockqx.conf",
-      "lines": 284152,
+      "lines": 284250,
       "comments": 9,
       "blank": 1,
-      "parsed": 284038,
+      "parsed": 284136,
       "invalid": 104,
       "invalidReasons": [
         {
@@ -59,7 +59,7 @@
           "sample": "host-suffix,fb_servpub-a.akamaihd.net,reject"
         }
       ],
-      "contribution": 284038
+      "contribution": 284136
     },
     "src9": {
       "label": "ShadowWhisperer Tracking (bare domain list)",
@@ -86,7 +86,7 @@
     "src10": {
       "label": "AdGuard Spyware filter",
       "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/refs/heads/master/filters/filter_3_Spyware/filter.txt",
-      "lines": 552651,
+      "lines": 552653,
       "comments": 3987,
       "directives": 164,
       "directivesSeen": {
@@ -99,7 +99,7 @@
         "safari_cb_affinity": 2
       },
       "blank": 15,
-      "domains": 128069,
+      "domains": 128071,
       "exceptions": 12,
       "dropped": {
         "cosmetic": 876,
@@ -118,7 +118,7 @@
         "invalidDomain": "||logws*.ati-host.net^",
         "pathOrUrl": "||hentaitoon.tv/api/track"
       },
-      "contribution": 128069
+      "contribution": 128071
     }
   },
   "whitelist": {
@@ -133,12 +133,12 @@
     ]
   },
   "dedupe": {
-    "duplicates": 273981
+    "duplicates": 274766
   },
   "compression": {
-    "suffixRemoved": 13742,
+    "suffixRemoved": 13744,
     "hostRemoved": 0,
-    "totalRemoved": 13742,
+    "totalRemoved": 13744,
     "suffixSamples": [
       "appimg.0575bbs.com",
       "pic.0597kk.com",
@@ -149,6 +149,6 @@
     "hostSamples": []
   },
   "finalByType": {
-    "host-suffix": 363794
+    "host-suffix": 363956
   }
 }
