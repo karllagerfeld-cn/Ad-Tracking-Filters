@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261227.0109
-! Last modified: 2026-12-27T01:09:24Z
+! Version: 20261227.1054
+! Last modified: 2026-12-27T10:54:25Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 547916
+! Total count: 547920
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -437447,6 +437447,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dr.palloncinogastrico.it^
 ||dr.raviveplasticsurgery.com^
 ||dra.dragonwash.ro^
+||draftsbox.com^
 ||dragate-in-dc.heytapmobile.com^
 ||dragate.dc.oppomobile.com^
 ||dragcal.com^
@@ -485559,6 +485560,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||play.vidyard.com/api/metrics
 ||playbook.convio.com^
 ||playbrain.io/analytics/
+||playdynamo.com^
 ||playep.pro/pl/vendor/stat.min.js
 ||player-analytics.mp.lura.live^
 ||player-api.instaread.co/api/metrics/
@@ -493164,6 +493166,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||seniorliving.wyndemerelcs.com^
 ||seniors.fairportbaptisthomes.org^
 ||senlvg.secretsdujeu.com^
+||senscal.com^
 ||sense.wearerasa.com^
 ||senser.the-wote.com^
 ||sensor.aqhg.online^
@@ -507771,6 +507774,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||sptga.laduree.com^
 ||sptva.cancoq.com.br^
 ||sptva.rioestacion.app.br^
+||spudgap.com^
 ||spuhsswm.smiletrain.ph^
 ||spuriousair.com^
 ||spurioussquirrel.com^
