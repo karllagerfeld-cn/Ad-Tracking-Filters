@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261227.1054
-! Last modified: 2026-12-27T10:54:25Z
+! Version: 20261227.2019
+! Last modified: 2026-12-27T20:19:13Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 547920
+! Total count: 547927
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -421364,6 +421364,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bear.jake.nyc^
 ||bear.modulr.design^
 ||beastbook.net^
+||beasthabits.com^
 ||beat.yourtv.jp^
 ||beats.churchdesk.com^
 ||beautifulrope.com^
@@ -421910,6 +421911,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||bidder.mdspinc.com^
 ||bidderstack.com^
 ||bidef.sokolovelaw.com^
+||bidfall.com^
 ||bidmachine.io^
 ||bidpapers.com^
 ||bidr.io^
@@ -425913,6 +425915,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||cloudjumbo.com^
 ||cloudmetrics.xenforo.com^
 ||cloudninefresh.com^
+||cloudroute.net^
 ||clouds.stapepeople.com^
 ||cloudx.io^
 ||clovehall.com^
@@ -471357,6 +471360,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||mars.reachkit.ai^
 ||marsflag.com/mf2file/site/ext/tr.js
 ||marsnextdoor.com^
+||marsnextstop.com^
 ||marsupial.dbcontractingltd.ca^
 ||marsupial.kymellis.co^
 ||martech.condenastdigital.com^
@@ -479495,6 +479499,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||music.apple.com/assets/mt-client-logger-core.
 ||music.bugs.co.kr/js/log/
 ||music.tunecore.com^
+||musicactivists.com^
 ||musically.com/wp-content/plugins/jetpack/jetpack_vendor/automattic/woocommerce-analytics
 ||musiccounter.ru^$third-party
 ||musicenforcer.com^
@@ -479947,6 +479952,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||nahrnly.tuningsupply.com^
 ||naia.makanacharters.com^
 ||naiegdej.najad.se^
+||nailcal.com^
 ||naillearn.com^
 ||nailsome.marketing-tech.io^
 ||naim.obs-solutions.fi^
@@ -480319,6 +480325,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||nepveu.outstore.com.br^
 ||nerdsheaven.de/api/hinweis|
 ||nerdworldcon.com^
+||nerdyflair.com^
 ||nerkj.mrantenna.com.au^
 ||nerldv.ullapopken.pl^
 ||nervocuremax.saudeeprazer.com.br^
