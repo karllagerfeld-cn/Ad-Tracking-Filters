@@ -1,11 +1,11 @@
 !
 ! Title: AD Tracking Filter (AdGuard Spyware filter, converted)
 ! Description: 由 AdGuard Spyware filter 转换清洗而来：展开平台条件、剔除非法与 DNS 专属规则，适配 AdGuard for Windows 过滤器编辑器
-! Version: 20261226.1952
-! Last modified: 2026-12-26T19:52:31Z
+! Version: 20261227.0109
+! Last modified: 2026-12-27T01:09:24Z
 ! Expires: 6 hours
 ! Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-! Total count: 547912
+! Total count: 547916
 !
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
 @@$cookie=_pcus,domain=buerstaedter-zeitung.de|allgemeine-zeitung.de|lampertheimer-zeitung.de|echo-online.de|main-spitze.de|wiesbadener-kurier.de|wormser-zeitung.de|mittelhessen.de|ruhrnachrichten.de
@@ -443957,6 +443957,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||funstage.com^$third-party
 ||funtoyplanet.com^
 ||funtoyplanet.com^$redirect=noopjs,script
+||funwithamber.com^
 ||fuooms.aetrex.com^
 ||fuoqr.comfortorthowear.com^
 ||fupa.net/fupa/api.php?p=besucher_klick
@@ -460386,6 +460387,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||les.kup-drevo.cz^
 ||lespresso.it/js/gtm-helper.js
 ||lespresso.it/js/usercentrics-helper.js
+||lessongoods.com^
 ||lessonsnetwork.com^
 ||let.lansumelena.com^
 ||let1.devialet.com^
@@ -460692,6 +460694,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||linkedin.com/sensorCollect/?action=
 ||linkinprofile.com/api/v1/raw_page_view_stats
 ||linkmil.com^
+||linkpremiere.com^
 ||linkpulse.com^$third-party
 ||links.asbury.org^
 ||links.banking.scottishwidows.co.uk^
@@ -527085,6 +527088,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||studio.osstudio.dk^
 ||studioalkaline.com^
 ||studioibi.ibijus.com^
+||studioportray.com^
 ||study.vu.edu.au^
 ||studycooking.com^
 ||stuekv.domondo.pl^
@@ -547184,7 +547188,7 @@ billboard.com,deadline.com,goldderby.com,hollywoodreporter.com,nj.com,robbreport
 biologianet.com#%#//scriptlet('set-constant', 'UOLPD', 'emptyObj')
 biologianet.com#%#//scriptlet('set-constant', 'UOLPD.dataLayer', 'emptyObj')
 biologianet.com#%#//scriptlet('set-constant', '__configuredDFPTags', 'emptyObj')
-birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,tasteofhome.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com#%#//scriptlet('ubo-abort-current-inline-script', 'setTimeout', 'succeedscene.com')
+birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,tasteofhome.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com,walterfootball.com#%#//scriptlet('ubo-abort-current-inline-script', 'setTimeout', 'succeedscene.com')
 bitdefender.com#$#body[style="opacity: 0;"] { opacity: 1 !important; }
 bizjournals.com##.c1-ad-sticky
 blog.fc2.com#?#.side-menu > div.sidebar-style > script[src^="//counter1.fc2.com/"]:upward(2)
