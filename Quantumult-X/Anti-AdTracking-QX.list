@@ -1,10 +1,10 @@
 #
 # Title: Anti-AdTracking-QX
 # Description: Quantumult X 去广告/追踪拦截清单：合并 anti-AD QX、AdBlock QX (217heidai)、ShadowWhisperer Tracking 与 AdGuard Spyware filter，去重并做父域压缩，策略统一 reject，适用于 [filter_remote]。
-# Last modified: 2026-12-29T22:00:12Z
+# Last modified: 2026-12-30T02:35:35Z
 # Update interval: 6 hours
 # Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-# Total count: 363603
+# Total count: 363607
 #
 host-suffix,0--d.com,reject
 host-suffix,0-0.fr,reject
@@ -98694,6 +98694,7 @@ host-suffix,duqfec.aosom.pt,reject
 host-suffix,duqqrl.jefchaussures.com,reject
 host-suffix,duqxct.fiore-party.com,reject
 host-suffix,duqxys.gino-rossi.com,reject
+host-suffix,durablepromo.com,reject
 host-suffix,durad.de,reject
 host-suffix,durantquests.com,reject
 host-suffix,durationmedia.net,reject
@@ -134850,6 +134851,7 @@ host-suffix,hexalorvest-ae.com,reject
 host-suffix,hexanesknubby.com,reject
 host-suffix,hexasoft.com.my,reject
 host-suffix,hexcan.com,reject
+host-suffix,hexcask.com,reject
 host-suffix,hexinx.com,reject
 host-suffix,hexltentyos.com,reject
 host-suffix,hexogram.com,reject
@@ -234925,6 +234927,7 @@ host-suffix,pyqquhawbtrpm.site,reject
 host-suffix,pyralmite.com,reject
 host-suffix,pyramid48.com,reject
 host-suffix,pyramidanalytics.com,reject
+host-suffix,pyramidarts.net,reject
 host-suffix,pyricforeby.cfd,reject
 host-suffix,pyrkxp.novafotograf.com,reject
 host-suffix,pyrogenvolary.com,reject
@@ -252420,6 +252423,7 @@ host-suffix,sensorslink.olighthk.com,reject
 host-suffix,sensorslinkde.olighthk.com,reject
 host-suffix,sensorsmile.com,reject
 host-suffix,sensortower.com,reject
+host-suffix,sensorysurvey.com,reject
 host-suffix,sensseloshop-sst.dealshopa.com,reject
 host-suffix,sensualsheilas.com,reject
 host-suffix,sensuzinzi.casa,reject
