@@ -1,24 +1,24 @@
 {
-  "checkedAt": "2026-12-30T02:35:37Z",
+  "checkedAt": "2026-12-30T11:32:47Z",
   "file": "Quantumult-X/Anti-AdTracking-QX.list",
-  "bytes": 14379894,
-  "rules": 363607,
+  "bytes": 14389042,
+  "rules": 363845,
   "byType": {
-    "host-suffix": 363607
+    "host-suffix": 363845
   },
   "header": {
     "Title": "Anti-AdTracking-QX",
     "Description": "Quantumult X 去广告/追踪拦截清单：合并 anti-AD QX、AdBlock QX (217heidai)、ShadowWhisperer Tracking 与 AdGuard Spyware filter，去重并做父域压缩，策略统一 reject，适用于 [filter_remote]。",
-    "Last modified": "2026-12-30T02:35:35Z",
+    "Last modified": "2026-12-30T11:32:45Z",
     "Update interval": "6 hours",
     "Homepage": "https://github.com/karllagerfeld-cn/Ad-Tracking-Filters",
-    "Total count": "363607"
+    "Total count": "363845"
   },
   "checks": [
     {
       "name": "non-empty file",
       "ok": true,
-      "detail": "14379894 bytes"
+      "detail": "14389042 bytes"
     },
     {
       "name": "UTF-8 without BOM",
@@ -48,22 +48,22 @@
     {
       "name": "header Total count == actual rule lines",
       "ok": true,
-      "detail": "header=363607, actual=363607"
+      "detail": "header=363845, actual=363845"
     },
     {
       "name": "rule count above floor (5000)",
       "ok": true,
-      "detail": "363607 rules"
+      "detail": "363845 rules"
     },
     {
       "name": "deterministic order (type, then value)",
       "ok": true,
-      "detail": "363607 rules in canonical order"
+      "detail": "363845 rules in canonical order"
     },
     {
       "name": "build stats equation (candidates - duplicates - whitelisted - compressed = final)",
       "ok": true,
-      "detail": "655107 - 277723 - 5 - 13772 = 363607 / final=363607 / actual=363607"
+      "detail": "655361 - 277736 - 5 - 13775 = 363845 / final=363845 / actual=363845"
     }
   ],
   "errors": [],
