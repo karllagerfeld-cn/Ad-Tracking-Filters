@@ -1,10 +1,10 @@
 #
 # Title: Anti-AdTracking-QX
 # Description: Quantumult X 去广告/追踪拦截清单：合并 anti-AD QX、AdBlock QX (217heidai)、ShadowWhisperer Tracking 与 AdGuard Spyware filter，去重并做父域压缩，策略统一 reject，适用于 [filter_remote]。
-# Last modified: 2027-01-01T02:25:34Z
+# Last modified: 2027-01-01T12:09:41Z
 # Update interval: 6 hours
 # Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-# Total count: 317090
+# Total count: 317091
 #
 host-suffix,0-02.net,reject
 host-suffix,0.avmarket.rs,reject
@@ -112697,6 +112697,7 @@ host-suffix,havenhbench.shop,reject
 host-suffix,haveningry-au.com,reject
 host-suffix,haveningry.pro,reject
 host-suffix,havenyl.xyz,reject
+host-suffix,haverooms.com,reject
 host-suffix,havetohave.com,reject
 host-suffix,havingunderwear.com,reject
 host-suffix,haviourexordia.com,reject

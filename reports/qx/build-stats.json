@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2027-01-01T02:25:28Z",
+  "generatedAt": "2027-01-01T12:09:34Z",
   "output": {
     "file": "Quantumult-X/Anti-AdTracking-QX.list",
     "raw": "https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/Quantumult-X/Anti-AdTracking-QX.list",
-    "total": 317090,
-    "bytes": 12543735,
+    "total": 317091,
+    "bytes": 12543768,
     "changed": true,
     "sortOrder": "type (host → host-suffix → host-keyword → ip-cidr → ip6-cidr → ip-asn → geoip → user-agent), then value"
   },
   "equation": {
-    "candidates": 590196,
-    "duplicates": 264567,
+    "candidates": 590198,
+    "duplicates": 264568,
     "whitelisted": 5,
     "compressed": 8534,
-    "final": 317090,
+    "final": 317091,
     "ok": true
   },
   "sources": {
@@ -99,12 +99,12 @@
         "safari_cb_affinity": 2
       },
       "blank": 15,
-      "domains": 130023,
+      "domains": 130025,
       "exceptions": 12,
       "dropped": {
         "cosmetic": 880,
         "regex": 758,
-        "pathOrUrl": 5672,
+        "pathOrUrl": 5670,
         "scopedModifiers": 6324,
         "unsupportedSyntax": 41759,
         "invalidDomain": 227,
@@ -118,7 +118,7 @@
         "invalidDomain": "||logws*.ati-host.net^",
         "pathOrUrl": "||hentaitoon.tv/api/track"
       },
-      "contribution": 130023
+      "contribution": 130025
     }
   },
   "whitelist": {
@@ -133,7 +133,7 @@
     ]
   },
   "dedupe": {
-    "duplicates": 264567
+    "duplicates": 264568
   },
   "compression": {
     "suffixRemoved": 8534,
@@ -149,6 +149,6 @@
     "hostSamples": []
   },
   "finalByType": {
-    "host-suffix": 317090
+    "host-suffix": 317091
   }
 }
