@@ -1,10 +1,10 @@
 #
 # Title: Anti-AdTracking-QX
 # Description: Quantumult X 去广告/追踪拦截清单：合并 anti-AD QX、AdBlock QX (217heidai)、ShadowWhisperer Tracking 与 AdGuard Spyware filter，去重并做父域压缩，策略统一 reject，适用于 [filter_remote]。
-# Last modified: 2027-01-02T11:04:57Z
+# Last modified: 2027-01-02T20:29:35Z
 # Update interval: 6 hours
 # Homepage: https://github.com/karllagerfeld-cn/Ad-Tracking-Filters
-# Total count: 367191
+# Total count: 367202
 #
 host-suffix,0--d.com,reject
 host-suffix,0-0.fr,reject
@@ -49229,6 +49229,7 @@ host-suffix,assets.emser.ch,reject
 host-suffix,assets.emser.de,reject
 host-suffix,assets.estudioseconomicos.co,reject
 host-suffix,assets.etus.digital,reject
+host-suffix,assets.experticity.com,reject
 host-suffix,assets.extremefitness.no,reject
 host-suffix,assets.feelgoodstore.no,reject
 host-suffix,assets.garron.blog,reject
@@ -66748,6 +66749,7 @@ host-suffix,cdn2.flipo.pl,reject
 host-suffix,cdn2.intercambioexpress.com,reject
 host-suffix,cdn2.moji002.com,reject
 host-suffix,cdn2.moneycorp.com,reject
+host-suffix,cdn2.pantheon.io,reject
 host-suffix,cdn2.pelikan.cz,reject
 host-suffix,cdn2.pelikan.hu,reject
 host-suffix,cdn2.pelikan.sk,reject
@@ -77242,6 +77244,7 @@ host-suffix,cost1action.com,reject
 host-suffix,costaction.com,reject
 host-suffix,costadorada.cl,reject
 host-suffix,costaluz.info,reject
+host-suffix,costatips.com,reject
 host-suffix,costco-adbutler.com,reject
 host-suffix,costefficiencies.ironmountain.com,reject
 host-suffix,costierasultenzatech-com.pages.dev,reject
@@ -104437,6 +104440,7 @@ host-suffix,elevevextera.club,reject
 host-suffix,elevevextera.digital,reject
 host-suffix,elevonsbunks.cfd,reject
 host-suffix,elf.classicsanta.co.uk,reject
+host-suffix,elfbean.com,reject
 host-suffix,elfishsubduenear.com,reject
 host-suffix,elfqkfunkqddj.online,reject
 host-suffix,elfwortumbrere.click,reject
@@ -113984,6 +113988,7 @@ host-suffix,finlockridge-pro.pages.dev,reject
 host-suffix,finmane-bitaristech-com.pages.dev,reject
 host-suffix,finmax-app.click,reject
 host-suffix,finmaxbo.com,reject
+host-suffix,finmercury.com,reject
 host-suffix,finmeshika.pro,reject
 host-suffix,finmeshika.top,reject
 host-suffix,finmorexfunnel.shop,reject
@@ -196724,6 +196729,7 @@ host-suffix,mikayla.phd,reject
 host-suffix,mikbpsykmfdqu.online,reject
 host-suffix,mikellli.com,reject
 host-suffix,mikelperaia.openapp.link,reject
+host-suffix,mikesvilla.com,reject
 host-suffix,mikeyhud.com,reject
 host-suffix,mikgxhdksshvy.space,reject
 host-suffix,mikhaxxmakka.in,reject
@@ -222335,6 +222341,7 @@ host-suffix,pets.finaltips.com,reject
 host-suffix,petshops1.com,reject
 host-suffix,petshoweraclimacao.com.br,reject
 host-suffix,petsmovies.com,reject
+host-suffix,petsofas.com,reject
 host-suffix,petsrulefondness.com,reject
 host-suffix,pettabloid.com,reject
 host-suffix,pettedalodia.cfd,reject
@@ -234074,6 +234081,7 @@ host-suffix,primesala.top,reject
 host-suffix,primesentia.app,reject
 host-suffix,primesentia.it,reject
 host-suffix,primesentia.tech,reject
+host-suffix,primesfocus.com,reject
 host-suffix,primetag.net,reject
 host-suffix,primetechmarket.co,reject
 host-suffix,primetradeai-engine-com.pages.dev,reject
@@ -249521,6 +249529,7 @@ host-suffix,s.mokab.com,reject
 host-suffix,s.monkeyseeds.de,reject
 host-suffix,s.monofocus.app,reject
 host-suffix,s.monteiroribeiro.com,reject
+host-suffix,s.mozzartbet.com,reject
 host-suffix,s.mpanel.biz,reject
 host-suffix,s.mt145.com,reject
 host-suffix,s.muhlenberg.edu,reject
@@ -252375,6 +252384,7 @@ host-suffix,sbbmzg.boks.app,reject
 host-suffix,sbbpl8trk.com,reject
 host-suffix,sbbtezmrgdafw.online,reject
 host-suffix,sbc-app-links.specialized.com,reject
+host-suffix,sbc.digitalocean.com,reject
 host-suffix,sbcevpodyiqis.space,reject
 host-suffix,sbcigp.ilovewig.jp,reject
 host-suffix,sbcmt.curlmix.com,reject
@@ -336912,6 +336922,7 @@ host-suffix,tunapier.com,reject
 host-suffix,tunaspiritual.com,reject
 host-suffix,tunbyziqjcmzh.space,reject
 host-suffix,tundraorbit.click,reject
+host-suffix,tundraprime.com,reject
 host-suffix,tune-up.site,reject
 host-suffix,tune.com,reject
 host-suffix,tune.sckmediatv.com,reject

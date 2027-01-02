@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2027-01-02T11:04:50Z",
+  "generatedAt": "2027-01-02T20:29:29Z",
   "output": {
     "file": "Quantumult-X/Anti-AdTracking-QX.list",
     "raw": "https://raw.githubusercontent.com/karllagerfeld-cn/Ad-Tracking-Filters/refs/heads/main/Quantumult-X/Anti-AdTracking-QX.list",
-    "total": 367191,
-    "bytes": 14527324,
+    "total": 367202,
+    "bytes": 14527712,
     "changed": true,
     "sortOrder": "type (host → host-suffix → host-keyword → ip-cidr → ip6-cidr → ip-asn → geoip → user-agent), then value"
   },
   "equation": {
-    "candidates": 660064,
+    "candidates": 660075,
     "duplicates": 278334,
     "whitelisted": 5,
     "compressed": 14534,
-    "final": 367191,
+    "final": 367202,
     "ok": true
   },
   "sources": {
@@ -91,8 +91,8 @@
     "src10": {
       "label": "AdGuard Spyware filter",
       "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/refs/heads/master/filters/filter_3_Spyware/filter.txt",
-      "lines": 189843,
-      "comments": 3992,
+      "lines": 189855,
+      "comments": 3993,
       "directives": 166,
       "directivesSeen": {
         "if": 79,
@@ -104,14 +104,14 @@
         "safari_cb_affinity": 2
       },
       "blank": 15,
-      "domains": 130040,
+      "domains": 130051,
       "exceptions": 12,
       "dropped": {
         "cosmetic": 880,
         "regex": 758,
-        "pathOrUrl": 5670,
+        "pathOrUrl": 5669,
         "scopedModifiers": 6324,
-        "unsupportedSyntax": 41759,
+        "unsupportedSyntax": 41760,
         "invalidDomain": 227,
         "publicSuffix": 0
       },
@@ -123,7 +123,7 @@
         "invalidDomain": "||logws*.ati-host.net^",
         "pathOrUrl": "||hentaitoon.tv/api/track"
       },
-      "contribution": 130040
+      "contribution": 130051
     }
   },
   "whitelist": {
@@ -154,6 +154,6 @@
     "hostSamples": []
   },
   "finalByType": {
-    "host-suffix": 367191
+    "host-suffix": 367202
   }
 }
